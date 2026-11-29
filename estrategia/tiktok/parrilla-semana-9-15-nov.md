@@ -73,3 +73,7 @@ Parrilla TikTok nueva (6:30 p. m.):
 Sandra: "la misma de guías". Revisado iamlatam.co/guias/ (200): tiene 3 guías (5 ajustes, semana del vendedor con IA, agente LinkedIn). No hay una guía "Claude para empresas".
 La guía "Claude para empresas" que Instagram manda con CLAUDE es otra página: https://claude.ai/artifact/Ng9wvgLnwoH7fGTWQW8GoN
 DECIDIDO por Sandra (24 nov, opción A): en TikTok, quien comente CLAUDE recibe por DM https://claude.ai/artifact/Ng9wvgLnwoH7fGTWQW8GoN (misma guía que Instagram).
+
+## Aviso de Isaía (29 nov): Sandra reactivó INSTAGRAM. TikTok sigue en pausa hasta orden de Sandra.
+Nuevo calendario IG (hora Colombia): lun 30 nov 12:30 reel 4 formas; mar 1 dic 6:30 p. m. carrusel 5 tareas; mié 2 dic 12:30 reel IAE; vie 4 dic 6:30 p. m. carrusel Claude en LinkedIn; sáb 5 dic 12:30 MATIA; lun 7 dic PROSPECTA; mar 8 dic carrusel plugin (nuevo, sin revisar); mié 9 dic correo; sáb 12 dic Alpina; lun 14 dic UDES; mié 16 dic IA agéntica.
+Si Sandra retoma TikTok, la parrilla se recalcula con estas fechas (TikTok siempre después de IG).
