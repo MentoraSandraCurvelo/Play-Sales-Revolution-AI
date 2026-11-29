@@ -15,6 +15,12 @@ IG = "17841448964093245"
 YO = "sandracurvelo_iam"
 # Palabra clave (expresión regular) -> mensaje directo con su guía. La primera que coincida gana.
 PALABRAS = [
+    # INNOVAR (carrusel de cierre con Comfacesar, publicado por Giovanni el 26 nov 2026). Aprobado por Sandra el 29 nov 2026.
+    (re.compile(r"\binnovar\b", re.I),
+     "¡Hola! Gracias por comentar 🙌 Ya te paso tu guía para pasar de usar la IA como herramienta a integrarla como sistema de trabajo en tu empresa. "
+     "Son 5 pasos con los prompts para copiar con un clic y el caso real de Comfacesar 👉 "
+     "https://claude.ai/artifact/MeYz2yHPGC8hwaDQNAnhiT Cuéntame por cuál proceso vas a empezar. Sandra",
+     "¡Ya te mandé la guía por mensaje directo! 📩"),
     # AJUSTES: texto aprobado por Sandra el 20 nov 2026 (reel 5 ajustes de Claude).
     (re.compile(r"\bajustes?\b", re.I),
      "¡Hola! Gracias por comentar 🙌 Ya te paso tu guía con los 5 ajustes para que Claude trabaje contigo y no sea solo un buscador. "

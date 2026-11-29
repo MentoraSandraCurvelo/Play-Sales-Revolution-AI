@@ -1,0 +1,110 @@
+<title>De herramienta a sistema</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+/* Layout: terminal oscuro IAM, una columna de lectura con pasos copiables, cinta arriba y avatar de Isaía abajo */
+:root{
+  --bg:#07090c; --panel:#10141a; --line:#222a33; --fg:#f3f4f6; --muted:#a9b1bb;
+  --red:#e3262b; --amber:#ffb020; --green:#21c27a;
+  --serif:"Playfair Display",Georgia,"DejaVu Serif",serif;
+  --sans:Inter,system-ui,Arial,sans-serif;
+  --mono:"JetBrains Mono","DejaVu Sans Mono",monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:400 17px/1.6 var(--sans);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 120px}
+.tape{margin:0 calc(-1*max(16px,env(safe-area-inset-left,0px)));overflow:hidden;border-bottom:1px solid var(--line);background:#0b0e12}
+.tape div{display:flex;gap:48px;white-space:nowrap;padding:10px 0;font:700 12px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;animation:run 40s linear infinite;width:max-content}
+.tape span b{color:var(--green)} .tape span i{color:var(--amber);font-style:normal} .tape span em{color:var(--red);font-style:normal}
+@keyframes run{to{transform:translateX(-50%)}}
+main{max-width:760px;margin:0 auto}
+.brand{display:flex;gap:12px;align-items:center;margin-top:36px;font:700 12px/1 var(--mono);letter-spacing:.24em;text-transform:uppercase}
+.ring{width:18px;height:18px;border:4px solid var(--red);border-radius:50%}
+h1{font:500 clamp(40px,8vw,68px)/1.05 var(--serif);margin:28px 0 18px;text-wrap:balance}
+h1 em,h2 em{font-style:normal;background:linear-gradient(90deg,var(--red),var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);max-width:62ch}.lead b,.step p b{color:var(--fg)}
+.lbl{font:700 12px/1 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+.compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:40px 0}
+.compare div{border:1px solid var(--line);background:var(--panel);padding:22px;border-radius:6px;min-width:0}
+.compare h3{font:700 13px/1.2 var(--mono);letter-spacing:.16em;text-transform:uppercase;margin:0 0 12px}
+.compare .no h3{color:var(--muted)} .compare .si{border-color:var(--red)} .compare .si h3{color:var(--amber)}
+.compare ul{margin:0;padding-left:18px;color:var(--muted)}
+h2{font:500 clamp(28px,5vw,40px)/1.15 var(--serif);margin:56px 0 8px;text-wrap:balance}
+.steps{display:flex;flex-direction:column;gap:18px;margin-top:24px}
+.step{border-left:3px solid var(--red);background:var(--panel);padding:22px 22px 20px;border-radius:0 6px 6px 0;min-width:0}
+.step .n{font:700 12px/1 var(--mono);letter-spacing:.2em;color:var(--amber)}
+.step h3{font:600 22px/1.25 var(--serif);margin:8px 0 8px}
+.step p{color:var(--muted);margin:0 0 14px}
+.prompt{position:relative;background:#0b0e12;border:1px solid var(--line);border-radius:6px;padding:16px 16px 52px;font:500 14px/1.55 var(--mono);color:#e6e6e6;white-space:pre-wrap;overflow-wrap:anywhere}
+.copy{position:absolute;right:12px;bottom:12px;background:var(--red);color:#fff;border:0;border-radius:4px;padding:8px 14px;font:700 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.copy:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+.case{margin:56px 0 0;border:1px solid var(--line);background:linear-gradient(135deg,rgba(227,38,43,.12),rgba(255,176,32,.05));padding:28px;border-radius:6px}
+.big{font:700 clamp(44px,9vw,72px)/1 var(--mono);color:var(--green);font-variant-numeric:tabular-nums}
+.big small{font-size:.35em;color:var(--muted);letter-spacing:.12em}
+.case p{color:var(--muted);margin:10px 0 0}
+.close{margin-top:56px}
+.walk{position:fixed;left:0;right:0;bottom:calc(14px + env(safe-area-inset-bottom,0px));height:84px;pointer-events:none}
+.isaia{position:absolute;bottom:0;left:6%;display:flex;align-items:flex-end;gap:10px;animation:walk 18s ease-in-out infinite alternate}
+.bot{width:46px;height:58px;border-radius:14px 14px 10px 10px;background:#1a2028;border:2px solid var(--red);position:relative}
+.bot:before{content:"";position:absolute;left:9px;right:9px;top:14px;height:10px;border-radius:5px;background:var(--amber);box-shadow:0 0 12px var(--amber)}
+.bot:after{content:"";position:absolute;left:50%;top:-10px;width:10px;height:10px;margin-left:-5px;border:3px solid var(--red);border-radius:50%}
+.bubble{max-width:250px;background:var(--fg);color:#111;font:600 13px/1.35 var(--sans);padding:10px 12px;border-radius:10px 10px 10px 2px;margin-bottom:34px}
+@keyframes walk{to{left:calc(94% - 310px)}}
+@media (max-width:520px){@keyframes walk{to{left:4%}}.bubble{max-width:190px}}
+@media (prefers-reduced-motion:reduce){.tape div,.isaia{animation:none}}
+</style>
+
+<div class="tape" aria-hidden="true"><div>
+<span>IA COMO HERRAMIENTA <em>▼ SE OLVIDA</em></span><span>IA COMO SISTEMA <b>▲ SE QUEDA</b></span><span>MÉTODO <i>◆ PRIMERO</i></span><span>PROCESO <b>▲ MEDIDO</b></span><span>PERSONA <i>◆ APRUEBA</i></span><span>COMFACESAR <b>▲ 255 H/SEMANA</b></span>
+<span>IA COMO HERRAMIENTA <em>▼ SE OLVIDA</em></span><span>IA COMO SISTEMA <b>▲ SE QUEDA</b></span><span>MÉTODO <i>◆ PRIMERO</i></span><span>PROCESO <b>▲ MEDIDO</b></span><span>PERSONA <i>◆ APRUEBA</i></span><span>COMFACESAR <b>▲ 255 H/SEMANA</b></span>
+</div></div>
+
+<main>
+<div class="brand"><span class="ring"></span>Sandra Curvelo · IAM™</div>
+<h1>De herramienta <em>a sistema de trabajo.</em></h1>
+<p class="lead">La mayoría de empresas usa la IA como una herramienta: cada quien le pregunta algo, copia la respuesta y sigue igual. Las que avanzan la integran como <b>un sistema de trabajo</b>: con procesos definidos, tiempos medidos y una persona que siempre revisa. Esta guía te muestra cómo dar ese paso en 5 movimientos.</p>
+
+<section class="compare" aria-label="Herramienta frente a sistema">
+<div class="no"><h3>IA como herramienta</h3><ul><li>Cada persona la usa a su manera.</li><li>Nadie sabe cuánto tiempo ahorra.</li><li>La capacitación se olvida en una semana.</li></ul></div>
+<div class="si"><h3>IA como sistema</h3><ul><li>Cada proceso tiene su forma de trabajar con IA.</li><li>Se mide antes y después.</li><li>El equipo la usa todos los días con criterio propio.</li></ul></div>
+</section>
+
+<span class="lbl">Método IAM™</span>
+<h2>5 pasos para <em>integrarla en tu empresa.</em></h2>
+<div class="steps">
+<article class="step"><div class="n">PASO 1</div><h3>Elige un proceso que se repite</h3><p>No empieces por la herramienta. Empieza por <b>una tarea que tu equipo hace igual cada semana</b>: informes, seguimiento a clientes, actas, propuestas.</p>
+<div class="prompt" id="p1">Soy líder del área de [área]. Te voy a describir las tareas que mi equipo repite cada semana. Ayúdame a identificar cuáles 3 tienen más potencial para hacerse con IA y por qué: [describe las tareas]<button class="copy" type="button">Copiar</button></div></article>
+<article class="step"><div class="n">PASO 2</div><h3>Mide cuánto tarda hoy</h3><p>Sin medición no hay caso de negocio. Anota <b>cuántas horas por semana</b> se van hoy en ese proceso, antes de tocar nada.</p>
+<div class="prompt" id="p2">Arma una tabla simple para medir esta tarea durante una semana: quién la hace, cuántas veces, cuánto tarda cada vez y qué parte es copiar, buscar o redactar. La tarea es: [tarea]<button class="copy" type="button">Copiar</button></div></article>
+<article class="step"><div class="n">PASO 3</div><h3>Diseña cómo la hace la IA</h3><p>Escribe el paso a paso: qué hace la IA, <b>qué revisa la persona</b> y qué nunca sale sin aprobación.</p>
+<div class="prompt" id="p3">Diseña el flujo de trabajo de esta tarea con IA. Separa en tres columnas: lo que hace la IA, lo que revisa la persona y lo que nunca sale sin aprobación. La tarea es: [tarea]<button class="copy" type="button">Copiar</button></div></article>
+<article class="step"><div class="n">PASO 4</div><h3>Entrena al equipo en el proceso, no en la herramienta</h3><p>La gente no olvida lo que usa todos los días. Enséñales <b>su propio proceso con IA</b>, con sus documentos reales.</p>
+<div class="prompt" id="p4">Crea una guía de una página para que mi equipo haga esta tarea con IA: los pasos, el prompt que deben usar, cómo revisar el resultado y los errores más comunes. La tarea es: [tarea]<button class="copy" type="button">Copiar</button></div></article>
+<article class="step"><div class="n">PASO 5</div><h3>Vuelve a medir y escala</h3><p>Compara las horas de antes y de después. Cuando el resultado se ve en números, <b>la IA deja de ser un curso y se vuelve un hábito</b>. Ahí pasas al siguiente proceso.</p>
+<div class="prompt" id="p5">Te paso las horas que tomaba esta tarea antes y después de usar IA. Calcula las horas recuperadas por semana y por mes, y redáctame un resumen corto para presentarlo a la gerencia: [datos]<button class="copy" type="button">Copiar</button></div></article>
+</div>
+
+<section class="case" aria-label="Caso Comfacesar">
+<span class="lbl">Caso real · Comfacesar · IAM™ Intelligence e IAM™ Ambassadors</span>
+<div class="big" style="margin-top:14px">255 <small>HORAS POR SEMANA RECUPERADAS</small></div>
+<p>Casi <b style="color:var(--fg)">1.100 horas al mes</b> que el equipo hoy dedica a analizar, decidir y atender, porque la IA hace la parte operativa.</p>
+</section>
+
+<section class="close">
+<h2>La IA no reemplaza a tu gente. <em>La vuelve imparable.</em></h2>
+<p class="lead">Si quieres llevar este método a tu empresa, escríbeme por mensaje directo en Instagram a <b>@sandracurvelo_iam</b> y conversamos.</p>
+</section>
+</main>
+
+<div class="walk" aria-hidden="true"><div class="isaia"><div class="bot"></div><div class="bubble" id="say">Empieza por un proceso, no por la herramienta.</div></div></div>
+
+<script>
+document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){
+  var box=b.parentElement, t=box.firstChild.textContent.trim();
+  var done=function(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar'},1600)};
+  try{navigator.clipboard.writeText(t).then(done,function(){sel(box);});}catch(e){sel(box);}
+  function sel(el){var r=document.createRange();r.selectNodeContents(el.firstChild);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selecciona y copia';}
+});});
+var msgs=['Empieza por un proceso, no por la herramienta.','Mide antes de capacitar.','La persona siempre aprueba.','Comfacesar recuperó 255 horas por semana.','Cuando se ve en números, se vuelve hábito.'],k=0;
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(function(){k=(k+1)%msgs.length;document.getElementById('say').textContent=msgs[k];},4500);}
+</script>
