@@ -1,8 +1,8 @@
 {
   "id": "jue-19-pm",
-  "estado": "aprobado",
+  "estado": "publicado",
   "programado_bogota": "2026-11-29 17:00",
-  "urn": null,
+  "urn": "urn:li:ugcPost:7532928721792446464",
   "encuesta": {
     "pregunta": "¿Qué frena la IA en tu empresa?",
     "opciones": [
@@ -28,5 +28,6 @@
   "nota": "Encuesta nueva aprobada el 11 nov. | 19 nov: Sandra aprobó la encuesta para el dom 29 5:00 p. m.",
   "aprobado_por": "Sandra",
   "aprobado_el": "2026-11-11",
-  "programado_anterior": "por_reprogramar (prueba 1 post al día, 17 al 30 nov)"
+  "programado_anterior": "por_reprogramar (prueba 1 post al día, 17 al 30 nov)",
+  "publicado_utc": "2026-11-29T22:09:22+00:00"
 }
