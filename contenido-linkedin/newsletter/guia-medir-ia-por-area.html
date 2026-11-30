@@ -1,0 +1,81 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<title>Guía: Cómo medir la IA área por área</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800;900&family=Outfit:wght@400;600;700&display=swap">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;font-variant-numeric:lining-nums}
+body{font-family:Outfit,Arial,sans-serif;color:#1a1415;font-size:11pt;line-height:1.48}
+.pg{width:210mm;height:297mm;padding:18mm 18mm 16mm 22mm;position:relative;page-break-after:always;overflow:hidden}
+.pg::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6mm;background:#c00000}
+.cover{background:#0a0a0a;color:#f3f1ec;display:flex;flex-direction:column;justify-content:center;gap:7mm}
+.eb{font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#e00000;font-size:10pt}
+h1{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-size:36pt;line-height:1.05}
+h2{font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:18pt;margin:0 0 3mm}
+h3{font-size:12pt;margin:4mm 0 1.5mm}
+p,li{max-width:165mm}
+ol,ul{padding-left:6mm;}ul{list-style:none;padding-left:0}ol,ul{display:flex;flex-direction:column;gap:1.5mm}
+.red{color:#e00000}
+.box{border-left:4px solid #c00000;background:#f6f1f1;padding:3.5mm 5mm;margin:3.5mm 0}
+.prompt{font-family:ui-monospace,Menlo,monospace;font-size:9.4pt;line-height:1.45;background:#151515;color:#f3f1ec;padding:3.5mm 5mm;border-radius:2mm;margin:2mm 0 3mm;white-space:pre-wrap}
+.ft{position:absolute;left:22mm;right:18mm;bottom:8mm;font-size:8.5pt;color:#7e7a73;display:flex;justify-content:space-between;gap:6mm}
+table{border-collapse:collapse;width:100%;font-size:10pt;margin-top:2mm}
+th{background:#c00000;color:#fff;text-align:left;padding:2mm 3mm}
+td{border-bottom:1px solid #e3dada;padding:2mm 3mm;vertical-align:top}
+.day{display:flex;align-items:baseline;gap:3mm;margin-top:3mm}
+.day .d{background:#c00000;color:#fff;font-weight:700;font-size:9.5pt;letter-spacing:.08em;padding:1mm 3mm;border-radius:1mm}
+.day h2{margin:0}
+.chips{display:flex;gap:3mm;margin-top:4mm}
+.chips span{border:2px solid #e00000;color:#fff;font-weight:700;padding:1.5mm 4mm;border-radius:1.5mm;font-size:11pt}
+.chips span.on{background:#e00000}
+.small{font-size:9pt;color:#6b6560}
+</style></head><body>
+<section class="pg cover">
+  <p class="eb">Lo que nadie te dice de la IA · Guía 3</p>
+  <h1>Cómo medir la IA<br><span class="red">área por área</span></h1>
+  <p style="font-size:14pt;color:#bdb8b0;max-width:155mm">Para directores y líderes. La ruta que usamos en una caja de compensación con 18 áreas: decisión, línea base, trabajo con IA, confianza y medición de cierre.</p>
+  <div class="chips"><span class="on">DECIDIR</span><span>MEDIR</span><span>TRABAJAR</span><span>CERRAR</span></div>
+  <p style="font-size:12pt;color:#f3f1ec;margin-top:6mm"><b>La regla:</b> la IA prepara. La persona revisa y decide.</p>
+  <p style="font-size:11pt;color:#f3f1ec;margin-top:4mm">Sandra Curvelo · Founder &amp; CSO IAM™ · iamlatam.co</p>
+</section>
+
+<section class="pg">
+  <p class="eb">Paso 1 y 2</p>
+  <h2>La decisión y la línea base</h2>
+  <div class="box"><b>Antes de comprar licencias</b>, define 3 cosas: quién patrocina el proyecto, qué áreas entran y cuántas horas se van hoy en las tareas que se repiten.</div>
+  <h3>Plantilla de línea base (1 por área)</h3>
+  <table><tr><th>Tarea que se repite</th><th>Veces por semana</th><th>Horas por vez</th><th>Horas por semana</th><th>¿La IA puede preparar el borrador?</th></tr>
+  <tr><td>[Ej.: informe semanal]</td><td>[ ]</td><td>[ ]</td><td>[ ]</td><td>[Sí / No / En parte]</td></tr>
+  <tr><td>[Ej.: respuestas a solicitudes]</td><td>[ ]</td><td>[ ]</td><td>[ ]</td><td>[ ]</td></tr>
+  <tr><td>[Ej.: actas de reunión]</td><td>[ ]</td><td>[ ]</td><td>[ ]</td><td>[ ]</td></tr>
+  <tr><td>[Ej.: conciliación o cruce de datos]</td><td>[ ]</td><td>[ ]</td><td>[ ]</td><td>[ ]</td></tr></table>
+  <h3>Prompt: encontrar las tareas de cada área</h3>
+  <div class="prompt">"Actúa como consultor de productividad. Te pego la lista de áreas de mi organización: [pega aquí]. Para cada área dame 3 tareas que suelen repetirse cada semana y que la IA podría preparar, y una pregunta para medir cuántas horas le toman hoy. Usa solo lo que te pego, no inventes datos."</div>
+  <h3>Prompt: línea base de un área</h3>
+  <div class="prompt">"Te pego cómo repartió su semana el equipo de [área] de [número] personas: [pega aquí]. Agrupa las tareas en: tareas que se repiten, análisis, atención a personas y reuniones. Dime cuántas horas suman las que se repiten y cuáles 5 podría preparar la IA. Usa solo los datos que te pego."</div>
+  <div class="ft"><span>Lo que nadie te dice de la IA · Guía 3</span><span>iamlatam.co</span></div>
+</section>
+
+<section class="pg">
+  <p class="eb">Paso 3 y 4</p>
+  <h2>Trabajar con IA y medir la confianza</h2>
+  <h3>Cada área escoge sus tareas</h3>
+  <div class="prompt">"Actúa como líder del área de [nombre del área]. Esta es una tarea que repetimos cada semana: [descríbela]. Hoy nos toma [número] horas. Propón cómo la IA puede preparar el primer borrador, qué debe revisar la persona antes de usarlo y cómo vamos a medir el tiempo después de 4 semanas."</div>
+  <div class="box"><b>La regla que no se negocia:</b> la IA prepara el borrador. La persona revisa, corrige y decide. Nada sale solo.</div>
+  <h3>La pregunta de confianza (al inicio y al cierre)</h3>
+  <div class="box">"Del 1 al 10, ¿qué tan seguro te sientes usando IA en tu trabajo diario?"<br><span class="small">Hazla igual al inicio y en la semana 9. En el caso de 18 áreas el promedio pasó de 4,7 a 8,6.</span></div>
+  <ul><li>⭕ Semana 1: miedo a equivocarse.</li><li>⭕ Semana 5: "esto me ahorra tiempo".</li><li>⭕ Semana 9: "ya no trabajo sin esto".</li></ul>
+  <div class="ft"><span>Lo que nadie te dice de la IA · Guía 3</span><span>iamlatam.co</span></div>
+</section>
+
+<section class="pg">
+  <p class="eb">Paso 5</p>
+  <h2>Medición de cierre y la historia</h2>
+  <h3>Prompt: medición de cierre</h3>
+  <div class="prompt">"Te pego las horas que tomaban estas tareas al inicio [pega aquí] y las horas que toman hoy [pega aquí]. Calcula las horas recuperadas por semana y por mes, por tarea y en total. Muéstrame el cálculo paso a paso y no redondees sin decírmelo."</div>
+  <div class="box"><b>Cómo pasar de semana a mes:</b> horas por semana × 4,33. Ejemplo: 255 horas por semana × 4,33 = 1.104 horas al mes, es decir, casi 1.100.</div>
+  <h3>Prompt: la historia para LinkedIn (embajadores)</h3>
+  <div class="prompt">"Actúa como estratega de marca empleadora. Soy [cargo] en [tipo de organización]. Esto cambió en mi trabajo con la IA: [cuéntalo]. Escribe una publicación de máximo 150 palabras en primera persona, con un dato real, sin exagerar y sin vender. Yo la reviso antes de publicarla."</div>
+  <div class="box"><b>¿Quieres hacerlo en tu organización?</b> Escríbeme por LinkedIn: Sandra Curvelo · IAM™ Intelligence.</div>
+  <div class="ft"><span>Lo que nadie te dice de la IA · Guía 3</span><span>iamlatam.co</span></div>
+</section>
+</body></html>

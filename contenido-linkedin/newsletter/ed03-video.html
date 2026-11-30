@@ -1,0 +1,36 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>La ruta del caso Comfacesar</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800;900&family=Outfit:wght@400;600;700&display=swap">
+<style>
+:root{--red:#E00000;--hi:#ff4747;--ink:#080808;--ink2:#141313;--rule:#2c2a28;--on:#f3f1ec;--mute:#a59e97;--h:"Playfair Display",Georgia,serif;--b:"Outfit",Arial,sans-serif}
+*{box-sizing:border-box;margin:0}
+html,body{width:1280px;height:720px;overflow:hidden;background:var(--ink);color:var(--on);font-family:var(--b)}
+body::before{content:"";position:fixed;left:0;top:0;bottom:0;width:10px;background:var(--red);z-index:5}
+.sc{position:absolute;inset:0;padding:60px 80px;display:flex;flex-direction:column;justify-content:center;gap:22px;opacity:0;transition:opacity .6s}.sc.on{opacity:1}
+.eb{font:700 18px var(--b);letter-spacing:3px;color:var(--hi);text-transform:uppercase}
+h1{font:900 64px/1.05 var(--h)}h2{font:900 46px/1.08 var(--h)}.red{color:var(--hi)}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:10px}
+.a{height:62px;border:2px solid #333;border-radius:8px;background:var(--ink2);transition:all .35s}
+.a.on{background:var(--red);border-color:var(--red)}
+.bar{height:46px;background:#222;border-radius:8px;overflow:hidden}.fill{height:100%;width:0;background:var(--red);transition:width 2.2s ease}
+.row{display:flex;align-items:center;gap:20px;font-size:24px}.row b{width:150px}
+.big{font:900 150px/1 var(--h)}
+.foot{position:fixed;bottom:22px;left:80px;font-size:15px;color:var(--mute);z-index:6}
+</style></head><body>
+<div class="sc" id="s1"><div class="eb">El caso Comfacesar</div><h1>De la línea base a<br><span class="red">casi 1.100 horas al mes.</span></h1><p style="font-size:26px;color:var(--mute)">La ruta, paso a paso.</p></div>
+<div class="sc" id="s2"><div class="eb">Paso 1 · La decisión</div><h2>Un director decide preparar a su gente<br>para <span class="red">trabajar</span> con IA, no solo para aprenderla.</h2></div>
+<div class="sc" id="s3"><div class="eb">Paso 2 · Área por área</div><h2>18 áreas. Cada una escoge sus tareas.</h2><div class="grid" id="g"></div></div>
+<div class="sc" id="s4"><div class="eb">Paso 3 · La confianza se mide</div><h2>¿Qué tan seguro te sientes usando IA? (1 a 10)</h2>
+<div class="row"><b>Inicio</b><div class="bar" style="flex:1"><div class="fill" id="f1" style="background:#666"></div></div><b style="width:70px;text-align:right">4,7</b></div>
+<div class="row"><b>Semana 9</b><div class="bar" style="flex:1"><div class="fill" id="f2"></div></div><b style="width:70px;text-align:right">8,6</b></div></div>
+<div class="sc" id="s5"><div class="eb">Paso 4 · Medición de cierre</div><div class="big"><span id="n">0</span> h</div><h2>por semana recuperadas</h2></div>
+<div class="sc" id="s6"><div class="eb">Resultado</div><div class="big red">Casi 1.100</div><h2>horas al mes.</h2><p style="font-size:26px;color:var(--mute)">La IA prepara. La persona revisa y decide.</p></div>
+<div class="foot">Lo que nadie te dice de la IA · Sandra Curvelo · IAM™ Intelligence · Cifras de la medición de cierre del proyecto</div>
+<script>
+const g=document.getElementById('g');for(let i=0;i<18;i++){const d=document.createElement('div');d.className='a';g.appendChild(d)}
+const T=[[ 's1',0],['s2',4000],['s3',8500],['s4',15000],['s5',21000],['s6',27000]];
+function show(id){document.querySelectorAll('.sc').forEach(s=>s.classList.remove('on'));document.getElementById(id).classList.add('on')}
+T.forEach(([id,t])=>setTimeout(()=>show(id),t));
+setTimeout(()=>{[...g.children].forEach((d,i)=>setTimeout(()=>d.classList.add('on'),i*280))},9300);
+setTimeout(()=>{document.getElementById('f1').style.width='47%';setTimeout(()=>document.getElementById('f2').style.width='86%',1500)},15600);
+setTimeout(()=>{const n=document.getElementById('n');let v=0;const iv=setInterval(()=>{v+=5;if(v>=255){v=255;clearInterval(iv)}n.textContent=v},50)},21600);
+</script></body></html>
