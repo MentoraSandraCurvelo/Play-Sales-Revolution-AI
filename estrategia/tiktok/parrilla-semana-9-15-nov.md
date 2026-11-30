@@ -77,3 +77,6 @@ DECIDIDO por Sandra (24 nov, opción A): en TikTok, quien comente CLAUDE recibe 
 ## Aviso de Isaía (29 nov): Sandra reactivó INSTAGRAM. TikTok sigue en pausa hasta orden de Sandra.
 Nuevo calendario IG (hora Colombia): lun 30 nov 12:30 reel 4 formas; mar 1 dic 6:30 p. m. carrusel 5 tareas; mié 2 dic 12:30 reel IAE; vie 4 dic 6:30 p. m. carrusel Claude en LinkedIn; sáb 5 dic 12:30 MATIA; lun 7 dic PROSPECTA; mar 8 dic carrusel plugin (nuevo, sin revisar); mié 9 dic correo; sáb 12 dic Alpina; lun 14 dic UDES; mié 16 dic IA agéntica.
 Si Sandra retoma TikTok, la parrilla se recalcula con estas fechas (TikTok siempre después de IG).
+
+## Aviso de Isaía (30 nov): hoy publica Giovanni, nada sale el lun 30. IG movió "4 formas" al jue 3 dic 12:30.
+TikTok: "4 formas" pasa del mar 1 dic al vie 4 dic, 6:30 p. m. El resto de la parrilla sigue igual.
