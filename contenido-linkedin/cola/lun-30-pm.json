@@ -1,47 +1,48 @@
 {
- "id": "lun-30-pm",
- "estado": "aprobado",
- "programado_bogota": "2026-11-30 15:00",
- "urn": null,
- "payload": {
-  "author": "urn:li:person:tsJbwdb3B2",
-  "commentary": "⭕ Una caja de compensación decidió que su gente no solo aprendiera IA, sino que trabajara con ella. Resultado: casi 1.100 horas al mes.\n\nHace unos meses, Fran Montero, director de Comfacesar, tomó una decisión que pocas organizaciones se atreven a tomar: invertir en sus profesionales para convertirlos en los profesionales del futuro.\n\nNo un curso más de IA. Un sistema de trabajo: más tiempo de calidad, más capacidad de análisis y decisiones co-creadas con inteligencia artificial, con la persona siempre al mando.\n\nHoy cerramos esa etapa con dos programas:\n\n⭕ IAM™ Intelligence, inteligencia artificial empresarial: 18 áreas trabajando con IA en sus procesos del día a día, con una línea base al inicio y una medición al cierre. 255 horas por semana, casi 1.100 horas al mes.\n⭕ IAM™ Ambassadors, embajadores de marca: colaboradores que fortalecen la narrativa corporativa y cuentan en LinkedIn, con su propia voz, lo que hace su organización.\n\nLo que no se ve en las fotos: este no fue el proyecto de un área. Fue el proyecto de todos.\n\nGracias, Fran, por creer en tu gente y liderarlo desde el primer día.\nGracias a María Elvira Marulanda, sponsor del proyecto, por abrir el camino.\nAl doctor Julio Acosta, que lo impulsó desde el área financiera.\nA nuestros embajadores Claudia Núñez, Rosa Elvira, Luciano Contreras y José Jaime Maya, que levantaron su voz por la marca.\nY a cada persona de las 18 áreas que se atrevió a hacerlo distinto.\n\nLa IA no reemplaza a tu gente. La vuelve imparable.\n\n¿En tu organización, quién está tomando la decisión de preparar a su gente para lo que viene?\n\n{hashtag|\\#|Comfacesar} {hashtag|\\#|CajasDeCompensacion} {hashtag|\\#|IAMIntelligence} {hashtag|\\#|IAMAmbassadors} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|EmbajadoresDeMarca} {hashtag|\\#|IAM}",
-  "visibility": "PUBLIC",
-  "distribution": {
-   "feedDistribution": "MAIN_FEED",
-   "targetEntities": [],
-   "thirdPartyDistributionChannels": []
+  "id": "lun-30-pm",
+  "estado": "publicado",
+  "programado_bogota": "2026-11-30 15:00",
+  "urn": "urn:li:ugcPost:7533260178981441536",
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "⭕ Una caja de compensación decidió que su gente no solo aprendiera IA, sino que trabajara con ella. Resultado: casi 1.100 horas al mes.\n\nHace unos meses, Fran Montero, director de Comfacesar, tomó una decisión que pocas organizaciones se atreven a tomar: invertir en sus profesionales para convertirlos en los profesionales del futuro.\n\nNo un curso más de IA. Un sistema de trabajo: más tiempo de calidad, más capacidad de análisis y decisiones co-creadas con inteligencia artificial, con la persona siempre al mando.\n\nHoy cerramos esa etapa con dos programas:\n\n⭕ IAM™ Intelligence, inteligencia artificial empresarial: 18 áreas trabajando con IA en sus procesos del día a día, con una línea base al inicio y una medición al cierre. 255 horas por semana, casi 1.100 horas al mes.\n⭕ IAM™ Ambassadors, embajadores de marca: colaboradores que fortalecen la narrativa corporativa y cuentan en LinkedIn, con su propia voz, lo que hace su organización.\n\nLo que no se ve en las fotos: este no fue el proyecto de un área. Fue el proyecto de todos.\n\nGracias, Fran, por creer en tu gente y liderarlo desde el primer día.\nGracias a María Elvira Marulanda, sponsor del proyecto, por abrir el camino.\nAl doctor Julio Acosta, que lo impulsó desde el área financiera.\nA nuestros embajadores Claudia Núñez, Rosa Elvira, Luciano Contreras y José Jaime Maya, que levantaron su voz por la marca.\nY a cada persona de las 18 áreas que se atrevió a hacerlo distinto.\n\nLa IA no reemplaza a tu gente. La vuelve imparable.\n\n¿En tu organización, quién está tomando la decisión de preparar a su gente para lo que viene?\n\n{hashtag|\\#|Comfacesar} {hashtag|\\#|CajasDeCompensacion} {hashtag|\\#|IAMIntelligence} {hashtag|\\#|IAMAmbassadors} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|EmbajadoresDeMarca} {hashtag|\\#|IAM}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
   },
-  "lifecycleState": "PUBLISHED",
-  "isReshareDisabledByAuthor": false
- },
- "documento": "contenido-linkedin/caso-comfacesar/carrusel-cierre-comfacesar.pdf",
- "titulo_documento": "Así cerramos IAM™ con Comfacesar",
- "nota": "Carrusel de cierre Comfacesar (excepción aprobada 27 nov: se nombra a Comfacesar y van las horas). Falta: etiquetas (nombres de Sandra), decisión INNOVAR, visto bueno final de Sandra. Pasa a 'aprobado' solo con su sí. | 27 nov: texto reescrito más profesional por pedido de Sandra (agradecimientos a Fran Montero y María Elvira, proyecto de todos). Etiquetas: Comfacesar, Fran Montero, María Elvira (apellido por confirmar). | 27 nov: Sandra no quiere el CTA \"Comenta INNOVAR\": se quitó de la lámina 7 (slide7-sin-cta.jpg) y va primer comentario según la regla. | 27 nov: Sandra aprobó la intro. Etiquetas: Comfacesar, Fran Montero (director de Comfacesar), María Elvira Marulanda (sponsor), Claudia Núñez, Rosa Elvira (apellido por confirmar), Luciano y José Jaime (apellidos por confirmar), Dr. Julio Acosta (financiero). Las etiquetas las pone Chrome al editar tras publicar. | 27 nov: Sandra aclaró que NO lo ha aprobado; vuelve a borrador hasta que vea la versión final. | 27 nov: Sandra APROBÓ texto y PDF. Primer comentario pendiente de su sí. | 27 nov: segundo comentario aprobado (sin Carlos Alfonso Echeverri). | 27 nov: primer comentario aprobado. Todo listo.",
- "primer_comentario": "Lo que más me enseñó este proyecto: la IA se adopta área por área, con una línea base al inicio y una persona que revisa y decide. ¿Por qué área empezarías tú en tu empresa?",
- "primer_comentario_estado": "aprobado",
- "etiquetas": {
-  "organizacion": "Comfacesar",
-  "en_el_post": [
-   "Frank David Montero (CEO; en el texto 'Fran Montero') linkedin.com/in/frank-david-m-67b51069",
-   "María Elvira Marulanda Fernández linkedin.com/in/maría-elvira-marulanda-fernández-258a33212",
-   "Julio Acosta Felizzola (sin URL en la lista; buscar)",
-   "Claudia Núñez linkedin.com/in/claudia-nuñez-2428741b7",
-   "Rosa Elvira Ustáriz Martínez linkedin.com/in/rosa-elvira-ustariz-martinez-87067285",
-   "José Luciano Contreras Jaime linkedin.com/in/jose-luciano-contreras-jaime-4951291b3",
-   "José Jaime Maya López linkedin.com/in/josé-jaime-maya-lópez-4163a2335"
-  ],
-  "segundo_comentario_propuesto": [
-   "Víctor Manuel Rueda Rodríguez linkedin.com/in/vmrabogado",
-   "Lacides Daza (buscar)",
-   "José Jaime Rodríguez (buscar)",
-   "Alemar Andrés Granadillo Vidal linkedin.com/in/alemar-andre-granadillo-vidal-736253b3"
-  ],
-  "fuente": "Dropbox /3-Clientes/1.Cerradas/2. IAM Social/2026/Comfacesar/Documentos Proveedores/Comfacesar - Embajadores de Marca.xlsx",
-  "nota_excluidos": "Carlos Alfonso Echeverri Herrera NO se etiqueta: nunca asistió al proyecto (Sandra, 27 nov)."
- },
- "aprobado_por": "Sandra",
- "aprobado_el": "2026-11-27",
- "segundo_comentario": "Y a todo nuestro equipo de embajadores, que también levantó su voz por la marca: Víctor Manuel Rueda, Lacides Daza, José Jaime Rodríguez y Alemar Andrés Granadillo. ¡Gracias por hacerlo posible!",
- "segundo_comentario_estado": "aprobado"
+  "documento": "contenido-linkedin/caso-comfacesar/carrusel-cierre-comfacesar.pdf",
+  "titulo_documento": "Así cerramos IAM™ con Comfacesar",
+  "nota": "Carrusel de cierre Comfacesar (excepción aprobada 27 nov: se nombra a Comfacesar y van las horas). Falta: etiquetas (nombres de Sandra), decisión INNOVAR, visto bueno final de Sandra. Pasa a 'aprobado' solo con su sí. | 27 nov: texto reescrito más profesional por pedido de Sandra (agradecimientos a Fran Montero y María Elvira, proyecto de todos). Etiquetas: Comfacesar, Fran Montero, María Elvira (apellido por confirmar). | 27 nov: Sandra no quiere el CTA \"Comenta INNOVAR\": se quitó de la lámina 7 (slide7-sin-cta.jpg) y va primer comentario según la regla. | 27 nov: Sandra aprobó la intro. Etiquetas: Comfacesar, Fran Montero (director de Comfacesar), María Elvira Marulanda (sponsor), Claudia Núñez, Rosa Elvira (apellido por confirmar), Luciano y José Jaime (apellidos por confirmar), Dr. Julio Acosta (financiero). Las etiquetas las pone Chrome al editar tras publicar. | 27 nov: Sandra aclaró que NO lo ha aprobado; vuelve a borrador hasta que vea la versión final. | 27 nov: Sandra APROBÓ texto y PDF. Primer comentario pendiente de su sí. | 27 nov: segundo comentario aprobado (sin Carlos Alfonso Echeverri). | 27 nov: primer comentario aprobado. Todo listo.",
+  "primer_comentario": "Lo que más me enseñó este proyecto: la IA se adopta área por área, con una línea base al inicio y una persona que revisa y decide. ¿Por qué área empezarías tú en tu empresa?",
+  "primer_comentario_estado": "aprobado",
+  "etiquetas": {
+    "organizacion": "Comfacesar",
+    "en_el_post": [
+      "Frank David Montero (CEO; en el texto 'Fran Montero') linkedin.com/in/frank-david-m-67b51069",
+      "María Elvira Marulanda Fernández linkedin.com/in/maría-elvira-marulanda-fernández-258a33212",
+      "Julio Acosta Felizzola (sin URL en la lista; buscar)",
+      "Claudia Núñez linkedin.com/in/claudia-nuñez-2428741b7",
+      "Rosa Elvira Ustáriz Martínez linkedin.com/in/rosa-elvira-ustariz-martinez-87067285",
+      "José Luciano Contreras Jaime linkedin.com/in/jose-luciano-contreras-jaime-4951291b3",
+      "José Jaime Maya López linkedin.com/in/josé-jaime-maya-lópez-4163a2335"
+    ],
+    "segundo_comentario_propuesto": [
+      "Víctor Manuel Rueda Rodríguez linkedin.com/in/vmrabogado",
+      "Lacides Daza (buscar)",
+      "José Jaime Rodríguez (buscar)",
+      "Alemar Andrés Granadillo Vidal linkedin.com/in/alemar-andre-granadillo-vidal-736253b3"
+    ],
+    "fuente": "Dropbox /3-Clientes/1.Cerradas/2. IAM Social/2026/Comfacesar/Documentos Proveedores/Comfacesar - Embajadores de Marca.xlsx",
+    "nota_excluidos": "Carlos Alfonso Echeverri Herrera NO se etiqueta: nunca asistió al proyecto (Sandra, 27 nov)."
+  },
+  "aprobado_por": "Sandra",
+  "aprobado_el": "2026-11-27",
+  "segundo_comentario": "Y a todo nuestro equipo de embajadores, que también levantó su voz por la marca: Víctor Manuel Rueda, Lacides Daza, José Jaime Rodríguez y Alemar Andrés Granadillo. ¡Gracias por hacerlo posible!",
+  "segundo_comentario_estado": "aprobado",
+  "publicado_utc": "2026-11-30T20:06:28+00:00"
 }
