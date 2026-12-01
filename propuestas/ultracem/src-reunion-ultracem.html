@@ -285,23 +285,25 @@ table{border-collapse:collapse;width:100%}
 @property --p{syntax:'<number>';inherits:false;initial-value:0}
 @media (max-width:900px){.lpgrid{grid-template-columns:minmax(0,1fr)}.lane{grid-template-columns:minmax(0,1fr)}.lpk{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){.dotlive,.st.p i{animation:none}.truck,.ring{transition:none}}
-.tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;position:relative}
+.tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;position:relative}
+.tl li.gov .tn{background:#0A0A0A;box-shadow:0 0 0 2px #0A0A0A}
+.tl li.gov div{border-top-color:#0A0A0A}
 .tl::before{content:"";position:absolute;left:0;right:0;top:27px;height:4px;background:#E4E4E7}
 .tl::after{content:"";position:absolute;left:0;top:27px;height:4px;width:var(--tw,100%);background:var(--red);transition:width 2.4s ease}
-.anim .tl::after{--tw:0}.anim.on .tl::after{--tw:83%}
+.anim .tl::after{--tw:0}.anim.on .tl::after{--tw:86%}
 .tl li{position:relative;z-index:1;display:grid;gap:10px;align-content:start;opacity:1;transform:none;transition:opacity .5s ease,transform .5s ease}
 .anim .tl li{opacity:0;transform:translateY(12px)}.anim.on .tl li{opacity:1;transform:none}
-.anim.on .tl li:nth-child(2){transition-delay:.4s}.anim.on .tl li:nth-child(3){transition-delay:.8s}.anim.on .tl li:nth-child(4){transition-delay:1.2s}.anim.on .tl li:nth-child(5){transition-delay:1.6s}.anim.on .tl li:nth-child(6){transition-delay:2s}
+.anim.on .tl li:nth-child(2){transition-delay:.4s}.anim.on .tl li:nth-child(3){transition-delay:.8s}.anim.on .tl li:nth-child(4){transition-delay:1.2s}.anim.on .tl li:nth-child(5){transition-delay:1.6s}.anim.on .tl li:nth-child(6){transition-delay:2s}.anim.on .tl li:nth-child(7){transition-delay:2.4s}
 .tn{width:58px;height:58px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:700 22px var(--display);border:4px solid #fff;box-shadow:0 0 0 2px var(--red)}
 .tl li div{background:#fff;border:1px solid var(--line);border-top:5px solid var(--red);padding:12px;display:grid;gap:6px}
 .tl li b{font-size:17px}
-.tl li p{font-size:16px;color:var(--fg2)}
+.tl li p{font-size:15px;color:var(--fg2)}
 .tl li em{font-style:normal;font-size:14px;font-weight:700;color:var(--red-deep)}
 .tl li.f2 .tn{background:#fff;color:var(--red);border:3px dashed var(--red);box-shadow:none;font-size:16px}
 .tl li.f2 div{border-top:5px dashed #8A8A8A;background:#F7F7F8}
 .tl li.f2 em{color:#555}
 @media (max-width:900px){.tl{grid-template-columns:minmax(0,1fr)}.tl::before,.tl::after{display:none}.tl li{grid-template-columns:58px minmax(0,1fr)}}
-@media (prefers-reduced-motion:reduce){.anim .tl li{opacity:1;transform:none}.anim .tl::after{--tw:83%}}
+@media (prefers-reduced-motion:reduce){.anim .tl li{opacity:1;transform:none}.anim .tl::after{--tw:86%}}
 .progress{position:fixed;top:0;left:0;right:0;height:5px;background:rgba(10,10,10,.08);z-index:50}
 .progress i{display:block;height:100%;width:0;background:var(--red)}
 .nav{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:16px;z-index:50;display:flex;gap:8px;align-items:center;background:var(--ink);color:#fff;border-radius:999px;padding:6px 8px 6px 16px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px}
@@ -428,13 +430,14 @@ table{border-collapse:collapse;width:100%}
 <section class="slide reveal anim" id="ruta">
   <div class="bar"><h2>Sin tocar sus sistemas actuales · así se construye, paso a paso</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · Ultracem 2026</span></div>
   <div class="body">
-    <p class="callout">En esta fase <b>no se toca ningún sistema de información de Ultracem</b>. Cada líder construye su propio macroproceso con la información que ya maneja, adaptado a su forma de pensar y de decidir. La conexión con los sistemas es una segunda fase, opcional.</p>
+    <p class="callout">En esta fase <b>no se toca ningún sistema de información de Ultracem</b>. Cada líder construye su propio macroproceso con la información que ya maneja, adaptado a su forma de pensar y de decidir. Al cierre se inicia el plan de gobernanza de la IA, y la conexión con los sistemas es una segunda fase, opcional.</p>
     <ol class="tl">
       <li><span class="tn">1</span><div><b>Mapear el proceso tal como es hoy</b><p>Con cada líder, sesión 1 a 1: tareas, tiempos y frecuencia. La línea base.</p><em>Pensamiento crítico</em></div></li>
       <li><span class="tn">2</span><div><b>Encontrar dónde está roto</b><p>Reprocesos, esperas y pasos manuales. Primero se arregla el proceso, después se le pone IA.</p><em>Pensamiento crítico</em></div></li>
       <li><span class="tn">3</span><div><b>Rediseñarlo</b><p>Qué hace el agente, qué decide la persona y dónde va la aprobación humana.</p><em>Pensamiento estratégico</em></div></li>
       <li><span class="tn">4</span><div><b>El líder construye su agente y su tablero</b><p>Sobre sus propios archivos, correos y reportes. Lo mismo que ya ve hoy, organizado a su manera.</p><em>Pensamiento creativo</em></div></li>
       <li><span class="tn">5</span><div><b>Medir y liberar</b><p>Horas recuperadas frente a la línea base, en el índice IAE™ de cada semana.</p><em>Resultado medible</em></div></li>
+      <li class="gov"><span class="tn">6</span><div><b>Inicio del plan de gobernanza de la IA</b><p>Al cierre de la fase 1: quién usa la IA, en qué procesos, con qué datos y dónde va la revisión humana. Es el punto de partida; se consolida después.</p><em>Cierre de la fase 1</em></div></li>
       <li class="f2"><span class="tn">2.ª</span><div><b>Fase 2, opcional: hiperconectividad</b><p>Cuando el proceso ya funciona, se conecta con el ERP y los sistemas de la empresa, junto con el área de Tecnología.</p><em>Siguiente fase</em></div></li>
     </ol>
     <p class="alert">⭕ Primero la gente y el proceso, después la tecnología. Si se conecta un proceso roto, la IA solo amplifica el problema.</p>
