@@ -80,3 +80,5 @@ Si Sandra retoma TikTok, la parrilla se recalcula con estas fechas (TikTok siemp
 
 ## Aviso de Isaía (30 nov): hoy publica Giovanni, nada sale el lun 30. IG movió "4 formas" al jue 3 dic 12:30.
 TikTok: "4 formas" pasa del mar 1 dic al vie 4 dic, 6:30 p. m. El resto de la parrilla sigue igual.
+
+## Aviso de Isaía (1 dic): salió en IG el carrusel "5 tareas" (https://www.instagram.com/p/DgbJunFJWPE/). Mié 2 dic sale el reel IAE en IG. Nada cambia en TikTok (ninguno de los 2 va a TikTok).
