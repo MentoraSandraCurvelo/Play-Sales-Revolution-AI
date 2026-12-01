@@ -496,7 +496,7 @@ table{border-collapse:collapse;width:100%}
     b.addEventListener('click',function(){ tabs.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-selected','false')}); pans.querySelectorAll('.ppanel').forEach(function(x){x.hidden=true}); b.setAttribute('aria-selected','true'); d.hidden=false; });
   });
 
-  var FR=[['Comercial',76,+3.4],['Canal ferretero',71,+2.8],['Concretos',64,+2.1],['Logística',58,+1.5],['Planta',49,+0.8],['Calidad',67,+2.4],['Sostenibilidad',73,+3.0],['Finanzas',69,+2.2],['Talento',55,-0.4]];
+  var FR=[['Comercial',76,+3.4],['Canal ferretero',71,+2.8],['Concretos',64,+2.1],['Logística',58,+1.5],['Planta',49,+0.8],['Calidad',67,+2.4],['Sostenibilidad',73,+3.0],['Finanzas',69,+2.2],['Talento',58,+0.9]];
   function semc(v){ return v>=70?['#2BD46A','#17853D','#5BE08C','#0F5C2A']:v>=40?['#FFC93A','#C99300','#FFDA70','#8A6400']:['#FF5050','#B00000','#FF8080','#700000']; }
   function f1(x){ return x.toFixed(1).replace('.',','); }
   var th=''; FR.forEach(function(f){ th+='<span>'+f[0].toUpperCase()+' '+f1(f[1])+' <b class="'+(f[2]>=0?'up':'dn')+'">'+(f[2]>=0?'▲ +':'▼ ')+f1(f[2])+'</b></span>'; });
@@ -523,7 +523,7 @@ table{border-collapse:collapse;width:100%}
 
   var MP=[['COMERCIALES'],['Venta canal ferretero y distribuidores','Comercial',7,5,21,76,+3],['Grandes obras y proyectos de infraestructura','Comercial',5,3,12,66,+2],['Autogestión del cliente (Vanesa)','Servicio al cliente',4,3,9,71,+2],
           ['OPERATIVOS'],['Producción de cemento en Galapa','Planta',8,3,11,49,+1],['Concreto premezclado y despachos','Concretos',7,4,18,64,+2],['Calidad y laboratorio','Calidad',6,4,13,67,+2],
-          ['SOSTENIBILIDAD Y APOYO'],['Camino a Cero y certificaciones','Sostenibilidad',5,4,14,73,+3],['Cartera y finanzas','Finanzas',7,5,19,69,+2],['Talento humano y Campus Ultra','Talento',5,2,6,55,-1]];
+          ['SOSTENIBILIDAD Y APOYO'],['Camino a Cero y certificaciones','Sostenibilidad',5,4,14,73,+3],['Cartera y finanzas','Finanzas',7,5,19,69,+2],['Talento humano y Campus Ultra','Talento',5,3,8,58,+1]];
   var mh=''; MP.forEach(function(m){ if(m.length===1){ mh+='<tr class="grp"><td colspan="7">PROCESOS '+m[0]+'</td></tr>'; return; }
     var pct=Math.round(m[3]/m[2]*100), st=m[5]>=70?G+'Instalada'+E:m[5]>=40?Y+'Adoptando'+E:R+'Arrancando'+E;
     mh+='<tr><td><b>'+m[0]+'</b><br><span class="src">'+m[1]+'</span></td><td>'+m[2]+'</td><td><div class="mpbar"><i style="--w:'+pct+'%"></i></div><span class="src">'+m[3]+' de '+m[2]+' · '+pct+'%</span></td><td>'+m[4]+' h</td><td><b>'+m[5]+'</b></td><td class="'+(m[6]>=0?'tr-up':'tr-dn')+'">'+(m[6]>=0?'▲ +':'▼ ')+m[6]+'</td><td>'+st+'</td></tr>'; });
