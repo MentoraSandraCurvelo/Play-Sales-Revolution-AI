@@ -266,6 +266,9 @@ table{border-collapse:collapse;width:100%}
 .lplog .log{display:grid;gap:6px}
 .lplog .ev{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:8px;align-items:center;font-size:14px;color:#E8EEF5;border-left:3px solid #4BE07A;padding:4px 8px;background:#0E1520;border-radius:6px;animation:fadein .4s ease}
 .lplog .ev.n2{border-left-color:#F2B233}
+.lplog .ev{font-size:15px;line-height:1.4}
+.lpause{background:#fff;color:#0A0A0A;border:0;border-radius:6px;padding:6px 12px;font:700 14px var(--body);cursor:pointer}
+.lpause[aria-pressed="true"]{background:#4BE07A}
 .lplog time{color:#7F93AA;font-variant-numeric:tabular-nums}
 .lplog button{background:#4BE07A;color:#0A2A12;border:0;border-radius:6px;padding:4px 8px;font:700 13px var(--body);cursor:pointer}
 .lplog button.done{background:#24364F;color:#9FB0C3;cursor:default}
@@ -581,7 +584,7 @@ table{border-collapse:collapse;width:100%}
   LIVE.forEach(function(p,i){
     var b=document.createElement('button'); b.type='button'; b.setAttribute('role','tab'); b.id='pt'+i; b.setAttribute('aria-controls','pp'+i); b.setAttribute('aria-selected',i===0?'true':'false'); b.textContent=(i+1)+'. '+p.t; tabs.appendChild(b);
     var d=document.createElement('div'); d.className='ppanel lp'; d.id='pp'+i; d.setAttribute('role','tabpanel'); d.setAttribute('aria-labelledby','pt'+i); if(i) d.hidden=true;
-    var h='<div class="lphead"><span><span class="dotlive"></span> AGENTE EN EJECUCIÓN · <b>'+p.ag+'</b></span><span class="out">DATOS SIMULADOS</span></div><div class="lpk">';
+    var h='<div class="lphead"><span><span class="dotlive"></span> AGENTE EN EJECUCIÓN · <b>'+p.ag+'</b></span><span style="display:flex;gap:8px;align-items:center"><button type="button" class="lpause" aria-pressed="false">⏸ Pausar</button><span class="out">DATOS SIMULADOS</span></span></div><div class="lpk">';
     p.k.forEach(function(k,j){ h+='<div><span class="v" id="k'+i+'_'+j+'">'+(typeof k[1]==='number'?k[1].toLocaleString('es-CO'):k[1])+'</span><span class="l">'+k[0]+'</span></div>'; });
     h+='</div>';
     if(p.viz==='lanes'){ h+='<div class="lanes">'; [['Planta Barranquilla','Obra 1 · VIS','M-12'],['Planta Barranquilla','Obra 2 · puente','M-07'],['Planta Cartagena','Obra 2 · puente','M-21'],['Planta Santa Marta','Obra 3 · C. comercial','M-33']].forEach(function(l,j){ h+='<div class="lane"><span class="from">'+l[0]+'</span><div class="road"><span class="truck" id="tr'+j+'">🚛 '+l[2]+'</span></div><span class="to">'+l[1]+' · <b id="eta'+j+'">--</b></span></div>'; }); h+='</div>'; }
@@ -596,18 +599,19 @@ table{border-collapse:collapse;width:100%}
       e.innerHTML='<time>'+now()+'</time><span>'+txt+'</span>'+(n2?'<button type="button">Aprobar</button>':''); var bt=e.querySelector('button'); if(bt) bt.onclick=function(){ bt.textContent='Aprobado ✓'; bt.disabled=true; bt.className='done'; };
       L.insertBefore(e,L.firstChild); while(L.children.length>7) L.removeChild(L.lastChild); }
     st.step=function(){
-      if(st.j>=p.rows.length){ st.j=0; p.rows.forEach(function(r,j){ var row=document.getElementById('r'+i+'_'+j); row.className=''; row.querySelector('.res').innerHTML=Q; }); return; }
+      if(st.j>=p.rows.length){ st.wait=(st.wait||0)+1; if(st.wait<3) return; st.wait=0; st.j=0; p.rows.forEach(function(r,j){ var row=document.getElementById('r'+i+'_'+j); row.className=''; row.querySelector('.res').innerHTML=Q; }); return; }
       var r=p.rows[st.j], row=document.getElementById('r'+i+'_'+st.j); row.className='proc'; row.querySelector('.res').innerHTML=P; var jj=st.j; st.j++;
-      setTimeout(function(){ row.className='ok'; row.querySelector('.res').innerHTML=r[5]; log(r[6],r[7]); bump(); },1100);
+      setTimeout(function(){ row.className='ok'; row.querySelector('.res').innerHTML=r[5]; log(r[6],r[7]); bump(); },2200);
     };
     st.final=function(){ p.rows.forEach(function(r,j){ document.getElementById('r'+i+'_'+j).querySelector('.res').innerHTML=r[5]; log(r[6],r[7]); }); };
     runners.push(st);
     b.addEventListener('click',function(){ tabs.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-selected','false')}); pans.querySelectorAll('.ppanel').forEach(function(x){x.hidden=true}); b.setAttribute('aria-selected','true'); d.hidden=false; active=i; });
   });
-  var active=0;
+  var active=0, paused=false;
+  document.querySelectorAll('.lpause').forEach(function(btn){ btn.addEventListener('click',function(){ paused=!paused; document.querySelectorAll('.lpause').forEach(function(x){ x.textContent=paused?'▶ Reanudar':'⏸ Pausar'; x.setAttribute('aria-pressed',paused?'true':'false'); }); }); });
   if(reduce){ runners.forEach(function(r){ r.final(); }); document.querySelectorAll('.ring').forEach(function(g){ g.style.setProperty('--p',g.dataset.v); }); }
   else {
-    setInterval(function(){ runners[active].step(); },2300);
+    setInterval(function(){ if(!paused) runners[active].step(); },7000);
     runners.forEach(function(r){ r.step(); });
     setTimeout(function(){ document.querySelectorAll('.ring').forEach(function(g){ g.style.setProperty('--p',g.dataset.v); }); },400);
     var eta=[18,34,12,46];
