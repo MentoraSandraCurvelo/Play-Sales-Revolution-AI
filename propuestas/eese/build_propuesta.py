@@ -89,16 +89,16 @@ S.append(section('dark', '''  <div class="cover">
   <p class="sign">Sandra Curvelo · Founder &amp; CSO, IAM™ · Preparada para Jaime Arturo, Karen y el equipo de EESE Ingeniería S.A.S. · Diciembre 2026</p>''', ' aria-label="Portada"'))
 
 # 2 Momento
-S.append(section('reveal', '  ' + bar('El momento de EESE: 30 años de criterio estructural, ahora con IA agéntica') + '''
+S.append(section('reveal', '  ' + bar('Por qué ahora para EESE') + '''
   <div class="body">
-    <p class="callout">EESE ya domina el software de cálculo. La oportunidad está en <b>todo lo que rodea al cálculo</b>: propuestas, versiones, correos, actas, informes y el conocimiento acumulado en 30 años de proyectos.</p>
+    <p class="callout">EESE ya domina el software de cálculo. La oportunidad está en <b>todo lo que rodea al cálculo</b>: ofertas, versiones, correos, actas, informes y el conocimiento acumulado en décadas de proyectos.</p>
     <div class="cards c3">
-      <div class="card k"><span class="big"><span data-count="33">33</span>%</span><p><b>de las aplicaciones empresariales</b> incluirá IA agéntica en 2028, frente a menos del 1% en 2024.</p><span class="s">Gartner, octubre 2024</span></div>
-      <div class="card k"><span class="big"><span data-count="15">15</span>%</span><p><b>de las decisiones operativas</b> del día a día las tomarán agentes de IA de forma autónoma en 2028.</p><span class="s">Gartner, octubre 2024</span></div>
-      <div class="card k"><span class="big">+<span data-count="40">40</span>%</span><p><b>de los proyectos de IA agéntica</b> se cancelará a 2027 por costos, valor poco claro o controles de riesgo insuficientes.</p><span class="s">Gartner, junio 2025</span></div>
+      <div class="card"><h3>Proyectos más grandes y más exigentes</h3><p>Torres, naves, estadios y clientes internacionales, con correos y versiones que llegan por varios frentes y en otros idiomas.</p></div>
+      <div class="card"><h3>Un criterio que debe quedar escrito</h3><p>Lo que sabe el director no está todo en los libros. Documentarlo es la forma de que el equipo crezca sin depender de una sola persona.</p></div>
+      <div class="card"><h3>Un momento natural para arrancar</h3><p>Diciembre con la dirección, mientras el equipo cierra entregas, y enero con todos, sin frenar la operación.</p></div>
     </div>
     <p class="alert">⭕ La IA no calcula ni firma una estructura: eso sigue siendo criterio y responsabilidad del ingeniero. Lo que hace es liberar las horas del equipo para la ingeniería.</p>
-    <p class="src">Fuentes: Gartner, comunicados de octubre 2024 y junio 2025 · eeseingenieria.com, consultado el 1 de diciembre de 2026 · Reunión IAM™ con EESE Ingeniería, 1 de diciembre de 2026.</p>
+    <p class="src">Fuentes: eeseingenieria.com, consultado el 1 de diciembre de 2026 · Reunión IAM™ con EESE Ingeniería, 1 de diciembre de 2026.</p>
   </div>'''))
 
 # 3 Qué es
@@ -163,25 +163,44 @@ S.append(section('reveal', '  ' + bar('El proceso que mapeamos con Jaime Arturo:
     <div class="pains">
       <div><b>Correos al destinatario equivocado</b><span>El cliente escribe a quien conoce, no a quien lleva el proyecto.</span><em>→ Agente administrativo · Prueba 4</em></div>
       <div><b>Versión arquitectónica desactualizada</b><span>Se diseña con la versión vieja y se pierde el trabajo.</span><em>→ Agente de control de versiones · Prueba 2</em></div>
-      <div><b>El conocimiento vive en una sola cabeza</b><span>El equipo depende del director para decidir.</span><em>→ Base de conocimiento del director</em></div>
+      <div><b>El criterio del director, para todo el equipo</b><span>Hoy las respuestas difíciles pasan por una sola persona.</span><em>→ Base de conocimiento del director</em></div>
       <div><b>"Yo no dije eso"</b><span>Lo acordado con el cliente no queda escrito.</span><em>→ Agente de actas de reunión</em></div>
       <div><b>Archivo ordenado por años</b><span>Las experiencias se piden por logros y por producto.</span><em>→ Agente de archivo por logros</em></div>
-      <div><b>Propuestas que toman días</b><span>Alcance, tarifa y cronograma armados a mano.</span><em>→ Agente comercial · Prueba 1</em></div>
+      <div><b>Ofertas que toman días</b><span>Alcance, valor y cronograma armados a mano.</span><em>→ Agente de ofertas · Prueba 1</em></div>
     </div>
     <p class="src">Fuente: reunión IAM™ con EESE Ingeniería, 1 de diciembre de 2026. El mapa se valida paso a paso en las sesiones de diagnóstico.</p>
   </div>''', ' id="proceso"'))
 S[-1] = S[-1].replace('class="slide reveal"', 'class="slide reveal anim"', 1)
+
+# 6b Conocimiento del director
+S.append(section('dark reveal', '  ' + bar('El criterio de 38 años, convertido en sistema para el equipo', '<span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2027</span>', True) + '''
+  <div class="body">
+    <p style="color:#E6E6E6;font-size:22px">Hay respuestas que no están en ningún libro: están en décadas de proyectos, informes y decisiones. El programa las documenta para que el equipo las use todos los días, <b style="color:#fff">y quedan en EESE.</b></p>
+    <div class="strip" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+      <div><b data-count="38">38</b><span>años de ejercicio del director</span></div>
+      <div><b>500+</b><span>proyectos diseñados</span></div>
+      <div><b>2 TB</b><span>de biblioteca técnica</span></div>
+      <div><b data-count="1">1</b><span>base de conocimiento de la firma</span></div>
+    </div>
+    <div class="cards c4">
+      <div class="card"><h3 style="color:#C00000">Qué se captura</h3><p>Criterios de diseño, informes modelo, ofertas especiales y las respuestas a las consultas que más se repiten.</p></div>
+      <div class="card"><h3 style="color:#C00000">De dónde sale</h3><p>Sesiones con la dirección desde diciembre, el archivo ordenado por logros y las reuniones grabadas con aviso.</p></div>
+      <div class="card"><h3 style="color:#C00000">Cómo lo usa el equipo</h3><p>Un asistente que responde con el criterio de EESE, cita el proyecto o la norma de origen y escala al director lo que no sabe.</p></div>
+      <div class="card"><h3 style="color:#C00000">Para quién queda</h3><p>Es propiedad de EESE y la base para formar a cada ingeniero nuevo que llegue a la firma.</p></div>
+    </div>
+    <p class="src" style="color:#BDBDBD">Fuente: reunión IAM™ con EESE Ingeniería, 1 de diciembre de 2026.</p>
+  </div>''', ' id="criterio"'))
 
 # 7 Agentes priorizados
 S.append(section('reveal', '  ' + bar('6 agentes priorizados para EESE') + '''
   <div class="body">
     <p class="callout">Las 3 áreas trabajan con mentoría ilimitada. Estos son los <b>agentes de mayor impacto</b> que se construyen sobre la operación real de EESE, con su nivel de autonomía.</p>
     <div class="tracks">
-      <div class="track"><span class="no">1</span><img src="{{GLOBITO}}" alt=""><div><h3>Propuestas a constructoras</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 1</span></div></div><p>Arma alcance, tarifa por m² y cronograma, hace seguimiento y deja la propuesta lista para el director.</p></div>
+      <div class="track"><span class="no">1</span><img src="{{GLOBITO}}" alt=""><div><h3>Ofertas con el criterio del director</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 1</span></div></div><p>Arma la oferta con las ofertas modelo del director y se la deja lista para ajustar el valor y firmar.</p></div>
       <div class="track"><span class="no">2</span><img src="{{GLOBITO}}" alt=""><div><h3>Proyectos y revisión NSR-10</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 2</span></div></div><p>Controla versiones de arquitectura, aplica la lista de chequeo NSR-10 y alerta los planos afectados.</p></div>
       <div class="track"><span class="no">3</span><img src="{{GLOBITO}}" alt=""><div><h3>Patología y vulnerabilidad</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 3</span></div></div><p>Convierte notas, fotos y mediciones de campo en el borrador del informe, para revisión y firma.</p></div>
       <div class="track"><span class="no">4</span><img src="{{GLOBITO}}" alt=""><div><h3>Actas de reunión con clientes</h3><div class="pills"><span class="pill d">N1</span><span class="pill">Administrativa</span></div></div><p>Con aviso a los asistentes, transcribe y envía el acta con compromisos y fechas al cerrar la reunión.</p></div>
-      <div class="track"><span class="no">5</span><img src="{{GLOBITO}}" alt=""><div><h3>Rutina administrativa: de la aceptación al arranque</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 4</span></div></div><p>Radica la aceptación, prepara contrato, pólizas, cuenta de cobro y carta de bienvenida, y agenda el arranque.</p></div>
+      <div class="track"><span class="no">5</span><img src="{{GLOBITO}}" alt=""><div><h3>Rutina administrativa: de la aceptación al arranque</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 4</span></div></div><p>Radica la aceptación, prepara contrato, pólizas, cuenta de cobro y bienvenida, y agenda el arranque. Responde en el idioma del cliente, con el tono del director.</p></div>
       <div class="track"><span class="no">6</span><img src="{{GLOBITO}}" alt=""><div><h3>Archivo por logros y base de conocimiento</h3><div class="pills"><span class="pill d">N1</span><span class="pill">Gestión documental</span></div></div><p>Clasifica el archivo histórico por producto y logro, y documenta el criterio técnico del director.</p></div>
     </div>
   </div>'''))
@@ -192,6 +211,7 @@ S.append(section('reveal', '  ' + bar('4 pruebas de concepto en vivo · agentes 
     <div class="tabs" role="tablist" aria-label="Pruebas de concepto" id="poctabs"></div>
     <div id="pocpanels"></div>
     <p class="src">Datos simulados con la estructura típica de una firma de ingeniería estructural. Clientes, proyectos, nombres y cifras son ficticios. La IA propone y el ingeniero revisa y firma. Los tiempos de antes y después se miden con la línea base de enero.</p>
+    <p class="alert">⭕ Los agentes trabajan solo con las normas, los informes y los criterios de EESE, citan la fuente de cada dato y no se salen de esos parámetros. El ingeniero firma.</p>
   </div>'''))
 
 # 9 Gobernanza
@@ -209,7 +229,7 @@ S.append(section('reveal', '  ' + bar('Plan de gobernanza de la IA: desde el dí
       <div class="card"><h3>Capa 2 · Semanas 2 a 6</h3><p><b>Registro de agentes</b>: dueño, datos, nivel de autonomía y punto de aprobación humana.</p></div>
       <div class="card"><h3>Capa 3 · Semanas 4 a 9</h3><p><b>Medición y comité</b>: tablero IAE™, alertas de uso y comité mensual liderado por la sponsor.</p></div>
     </div>
-    <p class="alert">⭕ Toda decisión técnica, financiera o legal la firma una persona. La IA no reemplaza el criterio estructural.</p>
+    <p class="alert">⭕ Toda decisión técnica, financiera o legal la firma una persona. Los agentes trabajan con fuentes de EESE y citan cada dato: así se evita que la IA invente.</p>
     <p class="src">Marcos de referencia: ISO/IEC 42001:2023, NIST AI RMF 1.0 (2023), CONPES 4144 de 2025 y Ley 1581 de 2012. IAM™ adapta su lógica a EESE; no es una certificación.</p>
   </div>'''))
 
@@ -221,7 +241,7 @@ S.append(section('reveal anim', '  ' + bar('Cronograma 2 meses · Mapa de calor 
       <table class="heat" id="crono"><thead><tr><th style="text-align:left;padding-left:10px">Actividad</th></tr></thead><tbody></tbody>
       <tfoot><tr><td></td><td colspan="2" class="ph3">DICIEMBRE · CORTESÍA, NO CUENTA EN EL PLAZO</td><td colspan="9" class="ph2">2 MESES OFICIALES · 16 DE ENERO AL 16 DE MARZO DE 2027</td><td class="ph1">CIERRE FASE 1</td></tr></tfoot></table>
     </div>
-    <p class="src">Columnas = semana que inicia ese lunes. En diciembre se hace el kickoff y se trabaja con la dirección; las sesiones quedan abiertas para quien quiera adelantar, sin contar en el plazo. El conteo oficial de 2 meses va del 16 de enero al 16 de marzo. Del 17 al 31 de marzo, estabilización de procesos sin costo y cierre de la fase 1.</p>
+    <p class="src">Las sesiones de la dirección se concentran en diciembre y enero. Columnas = semana que inicia ese lunes. En diciembre se hace el kickoff y se trabaja con la dirección; las sesiones quedan abiertas para quien quiera adelantar, sin contar en el plazo. El conteo oficial de 2 meses va del 16 de enero al 16 de marzo. Del 17 al 31 de marzo, estabilización de procesos sin costo y cierre de la fase 1.</p>
   </div>'''))
 
 
@@ -249,35 +269,26 @@ m3 = re.search(r'<section class="slide reveal">\s*<div class="bar"><h2>Caso docu
 S.append(m3 + '\n')
 
 
-# 13b Proyección: las mismas horas a tres tarifas (como Comfacesar)
-S.append(section('reveal anim', '  ' + bar('La cuenta: las mismas horas, valoradas a tres tarifas', '<span class="tag"><img src="{{GLOBITO}}" alt="">Proyección simulada</span>') + """
+# 13b Proyección en horas (sin salarios)
+S.append(section('reveal anim', '  ' + bar('Las horas que vuelven a la ingeniería', '<span class="tag"><img src="{{GLOBITO}}" alt="">Proyección simulada</span>') + '''
   <div class="body">
     <p class="callout"><b>60 horas por semana</b> recuperadas: 12 personas × 5 h, el ritmo medido en Comfacesar. Son <b>3.120 horas al año</b>, el equivalente a 1,4 profesionales de tiempo completo que EESE no tiene que contratar.</p>
     <div class="cards c2" style="align-items:center">
-      <div style="min-width:0">
-        <svg viewBox="0 0 640 330" class="vchart" role="img" aria-label="Valor acumulado a 12 meses de las horas recuperadas: 156, 261 y 469 millones según la tarifa">
-          <g id="vgrid"></g>
-          <path class="vl v3" id="vl3" d=""></path><path class="vl v2" id="vl2" d=""></path><path class="vl v1" id="vl1" d=""></path>
-          <text id="vt3" class="vlab" fill="#0A0A0A">$469,0 M</text><text id="vt2" class="vlab" fill="#8B0000">$260,6 M</text><text id="vt1" class="vlab" fill="#C00000">$156,3 M</text>
-        </svg>
-        <div class="legend"><span><i style="background:#C00000"></i>Tarifa profesional</span><span><i style="background:#8B0000"></i>Tarifa directiva</span><span><i style="background:#0A0A0A"></i>Tarifa dirección general</span></div>
+      <div style="display:grid;gap:12px">
+        <h3 style="font-family:var(--display);font-size:22px">Horas por semana, por área</h3>
+        <div class="hb"><span>Diseño estructural · 6 personas</span><div class="t"><i style="--w:100%"></i></div><b style="white-space:nowrap">30 h</b></div>
+        <div class="hb"><span>Administrativa y financiera · 3</span><div class="t"><i style="--w:50%"></i></div><b style="white-space:nowrap">15 h</b></div>
+        <div class="hb"><span>Gestión documental · 2</span><div class="t"><i style="--w:33%"></i></div><b style="white-space:nowrap">10 h</b></div>
+        <div class="hb"><span>Dirección · 1</span><div class="t"><i style="--w:17%"></i></div><b style="white-space:nowrap">5 h</b></div>
       </div>
       <div style="display:grid;gap:12px">
-        <div class="card k"><span class="big" style="font-size:clamp(34px,3.8vw,48px)">$156,3 M</span><p><b>Piso verificable</b> a 12 meses, a tarifa profesional: $50.110 la hora</p></div>
-        <div class="card k"><span class="big" style="font-size:clamp(34px,3.8vw,48px)">4,6×</span><p><b>la inversión</b> de $33.800.000, en el escenario más bajo</p></div>
-        <div class="card k"><span class="big" style="font-size:clamp(34px,3.8vw,48px)">≈ 11 semanas</span><p><b>para recuperar la inversión</b> a tarifa profesional</p></div>
+        <div class="card k"><span class="big" style="font-size:clamp(34px,3.8vw,48px)">3.120 h</span><p><b>al año</b> que vuelven a diseño, revisión y clientes</p></div>
+        <div class="card k"><span class="big" style="font-size:clamp(34px,3.8vw,48px)">1,4</span><p><b>profesionales</b> de tiempo completo, sin contratar</p></div>
+        <div class="card"><h3>El valor en pesos</h3><p>Se calcula en la semana 1 con el costo hora real que entregue Karen, y se reporta cada semana en el tablero IAE™.</p></div>
       </div>
     </div>
-    <div class="scroll"><table class="tbl" style="min-width:640px">
-      <thead><tr><th>Tarifa</th><th>Salario de referencia</th><th>Costo hora</th><th>3.120 horas al año</th></tr></thead>
-      <tbody>
-        <tr><td>Profesional · ingenieros, geología y equipo técnico</td><td>$6.000.000</td><td>$50.110</td><td><b style="color:var(--red)">$156,3 M</b></td></tr>
-        <tr><td>Directiva · dirección administrativa</td><td>$10.000.000</td><td>$83.516</td><td><b>$260,6 M</b></td></tr>
-        <tr><td>Dirección general</td><td>$18.000.000</td><td>$150.330</td><td><b>$469,0 M</b></td></tr>
-      </tbody>
-    </table></div>
-    <p class="src">Cálculo: costo hora = salario mensual × 1,52 (prestaciones, seguridad social y aportes) ÷ 182 horas al mes de la jornada de 42 horas. Horas al año = 60 h por semana × 52, igual que en Comfacesar. Salarios de referencia de mercado para profesionales en Barranquilla, estimados por IAM™; es una proyección aproximada que se reemplaza con la nómina real de EESE en la línea base.</p>
-  </div>""", ' id="proyeccion"'))
+    <p class="src">Cálculo: 12 personas × 5 h por semana = 60 h; × 52 semanas = 3.120 h al año; ÷ 2.184 h de un año de 42 horas semanales = 1,4 profesionales. Reparto por área proporcional al número de personas. Proyección simulada que se reemplaza con la línea base de enero.</p>
+  </div>''', ' id="proyeccion"'))
 
 # 14 Inversión
 S.append(section('dark reveal', '''  <div style="padding:26px 28px 6px"><h2 style="font-family:var(--display);font-weight:700;font-size:clamp(36px,4.4vw,54px)">La Inversión</h2><p style="color:#CFCFCF;margin-top:4px">IAM Intelligence™ · EESE Ingeniería · kickoff en diciembre de 2026 · 16 de enero al 16 de marzo de 2027</p></div>
@@ -300,7 +311,7 @@ S.append(section('dark reveal', '''  <div style="padding:26px 28px 6px"><h2 styl
       </ul>
     </div>
   </div>
-  <p class="roi"><b>Retorno estimado:</b> 60 horas por semana recuperadas, <b>3.120 horas al año</b>. A tarifa profesional son <b>$156,3 M</b>, 4,6 veces la inversión; a tarifa directiva, $260,6 M. <span style="opacity:.9">Proyección simulada de IAM™ con salarios de mercado; se ajusta con la nómina real de EESE.</span></p>
+  <p class="roi"><b>Retorno estimado:</b> 60 horas por semana recuperadas, <b>3.120 horas al año</b>, el equivalente a 1,4 profesionales de tiempo completo. <span style="opacity:.9">El valor en pesos se calcula en la semana 1 con el costo hora real de EESE.</span></p>
   <p class="src" style="padding:12px 28px 20px">Todos los valores + IVA. <b style="color:#fff">Vigencia de la propuesta: hasta el 31 de diciembre de 2026.</b></p>'''))
 
 # 15 De dónde sale + simulador
@@ -359,7 +370,6 @@ S.append(section('reveal', '  ' + bar('Para que no haya sorpresas: lo que no inc
       <thead><tr><th>Concepto</th><th>Quién lo compra</th><th>Valor de referencia</th></tr></thead>
       <tbody>
         <tr><td><b>Equipos de cómputo</b><br><span class="src">Solo si el inventario de la semana 1 muestra equipos que no soportan el trabajo con IA</span></td><td>EESE</td><td>Por cotizar</td></tr>
-        <tr><td><b>Pantalla para el tablero IAE™</b><br><span class="src">Opcional, para ver el índice en la oficina</span></td><td>EESE</td><td>Por cotizar</td></tr>
         <tr><td><b>Conexión con software y sistemas</b><br><span class="src">Hiperconectividad de la fase 2</span></td><td>EESE · con propuesta de fase 2</td><td>Se define al cierre de la fase 1</td></tr>
       </tbody>
     </table></div>
@@ -511,6 +521,18 @@ POC4 = """,
     viz:'none'}"""
 script2 = script2.replace("viz:'gauges'}\n  ];", "viz:'gauges'}" + POC4 + "\n  ];", 1)
 assert POC4 in script2
+
+POC1 = """{t:'Ofertas con el criterio del director', ag:'Agente de ofertas', ba:'Antes: 1 a 2 días armando cada oferta · Con el agente: borrador en 1 hora, el director ajusta el valor y firma',
+    k:[['Solicitudes de oferta del mes',9,0,''],['Ofertas listas para el director',4,1,''],['Cartas de aceptación enviadas',2,0,'']],
+    th:['Cliente','Proyecto','Área','Servicio','Base usada','Resultado del agente'],
+    rows:[['Constructora A · cliente histórico','Torre residencial de 18 pisos','24.000 m²','Diseño estructural','Oferta modelo de torres',G+'Lista para el director'+E,'Constructora A: oferta armada con la oferta modelo de torres y el alcance del correo; el director ajusta el valor y firma',1],
+          ['Industrial C','Nave con luces de 30 m','8.000 m²','Diseño y fundaciones','Oferta modelo de naves',Y+'Alcance ajustado'+E,'Industrial C pidió incluir fundaciones: alcance recalculado con el criterio de la oferta modelo, espera al director',1],
+          ['Conjunto D','Edificio de 1985','6.200 m²','Estudio de vulnerabilidad','Oferta especial',Y+'Insumos listos'+E,'Conjunto D es un estudio especial: el agente reunió planos, año de construcción y norma aplicable para que el director prepare la oferta',0],
+          ['Constructora E','Conjunto de 6 torres','40.000 m²','Diseño estructural','Oferta aceptada',G+'Carta de aceptación'+E,'Constructora E aceptó: carta de agradecimiento con los contactos del proyecto lista y rutina administrativa activada',0]],
+    viz:'none'},
+   """
+i1 = script2.index("{t:'Propuestas a constructoras'"); i2 = script2.index("{t:'Proyectos y revisión NSR-10'")
+script2 = script2[:i1] + POC1 + script2[i2:]
 
 # Count fix: pager "x / 10" will be updated by JS upd()
 out = head + body + script2
