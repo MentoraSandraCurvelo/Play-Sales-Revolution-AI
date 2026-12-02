@@ -370,6 +370,35 @@ table{border-collapse:collapse;width:100%}
 .alert{background:#C00000!important;border:0!important;color:#FFFFFF!important;padding:16px 22px!important;font:700 20px var(--display)!important;letter-spacing:.2px;box-shadow:0 10px 24px rgba(192,0,0,.28);position:relative}
 .dark .alert{background:#C00000!important;color:#FFFFFF!important}
 .flow .st2.pain{background:#FFFFFF!important;border-top-color:#C00000!important;box-shadow:inset 0 0 0 2px #C00000}
+.circ{background:#0E1622;border:1px solid #22324A;padding:16px;display:grid;gap:14px;color:#E8EEF6}
+.chead{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;font:700 14px var(--display);letter-spacing:1px}
+.chead .cclock b{color:#4BE07A}
+.chead .out{background:#C00000;color:#fff;padding:6px 12px;font:700 13px var(--display);letter-spacing:2px}
+.ctrack{position:relative;padding:10px 0 4px}
+.cline{position:absolute;left:8.33%;right:8.33%;top:46px;height:6px;background:#22324A;border-radius:3px;overflow:hidden}
+.cline i{display:block;height:100%;width:0;background:linear-gradient(90deg,#C00000,#FF3B3B);transition:width .9s ease}
+.ctoken{position:absolute;top:22px;left:8.33%;transform:translateX(-50%);font-size:34px;z-index:3;transition:left 1s cubic-bezier(.4,0,.2,1);filter:drop-shadow(0 6px 10px rgba(0,0,0,.5))}
+.cnodes{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;z-index:2}
+.cnode{display:grid;justify-items:center;text-align:center;gap:6px}
+.cnode .ic{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-size:30px;background:#162233;border:3px solid #2E4260;transition:all .5s ease}
+.cnode .nm{font:700 16px var(--display);color:#fff}
+.cnode .st{font:700 13px var(--display);padding:4px 10px;border-radius:999px;background:#1B2A40;color:#8FA3BF;min-height:22px}
+.cnode.on .ic{background:#C00000;border-color:#FF6B6B;box-shadow:0 0 0 6px rgba(192,0,0,.25)}
+.cnode.done .ic{background:#13351F;border-color:#2BD46A}
+.cnode.done .st{background:#13351F;color:#4BE07A}
+.cnode.wait .st{background:#3A2C08;color:#FFC93A}
+.cfeed{background:#0A111B;border:1px solid #22324A;padding:12px 14px;min-height:170px}
+.cfeed .lab{display:block;font:700 13px var(--display);letter-spacing:2px;color:#FF6B6B;margin-bottom:8px}
+.cfeed .ev{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 10px;margin-bottom:6px;background:#121C2B;border-left:4px solid #4BE07A;font-size:17px;animation:cin .5s ease}
+.cfeed .ev.w{border-left-color:#FFC93A}
+.cfeed .ev time{font:700 14px var(--display);color:#8FA3BF}
+.cfeed .ev .ok{font:700 13px var(--display);background:#2BD46A;color:#0A0A0A;padding:4px 10px;border-radius:4px;white-space:nowrap}
+.cfeed .ev .pend{font:700 13px var(--display);background:#FFC93A;color:#0A0A0A;padding:4px 10px;border-radius:4px;white-space:nowrap}
+@keyframes cin{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.cba{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:18px;color:#BFD0E6}
+.cba b{color:#FF8A8A}
+@media (max-width:900px){.cnodes{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:16px}.cline,.ctoken{display:none}}
+@media (prefers-reduced-motion:reduce){.ctoken,.cline i,.cnode .ic{transition:none}.cfeed .ev{animation:none}}
 .flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:f}
 .flow .st2{position:relative;background:#fff;border:1px solid var(--line);border-top:5px solid var(--ink);padding:12px 12px 14px;opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
 .on .flow .st2{opacity:1;transform:none}
@@ -512,25 +541,20 @@ table{border-collapse:collapse;width:100%}
   <span class="pageno"></span>
 </section>
 
-<section class="slide reveal anim" id="proceso">
-  <div class="bar"><h2>El proceso que mapeamos con Jaime Arturo: de la oferta a la factura</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2027</span></div>
+<section class="slide reveal" id="proceso">
+  <div class="bar"><h2>El circuito completo, en vivo: del correo del cliente al acta de arranque</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2027</span></div>
   <div class="body">
-    <div class="flow">
-      <div class="st2" style="transition-delay:.05s"><span class="n2">1</span><b>Solicitud y oferta</b><p>El cliente pide valor. Las ofertas especiales las prepara el director y sirven de modelo.</p></div>
-      <div class="st2" style="transition-delay:.15s"><span class="n2">2</span><b>Aceptación y contrato</b><p>Correo de aceptación, contrato, pólizas y cuenta de cobro del anticipo.</p></div>
-      <div class="st2" style="transition-delay:.25s"><span class="n2">3</span><b>Bienvenida y arranque</b><p>Carta con los contactos del proyecto y reunión de expectativas y sistema estructural.</p></div>
-      <div class="st2 pain" style="transition-delay:.35s"><span class="n2">4</span><b>Diseño y digitación</b><p>Modelo, memoria, planos y consultas de obra con versiones de arquitectura que cambian.</p><span class="dolor">Punto crítico</span></div>
-      <div class="st2" style="transition-delay:.45s"><span class="n2">5</span><b>Entrega y facturación</b><p>Acta de entrega y facturación del proyecto.</p></div>
+    <div class="circ" id="circ">
+      <div class="chead"><span><span class="dotlive"></span> AGENTE ADMINISTRATIVO EN EJECUCIÓN</span><span class="cclock">Circuito: <b id="cc_t">0 pasos</b></span><span class="out">DATOS SIMULADOS</span></div>
+      <div class="ctrack">
+        <div class="cline"><i id="cc_fill"></i></div>
+        <div class="ctoken" id="cc_tok">✉️</div>
+        <div class="cnodes" id="cc_nodes"></div>
+      </div>
+      <div class="cfeed"><span class="lab">LO QUE HACE EL AGENTE</span><div id="cc_feed"></div></div>
+      <div class="cba"><span>Antes: 1 a 2 días y varias personas</span><b>Con el agente: el mismo día, con la firma de Karen</b></div>
     </div>
-    <div class="pains">
-      <div><b>Correos al destinatario equivocado</b><span>El cliente escribe a quien conoce, no a quien lleva el proyecto.</span><em>→ Agente administrativo · Prueba 4</em></div>
-      <div><b>Versión arquitectónica desactualizada</b><span>Se diseña con la versión vieja y se pierde el trabajo.</span><em>→ Agente de control de versiones · Prueba 2</em></div>
-      <div><b>El criterio del director, para todo el equipo</b><span>Hoy las respuestas difíciles pasan por una sola persona.</span><em>→ Base de conocimiento del director</em></div>
-      <div><b>"Yo no dije eso"</b><span>Lo acordado con el cliente no queda escrito.</span><em>→ Agente de actas de reunión</em></div>
-      <div><b>Archivo ordenado por años</b><span>Las experiencias se piden por logros y por producto.</span><em>→ Agente de archivo por logros</em></div>
-      <div><b>Ofertas que toman días</b><span>Alcance, valor y cronograma armados a mano.</span><em>→ Agente de ofertas · Prueba 1</em></div>
-    </div>
-    <p class="src">Fuente: reunión IAM™ con EESE Ingeniería, 1 de diciembre de 2026. El mapa se valida paso a paso en las sesiones de diagnóstico.</p>
+    <p class="src">Circuito descrito por Jaime Arturo en la reunión del 1 de diciembre de 2026. Cliente, proyecto y horas simulados.</p>
   </div>
   <span class="pageno"></span>
 </section>
@@ -944,6 +968,42 @@ table{border-collapse:collapse;width:100%}
     g.innerHTML=h;
     [[1,156.3],[2,260.6],[3,469.0]].forEach(function(r){var d='M'+X(0)+' '+Y(0);for(var m=1;m<=12;m++){d+=' L'+X(m).toFixed(1)+' '+Y(r[1]*m/12).toFixed(1);}
       document.getElementById('vl'+r[0]).setAttribute('d',d); var t=document.getElementById('vt'+r[0]); t.setAttribute('x',X(12)+8); t.setAttribute('y',Y(r[1])+5); });
+  })();
+
+
+  /* Circuito administrativo en vivo */
+  (function(){
+    var box=document.getElementById('circ'); if(!box) return;
+    var N=[['✉️','Correo','Aceptación recibida','7:02 a. m.','Correo de aceptación de la Constructora E radicado en el proyecto P-2027-014 y asignado al ingeniero responsable',0],
+           ['📄','Contrato','Borrador y pólizas','7:04 a. m.','Contrato en borrador con el alcance de la oferta y solicitud de pólizas a la aseguradora',1],
+           ['💳','Cobro','Anticipo 50%','7:06 a. m.','Cuenta de cobro del anticipo generada con los datos del contrato',1],
+           ['🤝','Bienvenida','Contactos enviados','8:15 a. m.','Carta de bienvenida enviada en el idioma del cliente, con ingeniero, digitación y administración',0],
+           ['🏗️','Arranque','Jueves 10:00 a. m.','8:16 a. m.','Reunión de arranque agendada; se graba con aviso a los asistentes',0],
+           ['📝','Acta','6 compromisos','Jueves','Acta de arranque con 6 compromisos y responsables enviada a los asistentes',0]];
+    var nodes=document.getElementById('cc_nodes'), feed=document.getElementById('cc_feed'), tok=document.getElementById('cc_tok'), fill=document.getElementById('cc_fill'), cnt=document.getElementById('cc_t');
+    N.forEach(function(n,i){ var d=document.createElement('div'); d.className='cnode'; d.id='cn'+i; d.innerHTML='<div class="ic">'+n[0]+'</div><span class="nm">'+n[1]+'</span><span class="st">En espera</span>'; nodes.appendChild(d); });
+    function pos(i){ return (8.33+i*16.67)+'%'; }
+    function ev(n,wait){ var e=document.createElement('div'); e.className='ev'+(wait?' w':''); e.innerHTML='<time>'+n[3]+'</time><span>'+n[4]+'</span>'+(wait?'<span class="pend">Esperando a Karen</span>':'<span class="ok">Hecho</span>'); feed.insertBefore(e,feed.firstChild); while(feed.children.length>4) feed.removeChild(feed.lastChild); return e; }
+    function reset(){ for(var i=0;i<N.length;i++){ var c=document.getElementById('cn'+i); c.className='cnode'; c.querySelector('.st').textContent='En espera'; } feed.innerHTML=''; tok.style.left=pos(0); fill.style.width='0'; cnt.textContent='0 pasos'; }
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduce){ N.forEach(function(n,i){ var c=document.getElementById('cn'+i); c.className='cnode done'; c.querySelector('.st').textContent=n[2]; }); ev(N[5],0); ev(N[4],0); fill.style.width='100%'; tok.style.left=pos(5); cnt.textContent='6 de 6 pasos'; return; }
+    var i=0, timer=null;
+    function step(){
+      if(i>=N.length){ cnt.textContent='6 de 6 pasos · completo'; timer=setTimeout(function(){ reset(); i=0; timer=setTimeout(step,1200); },5000); return; }
+      var n=N[i], c=document.getElementById('cn'+i);
+      tok.style.left=pos(i); fill.style.width=(i/(N.length-1)*100)+'%';
+      c.className='cnode on'; c.querySelector('.st').textContent='Procesando…';
+      var k=i; i++;
+      setTimeout(function(){
+        if(n[5]){ c.className='cnode wait'; c.querySelector('.st').textContent='Esperando a Karen'; var e=ev(n,1);
+          setTimeout(function(){ c.className='cnode done'; c.querySelector('.st').textContent=n[2]; e.className='ev'; var b=e.querySelector('.pend'); b.className='ok'; b.textContent='Aprobado por Karen ✓'; cnt.textContent=(k+1)+' de 6 pasos'; timer=setTimeout(step,1600); },2400);
+        } else { c.className='cnode done'; c.querySelector('.st').textContent=n[2]; ev(n,0); cnt.textContent=(k+1)+' de 6 pasos'; timer=setTimeout(step,1900); }
+      },1400);
+    }
+    reset();
+    var started=false;
+    function go(){ if(started) return; started=true; timer=setTimeout(step,600); }
+    if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ es.forEach(function(x){ if(x.isIntersecting) go(); }); },{threshold:.3}).observe(box); } else go();
   })();
 
   /* Simulador */
