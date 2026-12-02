@@ -154,6 +154,12 @@ extra_css = """
 .cnode.on .ic{animation:work .8s ease-in-out infinite}
 @keyframes work{50%{transform:scale(1.08)}}
 @media (prefers-reduced-motion:reduce){.ctoken .bot,.cnode.on .ic{animation:none}}
+.closer{display:grid;align-content:center;gap:22px;padding:10px 6px}
+.closer .cq{font:700 clamp(30px,3.6vw,46px) var(--display);line-height:1.15;color:#fff;margin:0}
+.closer .cq span{color:#C00000}
+.closer .cs{font-size:22px;color:#CFCFCF;margin:0}
+.closer .cc{display:grid;gap:6px;font-size:18px;color:#BDBDBD;border-left:4px solid #C00000;padding-left:14px}
+.closer .cc b{color:#fff}
 .flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:f}
 .flow .st2{position:relative;background:#fff;border:1px solid var(--line);border-top:5px solid var(--ink);padding:12px 12px 14px;opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
 .on .flow .st2{opacity:1;transform:none}
@@ -528,11 +534,10 @@ S.append(section('dark reveal', '''  <div class="close">
         <span>→ Drummond · Grupo Bimbo · Bavaria · Grupo Abstract</span>
       </div>
     </div>
-    <div class="steps">
-      <h2>¿Qué sigue?</h2>
-      <div class="step"><span class="n">01</span><div><b>Confirmar participantes</b><p>Nombres y cargos de las 11 personas en las 3 áreas.</p></div></div>
-      <div class="step"><span class="n">02</span><div><b>Firma del contrato y anticipo</b><p>50% de anticipo para reservar las fechas y preparar el diagnóstico.</p></div></div>
-      <div class="step"><span class="n">03</span><div><b>Kickoff en diciembre y arranque oficial el 16 de enero</b><p>Sensibilización del equipo, sesiones con la dirección y agenda de las 11 sesiones de diagnóstico.</p></div></div>
+    <div class="closer">
+      <p class="cq">"La inteligencia artificial no se hizo para pensar menos, <span>sino para pensar más."</span></p>
+      <p class="cs">Gracias, Jaime Arturo y equipo de EESE.</p>
+      <div class="cc"><span>WhatsApp <b>+57 316 532 7227</b></span><span><b>sandracurvelo@iamlatam.co</b></span><span><b>iamlatam.co</b></span></div>
     </div>
   </div>
   <div class="foot"><img src="{{GLOBITO}}" alt="">Propuesta vigente hasta el 31 de diciembre de 2026 · Sandra Curvelo · Founder &amp; CSO, IAM™ · linkedin.com/in/sandra-curvelo-iam · iamlatam.co</div>'''))
