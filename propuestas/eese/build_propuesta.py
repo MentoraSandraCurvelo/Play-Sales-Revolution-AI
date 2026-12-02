@@ -50,7 +50,7 @@ extra_css = """
 """
 head = head.replace('</style>', extra_css + '</style>', 1)
 head = re.sub(r'<title>.*?</title>', '<title>Propuesta EESE × IAM™ Intelligence</title>', head)
-head = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Propuesta IAM™ Intelligence para EESE Ingeniería S.A.S.: 11 participantes, 3 áreas, 3 pruebas de concepto en vivo, gobernanza por capas e inversión.">', head)
+head = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Propuesta IAM™ Intelligence para EESE Ingeniería S.A.S.: 11 participantes, 3 áreas, 4 pruebas de concepto en vivo, gobernanza por capas e inversión.">', head)
 
 def section(cls, inner, extra=''):
     return '<section class="slide %s"%s>\n%s\n  <span class="pageno"></span>\n</section>\n' % (cls, extra, inner)
@@ -69,7 +69,7 @@ S.append(section('dark', '''  <div class="cover">
       <div class="redline"></div>
       <h1>Programa de Inteligencia Artificial Empresarial para EESE Ingeniería</h1>
       <p class="meta">11 participantes · 3 áreas · sesiones individuales ilimitadas · kickoff en diciembre · 2 meses oficiales del 16 de enero al 16 de marzo de 2027</p>
-      <div class="chips"><span>Diseño estructural</span><span>Administrativa y financiera</span><span>Gestión documental</span><span>Propuestas</span><span>Proyectos y NSR-10</span><span>Patología y vulnerabilidad</span></div>
+      <div class="chips"><span>Diseño estructural</span><span>Administrativa y financiera</span><span>Gestión documental</span><span>Propuestas</span><span>Rutina administrativa</span><span>Proyectos y NSR-10</span><span>Patología y vulnerabilidad</span></div>
     </div>
     <div class="lines" aria-label="Líneas IAM™">
       <div><b>IAM™ Influence</b><span>Marca profesional</span></div>
@@ -108,7 +108,7 @@ S.append(section('reveal', '  ' + bar('IAM Intelligence™: qué es y qué insta
       <div><b data-count="11">11</b><span>participantes</span></div>
       <div><b data-count="3">3</b><span>áreas</span></div>
       <div><b>≈<span data-count="110">110</span></b><span>sesiones individuales</span></div>
-      <div><b data-count="3">3</b><span>pruebas de concepto</span></div>
+      <div><b data-count="4">4</b><span>pruebas de concepto</span></div>
       <div><b data-count="6">6</b><span>agentes priorizados</span></div>
       <div><b data-count="2">2</b><span>meses</span></div>
     </div>
@@ -154,7 +154,7 @@ S.append(section('reveal', '  ' + bar('El proceso que mapeamos con Jaime Arturo:
       <div class="st2" style="transition-delay:.45s"><span class="n2">5</span><b>Entrega y facturación</b><p>Acta de entrega y facturación del proyecto.</p></div>
     </div>
     <div class="pains">
-      <div><b>Correos al destinatario equivocado</b><span>El cliente escribe a quien conoce, no a quien lleva el proyecto.</span><em>→ Agente de radicación de correos</em></div>
+      <div><b>Correos al destinatario equivocado</b><span>El cliente escribe a quien conoce, no a quien lleva el proyecto.</span><em>→ Agente administrativo · Prueba 4</em></div>
       <div><b>Versión arquitectónica desactualizada</b><span>Se diseña con la versión vieja y se pierde el trabajo.</span><em>→ Agente de control de versiones · Prueba 2</em></div>
       <div><b>El conocimiento vive en una sola cabeza</b><span>El equipo depende del director para decidir.</span><em>→ Base de conocimiento del director</em></div>
       <div><b>"Yo no dije eso"</b><span>Lo acordado con el cliente no queda escrito.</span><em>→ Agente de actas de reunión</em></div>
@@ -174,13 +174,13 @@ S.append(section('reveal', '  ' + bar('6 agentes priorizados para EESE') + '''
       <div class="track"><span class="no">2</span><img src="{{GLOBITO}}" alt=""><div><h3>Proyectos y revisión NSR-10</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 2</span></div></div><p>Controla versiones de arquitectura, aplica la lista de chequeo NSR-10 y alerta los planos afectados.</p></div>
       <div class="track"><span class="no">3</span><img src="{{GLOBITO}}" alt=""><div><h3>Patología y vulnerabilidad</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 3</span></div></div><p>Convierte notas, fotos y mediciones de campo en el borrador del informe, para revisión y firma.</p></div>
       <div class="track"><span class="no">4</span><img src="{{GLOBITO}}" alt=""><div><h3>Actas de reunión con clientes</h3><div class="pills"><span class="pill d">N1</span><span class="pill">Administrativa</span></div></div><p>Con aviso a los asistentes, transcribe y envía el acta con compromisos y fechas al cerrar la reunión.</p></div>
-      <div class="track"><span class="no">5</span><img src="{{GLOBITO}}" alt=""><div><h3>Correo y radicación de proyectos</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Administrativa</span></div></div><p>Lee los correos, los asigna al proyecto y al responsable, y responde en el idioma del cliente.</p></div>
+      <div class="track"><span class="no">5</span><img src="{{GLOBITO}}" alt=""><div><h3>Rutina administrativa: de la aceptación al arranque</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 4</span></div></div><p>Radica la aceptación, prepara contrato, pólizas, cuenta de cobro y carta de bienvenida, y agenda el arranque.</p></div>
       <div class="track"><span class="no">6</span><img src="{{GLOBITO}}" alt=""><div><h3>Archivo por logros y base de conocimiento</h3><div class="pills"><span class="pill d">N1</span><span class="pill">Gestión documental</span></div></div><p>Clasifica el archivo histórico por producto y logro, y documenta el criterio técnico del director.</p></div>
     </div>
   </div>'''))
 
 # 8 PoC live (from EESE deck)
-S.append(section('reveal', '  ' + bar('3 pruebas de concepto en vivo · agentes trabajando para EESE') + '''
+S.append(section('reveal', '  ' + bar('4 pruebas de concepto en vivo · agentes trabajando para EESE') + '''
   <div class="body">
     <div class="tabs" role="tablist" aria-label="Pruebas de concepto" id="poctabs"></div>
     <div id="pocpanels"></div>
@@ -235,7 +235,7 @@ S.append(section('dark reveal', '''  <div style="padding:26px 28px 6px"><h2 styl
       <span class="lab">PROGRAMA IAM INTELLIGENCE™</span>
       <span class="v">$33.800.000</span>
       <p>COP + IVA</p>
-      <p>Incluye: sesiones individuales ilimitadas (≈110 estimadas, 10 por persona en promedio) · 3 sesiones por área · sesiones de dirección · plan de gobernanza por capas · 3 pruebas de concepto · 6 agentes priorizados · base de conocimiento del director · tablero IAE™ en vivo · informe final.</p>
+      <p>Incluye: sesiones individuales ilimitadas (≈110 estimadas, 10 por persona en promedio) · 3 sesiones por área · sesiones de dirección · plan de gobernanza por capas · 4 pruebas de concepto · 6 agentes priorizados · base de conocimiento del director · tablero IAE™ en vivo · informe final.</p>
       <p>Incluye sin costo: kickoff y sesiones con la dirección en diciembre, y estabilización del 17 al 31 de marzo para el cierre de la fase 1.</p>
     </div>
     <div class="why">
@@ -272,15 +272,13 @@ S.append(section('reveal anim', '  ' + bar('De dónde sale el valor: del total a
 # 15b Simulador de negociación
 S.append(section('reveal', '  ' + bar('Jugar con las cifras: se negocia la caja, no el precio') + '''
   <div class="body">
-    <p class="callout">El componente fijo IAM™ no se mueve. Lo que sí se puede ajustar es <b>cuántas personas entran</b>, <b>cuánto se paga de anticipo</b> y <b>la modalidad de facturación</b>.</p>
+    <p class="callout">El componente fijo IAM™ no se mueve. Lo que sí se puede ajustar es <b>cuántas personas entran</b> y <b>cuánto se paga de anticipo</b>. Todos los valores + IVA.</p>
     <div class="sim">
       <div class="ctl">
         <span class="lab">PERSONAS</span>
         <div class="pm"><button type="button" id="s_min" aria-label="Una persona menos">−</button><span class="num" id="s_n">11</span><button type="button" id="s_plus" aria-label="Una persona más">+</button></div>
         <span class="lab">ANTICIPO</span>
         <div class="pm"><button type="button" id="a_min" aria-label="Menos anticipo">−</button><span class="num" id="a_n">50%</span><button type="button" id="a_plus" aria-label="Más anticipo">+</button></div>
-        <span class="lab">MODALIDAD</span>
-        <div class="pm" style="flex-wrap:wrap"><button type="button" class="reset" id="m_iva" aria-pressed="true">Valor + IVA</button><button type="button" class="reset" id="m_dir" aria-pressed="false">Directa · anticipo en diciembre</button></div>
         <button type="button" class="reset" id="s_reset" style="background:var(--red);color:#fff">Volver a la propuesta</button>
       </div>
       <div>
@@ -376,7 +374,7 @@ extra_js = r"""
 
   /* Simulador */
   (function(){
-    var FIX=16900000, PP=16900000/11, SES=10, MIN=8, MAX=15, n=11, ant=50, dir=false;
+    var FIX=16900000, PP=16900000/11, SES=10, MIN=8, MAX=15, n=11, ant=50;
     function cop(x){ return '$'+Math.round(x).toLocaleString('es-CO'); }
     var el=function(id){ return document.getElementById(id); };
     function upd(){
@@ -386,17 +384,11 @@ extra_js = r"""
       el('s_varc').textContent=n+' personas × $1.536.364';
       el('s_ant').textContent=cop(a); el('s_sal').textContent=cop(t-a);
       el('s_ses').textContent='≈ '+cop(t/s); el('s_sesc').textContent=cop(t)+' ÷ '+s+' sesiones estimadas';
-      el('s_ivan').textContent = dir ? 'Facturación directa, sin IVA' : '+ IVA';
-      el('s_antn').textContent = dir ? 'Pagado en diciembre de 2026, condición de esta modalidad' : 'A la firma, diciembre de 2026';
-      el('m_iva').setAttribute('aria-pressed',!dir); el('m_dir').setAttribute('aria-pressed',dir);
-      el('m_iva').style.background=dir?'#fff':'var(--red)'; el('m_iva').style.color=dir?'var(--ink)':'#fff';
-      el('m_dir').style.background=dir?'var(--red)':'#fff'; el('m_dir').style.color=dir?'#fff':'var(--ink)';
       el('s_min').disabled=(n<=MIN); el('s_plus').disabled=(n>=MAX);
       el('a_min').disabled=(ant<=30); el('a_plus').disabled=(ant>=70);
       var msg=[];
       if(n===MIN) msg.push('Mínimo del programa: 8 participantes.'); else if(n<11) msg.push('El componente fijo no baja: se instala igual.'); else if(n>11) msg.push('Por encima del alcance propuesto de 11 personas.');
       if(ant!==50) msg.push('Anticipo del '+ant+'%: cambia la caja del primer pago, no el precio.');
-      if(dir) msg.push('Modalidad directa: el anticipo se paga en diciembre de 2026.');
       el('s_note').textContent=msg.join(' ');
     }
     if(!el('s_n')) return;
@@ -404,14 +396,28 @@ extra_js = r"""
     el('s_plus').onclick=function(){ if(n<MAX){n++;upd();} };
     el('a_min').onclick=function(){ if(ant>30){ant-=10;upd();} };
     el('a_plus').onclick=function(){ if(ant<70){ant+=10;upd();} };
-    el('m_iva').onclick=function(){ dir=false; upd(); };
-    el('m_dir').onclick=function(){ dir=true; upd(); };
-    el('s_reset').onclick=function(){ n=11; ant=50; dir=false; upd(); };
+    el('s_reset').onclick=function(){ n=11; ant=50; upd(); };
     upd();
   })();
 """
 script2 = script.replace("  var FR=[", extra_js + "\n  var FR=[", 1)
 assert script2 != script
+
+# PoC 4: rutina administrativa (de la aceptación al arranque)
+POC4 = """,
+   {t:'Rutina administrativa', ag:'Agente administrativo', ba:'Antes: 1 a 2 días entre la aceptación y la reunión de arranque · Con el agente: el mismo día, con la firma de la sponsor',
+    k:[['Proyectos en arranque',3,0,''],['Pasos ejecutados hoy',18,3,''],['Pendientes de firma de Karen',2,0,'']],
+    th:['Paso','Proyecto','Disparador','Dato clave','Responsable','Resultado del agente'],
+    rows:[['1 · Aceptación','Conjunto de 6 torres','Correo del cliente, 7:02 a. m.','Oferta OF-118 aceptada','Asistente',G+'Radicado'+E,'Correo de aceptación de la Constructora E radicado en el proyecto P-2027-014 y asignado al ingeniero responsable',0],
+          ['2 · Contrato y pólizas','Conjunto de 6 torres','Valor supera el umbral de pólizas','Póliza de cumplimiento','Dirección administrativa',Y+'Pólizas solicitadas'+E,'Contrato en borrador con el alcance de la oferta y solicitud de pólizas de cumplimiento a la aseguradora',1],
+          ['3 · Cuenta de cobro','Conjunto de 6 torres','Contrato firmado','Anticipo del 50%','Auxiliar contable',G+'Lista para firma'+E,'Cuenta de cobro del anticipo generada con los datos del contrato; lista para la firma de Karen',1],
+          ['4 · Bienvenida','Conjunto de 6 torres','Anticipo facturado','Contactos del proyecto','Asistente',G+'Carta enviada'+E,'Carta de bienvenida enviada con los contactos del proyecto: ingeniero responsable, digitación y administración',0],
+          ['5 · Arranque','Conjunto de 6 torres','Carta enviada','Jueves, 10:00 a. m.','Dirección',G+'Reunión agendada'+E,'Reunión de arranque agendada con agenda de alcance, expectativas y sistema estructural; se graba con aviso a los asistentes',0],
+          ['6 · Acta','Conjunto de 6 torres','Fin de la reunión','6 compromisos con fecha','Dirección',Y+'Acta para revisión'+E,'Acta de arranque con 6 compromisos y responsables enviada a los asistentes para revisión',0]],
+    viz:'none'}"""
+script2 = script2.replace("viz:'gauges'}\n  ];", "viz:'gauges'}" + POC4 + "\n  ];", 1)
+assert POC4 in script2
+
 # Count fix: pager "x / 10" will be updated by JS upd()
 out = head + body + script2
 open(root + 'eese/src-propuesta-eese.html', 'w').write(out)
