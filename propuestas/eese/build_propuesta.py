@@ -332,6 +332,24 @@ S.append(section('reveal', '  ' + bar('Jugar con las cifras: se negocia la caja,
     <p class="alert">⭕ Mínimo del programa: 8 participantes. El precio se mantiene; lo que se negocia es el flujo de caja.</p>
   </div>''', ' id="negociacion"'))
 
+
+# 15c Fuera del fee
+S.append(section('reveal', '  ' + bar('Para que no haya sorpresas: lo que no incluye la inversión') + """
+  <div class="body">
+    <p class="callout">Son compras de EESE, no de IAM™. Ninguna hay que adquirirla ahora: se cotizan cuando el proceso llegue a ellas. Van dichas desde ya para que entren al presupuesto y no aparezcan a mitad de camino. <b>IAM™ acompaña la cotización y deja la recomendación.</b></p>
+    <div class="scroll"><table class="tbl" style="min-width:720px">
+      <thead><tr><th>Concepto</th><th>Quién lo compra</th><th>Valor de referencia</th></tr></thead>
+      <tbody>
+        <tr><td><b>Licencias de Claude para el equipo</b><br><span class="src">Plan Team o Enterprise según los controles que pida la gobernanza</span></td><td>EESE · IAM™ recomienda el plan</td><td>≈ USD 20 por persona al mes con pago anual</td></tr>
+        <tr><td><b>Equipos de cómputo</b><br><span class="src">Solo si el inventario de la semana 1 muestra equipos que no soportan el trabajo con IA</span></td><td>EESE</td><td>Por cotizar</td></tr>
+        <tr><td><b>Pantalla para el tablero IAE™</b><br><span class="src">Opcional, para ver el índice en la oficina</span></td><td>EESE</td><td>Por cotizar</td></tr>
+        <tr><td><b>Conexión con software y sistemas</b><br><span class="src">Hiperconectividad de la fase 2</span></td><td>EESE · con propuesta de fase 2</td><td>Se define al cierre de la fase 1</td></tr>
+      </tbody>
+    </table></div>
+    <p class="alert">⭕ La metodología, la dirección del programa, la gobernanza, los tableros y las sesiones ilimitadas sí están dentro de la inversión.</p>
+    <p class="src">El valor de las licencias es de referencia y puede cambiar; se confirma con Anthropic al momento de la compra.</p>
+  </div>"""))
+
 # 16 Forma de pago
 S.append(section('reveal', '  ' + bar('Forma de pago') + '''
   <div class="body" style="background:#F4F4F5;justify-content:center">
@@ -346,6 +364,19 @@ S.append(section('reveal', '  ' + bar('Forma de pago') + '''
       <div class="card k"><span class="big" style="font-size:44px">50%</span><p>A los 45 días del inicio oficial (2 de marzo de 2027), con Acta de Avance firmada por la sponsor: <b>$16.900.000 + IVA</b></p></div>
     </div>
   </div>'''))
+
+
+# 16b Qué se decide
+S.append(section('dark reveal', '  ' + bar('Qué se decide ahora: tres cosas, en este orden', '<span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2027</span>', True) + """
+  <div class="body" style="justify-content:center;min-height:440px;gap:22px">
+    <p style="color:#E6E6E6;font-size:22px">Con estas tres decisiones, el programa arranca en diciembre con la dirección y el 16 de enero con todo el equipo.</p>
+    <div class="cards c3">
+      <div class="card k"><span class="big">01</span><p><b>Los participantes</b></p><p>Nombres y cargos de las 11 personas en las 3 áreas, con Karen como sponsor.</p></div>
+      <div class="card k"><span class="big">02</span><p><b>La firma y el anticipo en diciembre</b></p><p>50% a la firma del contrato para reservar las fechas y arrancar con la dirección.</p></div>
+      <div class="card k"><span class="big">03</span><p><b>La fecha del kickoff</b></p><p>Presencial o virtual, antes de las vacaciones del equipo, para sensibilizar a todos.</p></div>
+    </div>
+    <p class="roi" style="margin:0"><b>Inversión:</b> $33.800.000 + IVA · 50% a la firma en diciembre y 50% el 2 de marzo de 2027 con el Acta de Avance · Vigencia hasta el 31 de diciembre de 2026.</p>
+  </div>"""))
 
 # 17 Cierre
 S.append(section('dark reveal', '''  <div class="close">
