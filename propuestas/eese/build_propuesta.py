@@ -327,7 +327,7 @@ S.append(section('reveal', '  ' + bar('Jugar con las cifras: se negocia la caja,
             <tr><td>Componente variable</td><td><b id="s_var">$16.900.000</b></td><td id="s_varc">11 personas × $1.536.364</td></tr>
             <tr><td><b>Valor del programa</b></td><td><b id="s_tot" style="color:var(--red)">$33.800.000</b></td><td id="s_ivan">+ IVA</td></tr>
             <tr><td>Anticipo</td><td><b id="s_ant">$16.900.000</b></td><td id="s_antn">A la firma, diciembre de 2026</td></tr>
-            <tr><td>Saldo</td><td><b id="s_sal">$16.900.000</b></td><td>A los 45 días del inicio oficial, 2 de marzo de 2027, con Acta de Avance</td></tr>
+            <tr><td>Saldo</td><td><b id="s_sal">$16.900.000</b></td><td>A los 30 días del inicio, 16 de febrero de 2027, con Acta de Avance firmada por Karen</td></tr>
             <tr><td>Por sesión</td><td><b id="s_ses">≈ $307.273</b></td><td id="s_sesc">$33.800.000 ÷ 110 sesiones estimadas</td></tr>
           </tbody>
         </table></div>
@@ -358,13 +358,13 @@ S.append(section('reveal', '  ' + bar('Forma de pago') + '''
   <div class="body" style="background:#F4F4F5;justify-content:center">
     <div class="pago">
       <h3>Forma de Pago</h3>
-      <p>El valor total del contrato se pagará en <b>dos desembolsos</b>: <b>el 50%</b> como anticipo, a la firma del contrato y del acta de inicio del proyecto, y <b>el 50% restante a los cuarenta y cinco (45) días</b> del inicio oficial del proyecto, el 16 de enero de 2027, previa suscripción de un Acta de Avance firmada a satisfacción por la sponsor del proyecto designada por EESE Ingeniería.</p>
+      <p>El valor total del contrato se pagará en <b>dos desembolsos</b>: <b>el 50%</b> como anticipo, a la firma del contrato y del acta de inicio del proyecto, y <b>el 50% restante a los treinta (30) días</b> del inicio oficial del proyecto, el 16 de enero de 2027, es decir, el 16 de febrero de 2027, previa suscripción de un Acta de Avance firmada a satisfacción por la líder del proyecto designada por EESE Ingeniería, Karen.</p>
       <p><b>Por qué esta forma de pago.</b> IAM™ Intelligence es un programa de mentoría con alcances cuantitativos y cualitativos, no un proyecto de entregable único al cierre. El mayor esfuerzo se concentra en las primeras semanas: diagnóstico individual, línea base, gobernanza de la semana 1 y configuración de cada área. Por eso el avance se valida con la firma del sponsor sobre lo que se va logrando.</p>
       <p>El Acta de Avance deberá ser suscrita dentro de los cinco (5) días hábiles anteriores al vencimiento del plazo. Vencido dicho plazo sin observaciones escritas, el pago se entenderá exigible en los términos acordados.</p>
     </div>
     <div class="paygrid">
       <div class="card k"><span class="big" style="font-size:44px">50%</span><p>Anticipo, firma del contrato y acta de inicio (diciembre de 2026): <b>$16.900.000 + IVA</b></p></div>
-      <div class="card k"><span class="big" style="font-size:44px">50%</span><p>A los 45 días del inicio oficial (2 de marzo de 2027), con Acta de Avance firmada por la sponsor: <b>$16.900.000 + IVA</b></p></div>
+      <div class="card k"><span class="big" style="font-size:44px">50%</span><p>A los 30 días del inicio (16 de febrero de 2027), con Acta de Avance firmada por Karen, líder del proyecto: <b>$16.900.000 + IVA</b></p></div>
     </div>
   </div>'''))
 
@@ -378,7 +378,7 @@ S.append(section('dark reveal', '  ' + bar('Qué se decide ahora: tres cosas, en
       <div class="card k"><span class="big">02</span><p><b>La firma y el anticipo en diciembre</b></p><p>50% a la firma del contrato para reservar las fechas y arrancar con la dirección.</p></div>
       <div class="card k"><span class="big">03</span><p><b>La fecha del kickoff</b></p><p>Presencial o virtual, antes de las vacaciones del equipo, para sensibilizar a todos.</p></div>
     </div>
-    <p class="roi" style="margin:0"><b>Inversión:</b> $33.800.000 + IVA · 50% a la firma en diciembre y 50% el 2 de marzo de 2027 con el Acta de Avance · Vigencia hasta el 31 de diciembre de 2026.</p>
+    <p class="roi" style="margin:0"><b>Inversión:</b> $33.800.000 + IVA · 50% a la firma en diciembre y 50% el 16 de febrero de 2027 con el Acta de Avance firmada por Karen · Vigencia hasta el 31 de diciembre de 2026.</p>
   </div>"""))
 
 # 17 Cierre
@@ -422,7 +422,7 @@ extra_js = r"""
       ['Diagnóstico individual','1 por persona · 11',[0,0,[3,'6 ses.'],[3,'5 ses.'],0,0,0,0,0,0,0,0]],
       ['Sesión por área','3 sesiones',[0,0,0,[3,'3 ses.'],0,0,0,0,0,0,0,0]],
       ['Mentoría individual','Ilimitada · ≈96 estimadas',[0,0,0,[2,'8 ses.'],[4,'14 ses.'],[4,'14 ses.'],[4,'14 ses.'],[4,'14 ses.'],[3,'12 ses.'],[3,'12 ses.'],[2,'8 ses.'],'g']],
-      ['Dirección y comité','Hitos del programa',[0,0,[3,'Acta de inicio'],0,0,[2,'Comité 1'],0,0,[3,'Acta de avance'],0,[4,'Cierre 16 mar'],[3,'Cierre fase 1']]],
+      ['Dirección y comité','Hitos del programa',[0,0,[3,'Acta de inicio'],0,0,[2,'Comité 1'],[3,'Acta de avance 16 feb'],0,0,0,[4,'Cierre 16 mar'],[3,'Cierre fase 1']]],
       ['Gobernanza','Por capas',[0,0,[3,'Semáforo'],[2,'Acceso'],[2,'Registro'],0,0,[2,'Comité'],0,0,[3,'Plan'],0]],
       ['Medición IAE™','Semanal',[0,0,[1,'Línea base'],[1,'IAE'],[1,'IAE'],[2,'IAE'],[2,'IAE'],[2,'IAE'],[2,'IAE'],[2,'IAE'],[4,'IAE final'],'g']]
     ];
