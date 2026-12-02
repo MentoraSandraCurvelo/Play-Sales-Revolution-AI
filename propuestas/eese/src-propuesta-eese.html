@@ -724,9 +724,9 @@ table{border-collapse:collapse;width:100%}
 </section>
 
 <section class="slide reveal" id="negociacion">
-  <div class="bar"><h2>Jugar con las cifras: se negocia la caja, no el precio</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2027</span></div>
+  <div class="bar"><h2>Simulador de inversión</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2027</span></div>
   <div class="body">
-    <p class="callout">El fijo no se mueve. Se ajustan <b>personas</b> y <b>anticipo</b>. Valores + IVA.</p>
+    <p class="callout">Efecto de ajustar el <b>número de participantes</b> y el <b>porcentaje de anticipo</b>. El componente fijo IAM™ se mantiene. Valores + IVA.</p>
     <div class="sim">
       <div class="ctl">
         <span class="lab">PERSONAS</span>
@@ -750,7 +750,7 @@ table{border-collapse:collapse;width:100%}
         <p class="note2" id="s_note" aria-live="polite"></p>
       </div>
     </div>
-    <p class="alert">⭕ Mínimo del programa: 8 participantes. El precio se mantiene; lo que se negocia es el flujo de caja.</p>
+    <p class="alert">⭕ Mínimo del programa: 8 participantes.</p>
   </div>
   <span class="pageno"></span>
 </section>
@@ -957,7 +957,7 @@ table{border-collapse:collapse;width:100%}
       el('a_min').disabled=(ant<=30); el('a_plus').disabled=(ant>=70);
       var msg=[];
       if(n===MIN) msg.push('Mínimo del programa: 8 participantes.'); else if(n<11) msg.push('El componente fijo no baja: se instala igual.'); else if(n>11) msg.push('Por encima del alcance propuesto de 11 personas.');
-      if(ant!==50) msg.push('Anticipo del '+ant+'%: cambia la caja del primer pago, no el precio.');
+      if(ant!==50) msg.push('Anticipo del '+ant+'%: cambia el valor del primer pago.');
       el('s_note').textContent=msg.join(' ');
     }
     if(!el('s_n')) return;

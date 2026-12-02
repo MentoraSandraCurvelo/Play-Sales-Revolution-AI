@@ -336,9 +336,9 @@ S.append(section('reveal anim', '  ' + bar('De dónde sale el valor: del total a
   </div>''', ' id="valor"'))
 
 # 15b Simulador de negociación
-S.append(section('reveal', '  ' + bar('Jugar con las cifras: se negocia la caja, no el precio') + '''
+S.append(section('reveal', '  ' + bar('Simulador de inversión') + '''
   <div class="body">
-    <p class="callout">El fijo no se mueve. Se ajustan <b>personas</b> y <b>anticipo</b>. Valores + IVA.</p>
+    <p class="callout">Efecto de ajustar el <b>número de participantes</b> y el <b>porcentaje de anticipo</b>. El componente fijo IAM™ se mantiene. Valores + IVA.</p>
     <div class="sim">
       <div class="ctl">
         <span class="lab">PERSONAS</span>
@@ -362,7 +362,7 @@ S.append(section('reveal', '  ' + bar('Jugar con las cifras: se negocia la caja,
         <p class="note2" id="s_note" aria-live="polite"></p>
       </div>
     </div>
-    <p class="alert">⭕ Mínimo del programa: 8 participantes. El precio se mantiene; lo que se negocia es el flujo de caja.</p>
+    <p class="alert">⭕ Mínimo del programa: 8 participantes.</p>
   </div>''', ' id="negociacion"'))
 
 
@@ -482,7 +482,7 @@ extra_js = r"""
       el('a_min').disabled=(ant<=30); el('a_plus').disabled=(ant>=70);
       var msg=[];
       if(n===MIN) msg.push('Mínimo del programa: 8 participantes.'); else if(n<11) msg.push('El componente fijo no baja: se instala igual.'); else if(n>11) msg.push('Por encima del alcance propuesto de 11 personas.');
-      if(ant!==50) msg.push('Anticipo del '+ant+'%: cambia la caja del primer pago, no el precio.');
+      if(ant!==50) msg.push('Anticipo del '+ant+'%: cambia el valor del primer pago.');
       el('s_note').textContent=msg.join(' ');
     }
     if(!el('s_n')) return;
