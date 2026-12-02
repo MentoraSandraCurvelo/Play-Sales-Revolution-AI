@@ -91,3 +91,8 @@ Cada pieza usa una foto distinta, ninguna igual a su portada de Instagram ni a p
 - Alpina: foto en tarima, traje rojo (foto-4854)
 - IA agéntica: foto en tarima señalando (foto-4820)
 Archivo: portada_tiktok.jpg en cada carpeta. Pendiente sí de Sandra.
+
+## Revisión contra el feed real de TikTok (captura de Sandra, 2 dic)
+- La foto del robot (blazer rojo en escritorio) YA está en el feed (video de 266 vistas). Se cambió la portada de 4 formas por el montaje de conectores (blusa blanca, pantalón rojo), que no está en el feed de TikTok.
+- Panel SÍ se publicó (570 vistas). UDES queda fuera de TikTok definitivamente.
+- Las otras 4 fotos (carro rojo, blazer negro y blanco, tarima traje rojo, tarima señalando) no aparecen en el feed.
