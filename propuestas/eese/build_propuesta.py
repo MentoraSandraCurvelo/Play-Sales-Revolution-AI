@@ -545,8 +545,8 @@ S.append(section('dark reveal', '''  <div class="close">
 S[-1] = S[-1].replace('<span class="pageno"></span>', '<span class="pageno" style="color:#fff"></span>')
 
 
-ORDER = ['aria-label="Portada"', 'id="proceso"', 'id="criterio"', '4 pruebas de concepto en vivo', 'id="agentes"',
-         'qué es y qué instala', 'id="participantes"', 'Plan de gobernanza', 'Cronograma 2 meses', 'id="proyeccion"',
+ORDER = ['aria-label="Portada"', 'id="proceso"', 'id="criterio"', '4 pruebas de concepto en vivo',
+         'qué es y qué instala', 'id="participantes"', 'Plan de gobernanza', 'id="agentes"', 'Cronograma 2 meses', 'id="proyeccion"',
          'La Inversión', 'id="valor"', 'Forma de pago', 'Qué se decide ahora', 'class="close"', 'ANEXO',
          'id="negociacion"', 'Método DIAL-3R', 'id="bolsa"', 'Semaforización', 'Fase 2 · Hiperconectividad', 'Por qué ahora para EESE']
 S.append(section('dark', """  <div class="anx"><span class="lab">ANEXO</span><h2>Material de apoyo</h2><p>Simulador de inversión · Método DIAL-3R™ · Tablero IAE™ · Macroprocesos · Fase 2 · Por qué ahora</p></div>""", ' id="anexo" aria-label="ANEXO"'))
