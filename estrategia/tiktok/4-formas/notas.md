@@ -4,3 +4,4 @@
 - Publicar: vie 4 dic, 6:30 p. m. (Bogotá), después del estreno en IG. Pausa levantada por Sandra el 29 nov ("SI AVANZAMOS YA").
 - Palabra CLAUDE: responder a mano por DM con https://claude.ai/artifact/Ng9wvgLnwoH7fGTWQW8GoN
 - Texto y portada: APROBADOS por Sandra el 2 dic ("si adelante").
+- Portada de 4 formas APROBADA por Sandra (2 dic, "la portada uno"): foto real "Sandra Curvelo (3)".
