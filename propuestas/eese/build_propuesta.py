@@ -79,7 +79,7 @@ S.append(section('dark', '''  <div class="cover">
       <div><b>IAM™ Commercial</b><span>Dirección comercial</span></div>
     </div>
   </div>
-  <p class="sign">Sandra Curvelo · Founder &amp; CSO, IAM™ · Preparada para Jaime Arturo y el equipo de EESE Ingeniería S.A.S. · Diciembre 2026</p>''', ' aria-label="Portada"'))
+  <p class="sign">Sandra Curvelo · Founder &amp; CSO, IAM™ · Preparada para Jaime Arturo, Karen y el equipo de EESE Ingeniería S.A.S. · Diciembre 2026</p>''', ' aria-label="Portada"'))
 
 # 2 Momento
 S.append(section('reveal', '  ' + bar('El momento de EESE: 30 años de criterio estructural, ahora con IA agéntica') + '''
@@ -134,9 +134,10 @@ S.append(section('reveal', '  ' + bar('Participantes: 11 personas en 3 áreas') 
       <thead><tr><th style="width:40px">#</th><th style="width:260px">Área</th><th>Roles</th><th style="width:96px;text-align:center">Personas</th></tr></thead>
       <tbody>
         <tr><td>1</td><td><b>Diseño estructural</b></td><td>Ingenieros de diseño · Digitadores de planos</td><td class="n">6</td></tr>
-        <tr><td>2</td><td><b>Administrativa y financiera</b></td><td>Dirección administrativa · Auxiliar contable · Revisoría fiscal</td><td class="n">3</td></tr>
+        <tr><td>2</td><td><b>Administrativa y financiera</b></td><td>Dirección administrativa (Karen, sponsor del programa) · Auxiliar contable · Revisoría fiscal</td><td class="n">3</td></tr>
         <tr><td>3</td><td><b>Gestión documental y conocimiento</b></td><td>Geología · Gestión documental del archivo de proyectos</td><td class="n">2</td></tr>
-        <tr><td></td><td><b>Dirección general</b></td><td>Jaime Arturo, director y patrocinador del programa. Su criterio técnico se documenta en la base de conocimiento.</td><td class="n">Sponsor</td></tr>
+        <tr><td></td><td><b>Sponsor del programa</b></td><td>Karen, mano derecha de la dirección: aprueba agentes, firma las actas de inicio y de avance y lidera el comité de IA.</td><td class="n">Sponsor</td></tr>
+        <tr><td></td><td><b>Dirección general</b></td><td>Jaime Arturo, director. Arranca en diciembre y su criterio técnico se documenta como base de conocimiento para el equipo.</td><td class="n">Director</td></tr>
       </tbody>
     </table></div>
     <p class="src">Fuente: reunión IAM™ con EESE Ingeniería, 1 de diciembre de 2026. Los nombres y cargos exactos se confirman en la reunión de alineación.</p>
@@ -189,7 +190,7 @@ S.append(section('reveal', '  ' + bar('3 pruebas de concepto en vivo · agentes 
 # 9 Gobernanza
 S.append(section('reveal', '  ' + bar('Plan de gobernanza de la IA: desde el día 1, por capas') + '''
   <div class="body">
-    <p class="callout">La gobernanza no espera al final: <b>arranca la primera semana y crece al ritmo de la adopción</b>. Cada agente tiene un dueño, unas reglas y un nivel de autonomía aprobado por la dirección.</p>
+    <p class="callout">La gobernanza no espera al final: <b>arranca la primera semana y crece al ritmo de la adopción</b>. Cada agente tiene un dueño, unas reglas y un nivel de autonomía aprobado por la sponsor y la dirección.</p>
     <div class="levels">
       <div class="l1"><b>N1</b><h3>Asiste</h3><p>Prepara borradores, resúmenes y actas. La persona revisa todo antes de usarlo.</p></div>
       <div class="l2"><b>N2</b><h3>Propone</h3><p>Ejecuta el flujo completo y deja la propuesta lista. Una persona aprueba antes de que salga.</p></div>
@@ -199,7 +200,7 @@ S.append(section('reveal', '  ' + bar('Plan de gobernanza de la IA: desde el dí
       <div class="card"><h3>Capa 0 · Semana 1</h3><p><b>Semáforo de datos</b>: qué información se usa libre, cuál solo en la herramienta empresarial y cuál nunca.</p></div>
       <div class="card"><h3>Capa 1 · Semanas 1 y 2</h3><p><b>Acceso controlado</b>: inventario de las IA en uso y paso a cuentas empresariales.</p></div>
       <div class="card"><h3>Capa 2 · Semanas 2 a 6</h3><p><b>Registro de agentes</b>: dueño, datos, nivel de autonomía y punto de aprobación humana.</p></div>
-      <div class="card"><h3>Capa 3 · Semanas 4 a 9</h3><p><b>Medición y comité</b>: tablero IAE™, alertas de uso y revisión mensual con la dirección.</p></div>
+      <div class="card"><h3>Capa 3 · Semanas 4 a 9</h3><p><b>Medición y comité</b>: tablero IAE™, alertas de uso y comité mensual liderado por la sponsor.</p></div>
     </div>
     <p class="alert">⭕ Toda decisión técnica, financiera o legal la firma una persona. La IA no reemplaza el criterio estructural.</p>
     <p class="src">Marcos de referencia: ISO/IEC 42001:2023, NIST AI RMF 1.0 (2023), CONPES 4144 de 2025 y Ley 1581 de 2012. IAM™ adapta su lógica a EESE; no es una certificación.</p>
@@ -305,13 +306,13 @@ S.append(section('reveal', '  ' + bar('Forma de pago') + '''
   <div class="body" style="background:#F4F4F5;justify-content:center">
     <div class="pago">
       <h3>Forma de Pago</h3>
-      <p>El valor total del contrato se pagará en <b>dos desembolsos</b>: <b>el 50%</b> como anticipo, a la firma del contrato y del acta de inicio del proyecto, y <b>el 50% restante a los cuarenta y cinco (45) días</b> del inicio oficial del proyecto, el 16 de enero de 2027, previa suscripción de un Acta de Avance firmada a satisfacción por el sponsor del proyecto designado por EESE Ingeniería.</p>
+      <p>El valor total del contrato se pagará en <b>dos desembolsos</b>: <b>el 50%</b> como anticipo, a la firma del contrato y del acta de inicio del proyecto, y <b>el 50% restante a los cuarenta y cinco (45) días</b> del inicio oficial del proyecto, el 16 de enero de 2027, previa suscripción de un Acta de Avance firmada a satisfacción por la sponsor del proyecto designada por EESE Ingeniería.</p>
       <p><b>Por qué esta forma de pago.</b> IAM™ Intelligence es un programa de mentoría con alcances cuantitativos y cualitativos, no un proyecto de entregable único al cierre. El mayor esfuerzo se concentra en las primeras semanas: diagnóstico individual, línea base, gobernanza de la semana 1 y configuración de cada área. Por eso el avance se valida con la firma del sponsor sobre lo que se va logrando.</p>
       <p>El Acta de Avance deberá ser suscrita dentro de los cinco (5) días hábiles anteriores al vencimiento del plazo. Vencido dicho plazo sin observaciones escritas, el pago se entenderá exigible en los términos acordados.</p>
     </div>
     <div class="paygrid">
       <div class="card k"><span class="big" style="font-size:44px">50%</span><p>Anticipo, firma del contrato y acta de inicio (diciembre de 2026): <b>$16.900.000 + IVA</b></p></div>
-      <div class="card k"><span class="big" style="font-size:44px">50%</span><p>A los 45 días del inicio oficial (2 de marzo de 2027), con Acta de Avance firmada por el sponsor: <b>$16.900.000 + IVA</b></p></div>
+      <div class="card k"><span class="big" style="font-size:44px">50%</span><p>A los 45 días del inicio oficial (2 de marzo de 2027), con Acta de Avance firmada por la sponsor: <b>$16.900.000 + IVA</b></p></div>
     </div>
   </div>'''))
 
