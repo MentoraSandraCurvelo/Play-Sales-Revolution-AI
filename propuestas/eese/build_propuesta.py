@@ -160,7 +160,8 @@ extra_css = """
 .closer .cs{font-size:22px;color:#CFCFCF;margin:0}
 .closer .cc{display:grid;gap:6px;font-size:18px;color:#BDBDBD;border-left:4px solid #C00000;padding-left:14px}
 .closer .cc b{color:#fff}
-.strip b span{font:inherit!important;color:inherit!important;display:inline!important}.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:f}
+.strip b span{font:inherit!important;color:inherit!important;display:inline!important}.anx{min-height:420px;display:grid;align-content:center;gap:12px;padding:40px}.anx .lab{font:700 16px var(--display);letter-spacing:6px;color:#FF6B6B}.anx h2{font:700 clamp(44px,6vw,80px) var(--display);color:#fff;margin:0}.anx p{font-size:20px;color:#BDBDBD;margin:0}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:f}
 .flow .st2{position:relative;background:#fff;border:1px solid var(--line);border-top:5px solid var(--ink);padding:12px 12px 14px;opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
 .on .flow .st2{opacity:1;transform:none}
 .flow .st2 b{display:block;font:700 17px var(--display);margin-bottom:4px}
@@ -543,6 +544,19 @@ S.append(section('dark reveal', '''  <div class="close">
   <div class="foot"><img src="{{GLOBITO}}" alt="">Propuesta vigente hasta el 31 de diciembre de 2026 · Sandra Curvelo · Founder &amp; CSO, IAM™ · linkedin.com/in/sandra-curvelo-iam · iamlatam.co</div>'''))
 S[-1] = S[-1].replace('<span class="pageno"></span>', '<span class="pageno" style="color:#fff"></span>')
 
+
+ORDER = ['aria-label="Portada"', 'id="proceso"', 'id="criterio"', '4 pruebas de concepto en vivo', 'id="agentes"',
+         'qué es y qué instala', 'id="participantes"', 'Plan de gobernanza', 'Cronograma 2 meses', 'id="proyeccion"',
+         'La Inversión', 'id="valor"', 'Forma de pago', 'Qué se decide ahora', 'class="close"', 'ANEXO',
+         'id="negociacion"', 'Método DIAL-3R', 'id="bolsa"', 'Semaforización', 'Fase 2 · Hiperconectividad', 'Por qué ahora para EESE']
+S.append(section('dark', """  <div class="anx"><span class="lab">ANEXO</span><h2>Material de apoyo</h2><p>Simulador de inversión · Método DIAL-3R™ · Tablero IAE™ · Macroprocesos · Fase 2 · Por qué ahora</p></div>""", ' id="anexo" aria-label="ANEXO"'))
+_new = []
+for key in ORDER:
+    hits = [x for x in S if key in x]
+    assert len(hits) >= 1, key
+    _new.append(hits[0])
+assert len(set(map(id, _new))) == len(_new) == len(S), (len(_new), len(S))
+S = _new
 body = '<main class="deck">\n\n' + '\n'.join(S) + '\n</main>\n'
 
 # Extra JS: cronograma + simulador
