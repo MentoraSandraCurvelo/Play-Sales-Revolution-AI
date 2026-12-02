@@ -20,6 +20,7 @@ Todo lo que salga visual (tableros, mesas, reportes, páginas, presentaciones, p
 - Encuadre de los reels (7 nov 2026): mostrar primero la versión más abierta (más lejana) y que Sandra decida si se acerca la cámara. No entregar de entrada un plano cerrado. El reel "Tu agente conectado" queda cerrado porque ella lo aprobó así.
 - Sistema del feed (aprobado 24 nov 2026, plantilla en `estrategia/instagram/diseno-feed/`): lo fijo es la tipografía, la paleta, la franja del título siempre a la misma altura con la rayita roja, el ⭕ con su nombre arriba y la etiqueta de serie abajo; lo que cambia es el escenario, el encuadre, el gesto y el fondo (oscuro y claro en ajedrez según el orden de publicación). Títulos en 2 líneas. La cara de Sandra nunca se corta, ni en el reel ni en la cuadrícula del perfil.
 - Títulos (24 nov 2026): enfocados en tips de Claude (serie "Tips de Claude"), siempre fieles a lo que muestra el video.
+- Fotos sin repetir en el feed (2 dic 2026): antes de programar una pieza, cruzar su portada con las publicaciones ya subidas y con las programadas. Ninguna foto ni montaje se repite en portadas del feed, y dos piezas seguidas no usan fotos casi iguales.
 - Antes de entregar, revisar el diseño completo una vez más contra esta lista.
 
 ## Regla: cada "Comenta [PALABRA]" lleva su guía y su respuesta automática
