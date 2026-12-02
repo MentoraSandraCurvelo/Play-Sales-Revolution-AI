@@ -82,3 +82,12 @@ Si Sandra retoma TikTok, la parrilla se recalcula con estas fechas (TikTok siemp
 TikTok: "4 formas" pasa del mar 1 dic al vie 4 dic, 6:30 p. m. El resto de la parrilla sigue igual.
 
 ## Aviso de Isaía (1 dic): salió en IG el carrusel "5 tareas" (https://www.instagram.com/p/DgbJunFJWPE/). Mié 2 dic sale el reel IAE en IG. Nada cambia en TikTok (ninguno de los 2 va a TikTok).
+
+## Portadas propias de TikTok (2 dic). Sandra: "quiero fotos diferentes en portada, nada repetido"
+Cada pieza usa una foto distinta, ninguna igual a su portada de Instagram ni a portadas ya usadas en TikTok:
+- 4 formas: montaje robot IA (blazer rojo)
+- PROSPECTA: montaje deportivo rojo
+- Correo: foto blazer negro y blanco
+- Alpina: foto en tarima, traje rojo (foto-4854)
+- IA agéntica: foto en tarima señalando (foto-4820)
+Archivo: portada_tiktok.jpg en cada carpeta. Pendiente sí de Sandra.
