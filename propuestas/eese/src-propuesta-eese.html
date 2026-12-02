@@ -400,6 +400,42 @@ table{border-collapse:collapse;width:100%}
 .cba b{color:#FF8A8A}
 @media (max-width:900px){.cnodes{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:16px}.cline,.ctoken{display:none}}
 @media (prefers-reduced-motion:reduce){.ctoken,.cline i,.cnode .ic{transition:none}.cfeed .ev{animation:none}}
+.s3{display:grid;grid-template-columns:250px minmax(0,1fr) 260px;gap:16px;align-items:stretch}
+.s3 .lab{display:block;font:700 13px var(--display);letter-spacing:2px;color:#FF8A8A}
+.s3ctl,.s3pay{background:#141414;border:1px solid #2A2A2A;padding:16px;display:grid;gap:10px;align-content:start}
+.s3pm{display:flex;align-items:center;gap:10px}
+.s3pm button{width:48px;height:48px;border:0;border-radius:50%;background:#C00000;color:#fff;font:700 26px var(--display);cursor:pointer;box-shadow:0 6px 16px rgba(192,0,0,.4);transition:transform .15s}
+.s3pm button:hover{transform:scale(1.08)}
+.s3pm button:disabled{opacity:.3;cursor:not-allowed;box-shadow:none}
+.s3pm button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.s3n{font:700 44px var(--display);color:#fff;min-width:80px;text-align:center}
+.s3dots{display:flex;flex-wrap:wrap;gap:5px}
+.s3dots i{width:12px;height:12px;border-radius:50%;background:#2A2A2A;transition:background .3s}
+.s3dots i.on{background:#FF3B3B}.s3dots i.on.min{background:#C00000}
+.s3reset{margin-top:6px;background:#fff;color:#0A0A0A;border:0;padding:10px 12px;font:700 15px var(--display);cursor:pointer}
+.s3note{min-height:1.3em;font-size:15px;color:#FFC93A;margin:0}
+.s3main{background:radial-gradient(ellipse at 50% 0%,#2A0000 0%,#0A0A0A 70%);border:1px solid #2A2A2A;padding:16px 20px;display:grid;gap:8px}
+.s3tot{display:grid;gap:2px}.s3tot .ps{font:700 16px var(--display);color:#FFC93A}
+.s3tot b{font:700 clamp(36px,4.2vw,54px) var(--display);color:#fff;font-variant-numeric:tabular-nums}
+.s3tot .iv{font:700 20px var(--display);color:#FF8A8A}
+.s3bars{height:300px;display:flex;align-items:flex-end;justify-content:space-around;border-bottom:2px solid #333;padding-top:20px}
+.s3col{display:grid;justify-items:center;gap:8px}
+.s3col .v{font:700 17px var(--display);color:#fff;margin-bottom:14px;white-space:nowrap}
+.s3col small{font-size:14px;color:#CFCFCF;text-align:center;line-height:1.25;margin-top:6px}
+.sb3{position:relative;width:70px;height:0;transition:height .7s cubic-bezier(.2,.7,.2,1);margin-right:14px}
+.sb3::before{content:"";position:absolute;left:0;top:-14px;width:100%;height:14px;transform:skewX(-45deg);transform-origin:bottom left}
+.sb3::after{content:"";position:absolute;right:-14px;top:0;width:14px;height:100%;transform:skewY(-45deg);transform-origin:bottom left}
+.sb3.fix{background:linear-gradient(90deg,#4A4A4A,#2A2A2A)}.sb3.fix::before{background:#6A6A6A}.sb3.fix::after{background:#1A1A1A}
+.sb3.var{background:linear-gradient(90deg,#FF3B3B,#B00000)}.sb3.var::before{background:#FF7A7A}.sb3.var::after{background:#7A0000}
+.sb3.ses{background:linear-gradient(90deg,#FFC93A,#C99300)}.sb3.ses::before{background:#FFDA70}.sb3.ses::after{background:#8A6400}
+.s3ring{--p:50;width:170px;height:170px;border-radius:50%;margin:6px auto;background:conic-gradient(#FF3B3B calc(var(--p)*1%),#5A6B85 0);display:grid;place-items:center;transition:background .5s}
+.s3ring>div{width:118px;height:118px;border-radius:50%;background:#141414;display:grid;place-items:center;align-content:center}
+.s3ring b{font:700 34px var(--display);color:#fff}.s3ring span{font-size:14px;color:#CFCFCF}
+.s3row{display:grid;grid-template-columns:12px minmax(0,1fr);gap:4px 8px;align-items:center;font-size:15px;color:#CFCFCF}
+.s3row i{width:12px;height:12px;border-radius:2px}
+.s3row b{grid-column:2;font:700 18px var(--display);color:#fff;font-variant-numeric:tabular-nums}
+@media (max-width:1000px){.s3{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.sb3,.s3ring{transition:none}}
 .flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:f}
 .flow .st2{position:relative;background:#fff;border:1px solid var(--line);border-top:5px solid var(--ink);padding:12px 12px 14px;opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
 .on .flow .st2{opacity:1;transform:none}
@@ -753,34 +789,34 @@ table{border-collapse:collapse;width:100%}
   <span class="pageno"></span>
 </section>
 
-<section class="slide reveal" id="negociacion">
-  <div class="bar"><h2>Simulador de inversión</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2027</span></div>
+<section class="slide dark reveal" id="negociacion">
+  <div class="bar" style="background:#000"><h2>Simulador de inversión</h2><span class="tag"><img src="{{GLOBITO}}" alt="">Valores + IVA</span></div>
   <div class="body">
-    <p class="callout">Efecto de ajustar el <b>número de participantes</b> y el <b>porcentaje de anticipo</b>. El componente fijo IAM™ se mantiene. Valores + IVA.</p>
-    <div class="sim">
-      <div class="ctl">
-        <span class="lab">PERSONAS</span>
-        <div class="pm"><button type="button" id="s_min" aria-label="Una persona menos">−</button><span class="num" id="s_n">11</span><button type="button" id="s_plus" aria-label="Una persona más">+</button></div>
+    <div class="s3">
+      <div class="s3ctl">
+        <span class="lab">PARTICIPANTES</span>
+        <div class="s3pm"><button type="button" id="s_min" aria-label="Una persona menos">−</button><span class="s3n" id="s_n">11</span><button type="button" id="s_plus" aria-label="Una persona más">+</button></div>
+        <div class="s3dots" id="s_dots" aria-hidden="true"></div>
         <span class="lab">ANTICIPO</span>
-        <div class="pm"><button type="button" id="a_min" aria-label="Menos anticipo">−</button><span class="num" id="a_n">50%</span><button type="button" id="a_plus" aria-label="Más anticipo">+</button></div>
-        <button type="button" class="reset" id="s_reset" style="background:var(--red);color:#fff">Volver a la propuesta</button>
+        <div class="s3pm"><button type="button" id="a_min" aria-label="Menos anticipo">−</button><span class="s3n" id="a_n">50%</span><button type="button" id="a_plus" aria-label="Más anticipo">+</button></div>
+        <button type="button" class="s3reset" id="s_reset">Volver a la propuesta</button>
+        <p class="s3note" id="s_note" aria-live="polite"></p>
       </div>
-      <div>
-        <div class="scroll"><table class="tbl" style="min-width:560px">
-          <thead><tr><th>Concepto</th><th>Valor</th><th>Nota</th></tr></thead>
-          <tbody>
-            <tr><td>Componente fijo IAM™</td><td><b>$16.900.000 + IVA</b></td><td>No baja aunque salgan personas</td></tr>
-            <tr><td>Componente variable</td><td><b id="s_var">$16.900.000 + IVA</b></td><td id="s_varc">11 personas × $1.536.364 + IVA</td></tr>
-            <tr><td><b>Valor del programa</b></td><td><b id="s_tot" style="color:var(--red)">$33.800.000 + IVA</b></td><td id="s_ivan">Programa completo</td></tr>
-            <tr><td>Anticipo</td><td><b id="s_ant">$16.900.000 + IVA</b></td><td id="s_antn">A la firma, diciembre de 2026</td></tr>
-            <tr><td>Saldo</td><td><b id="s_sal">$16.900.000 + IVA</b></td><td>A los 30 días del inicio, 16 de febrero de 2027, con Acta de Avance firmada por Karen</td></tr>
-            <tr><td>Por sesión</td><td><b id="s_ses">≈ $307.273 + IVA</b></td><td id="s_sesc">$33.800.000 + IVA ÷ 110 sesiones estimadas</td></tr>
-          </tbody>
-        </table></div>
-        <p class="note2" id="s_note" aria-live="polite"></p>
+      <div class="s3main">
+        <div class="s3tot"><span class="lab">VALOR DEL PROGRAMA</span><div><b id="s_tot">$33.800.000</b><span class="iv"> + IVA</span></div><span class="ps">≈ <span id="s_ps">$307.273</span> + IVA por sesión · <span id="s_sesc">110 sesiones</span></span></div>
+        <div class="s3bars">
+          <div class="s3col"><span class="v" id="s_fixv">$16,9 M + IVA</span><div class="sb3 fix" id="sb_fix"></div><small>Fijo IAM™<br>no cambia</small></div>
+          <div class="s3col"><span class="v" id="s_varv">$16,9 M + IVA</span><div class="sb3 var" id="sb_var"></div><small>Variable<br><span id="s_varc">11 personas</span></small></div>
+          <div class="s3col"><span class="v" id="s_sesv">$33,8 M + IVA</span><div class="sb3 ses" id="sb_ses"></div><small>Total<br>del programa</small></div>
+        </div>
+      </div>
+      <div class="s3pay">
+        <span class="lab">FLUJO DE PAGO</span>
+        <div class="s3ring" id="s_ring"><div><b id="s_ringp">50%</b><span>anticipo</span></div></div>
+        <div class="s3row"><i style="background:#FF3B3B"></i><span>Anticipo · diciembre</span><b id="s_ant">$16.900.000</b></div>
+        <div class="s3row"><i style="background:#5A6B85"></i><span>Saldo · 16 de febrero</span><b id="s_sal">$16.900.000</b></div>
       </div>
     </div>
-    <p class="alert">⭕ Mínimo del programa: 8 participantes.</p>
   </div>
   <span class="pageno"></span>
 </section>
@@ -1008,32 +1044,40 @@ table{border-collapse:collapse;width:100%}
     if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ es.forEach(function(x){ if(x.isIntersecting) go(); }); },{threshold:.3}).observe(box); } else go();
   })();
 
-  /* Simulador */
+  /* Simulador 3D */
   (function(){
-    var FIX=16900000, PP=16900000/11, SES=10, MIN=8, MAX=15, n=11, ant=50;
+    if(!document.getElementById('s_n')) return;
+    var FIX=16900000, PP=16900000/11, SES=10, MIN=8, MAX=15, n=11, ant=50, MAXV=40000000, H=230;
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     function cop(x){ return '$'+Math.round(x).toLocaleString('es-CO'); }
+    function mill(x){ return '$'+(x/1e6).toFixed(1).replace('.',',')+' M + IVA'; }
     var el=function(id){ return document.getElementById(id); };
+    var cur={t:FIX+PP*11,a:(FIX+PP*11)/2};
+    function tween(key,to,fn){ if(reduce){cur[key]=to;fn(to);return;} var from=cur[key],t0=null; function st(t){ if(!t0)t0=t; var p=Math.min(1,(t-t0)/600), v=from+(to-from)*(1-Math.pow(1-p,3)); fn(v); if(p<1) requestAnimationFrame(st); else cur[key]=to; } requestAnimationFrame(st); }
+    function dots(){ var h=''; for(var i=1;i<=MAX;i++){ h+='<i class="'+(i<=n?'on':'')+(i<=MIN?' min':'')+'"></i>'; } el('s_dots').innerHTML=h; }
     function upd(){
-      var v=PP*n, t=FIX+v, s=n*SES, a=t*ant/100;
-      el('s_n').textContent=n; el('a_n').textContent=ant+'%';
-      el('s_tot').textContent=cop(t)+' + IVA'; el('s_var').textContent=cop(v)+' + IVA';
-      el('s_varc').textContent=n+' personas × $1.536.364 + IVA';
-      el('s_ant').textContent=cop(a)+' + IVA'; el('s_sal').textContent=cop(t-a)+' + IVA';
-      el('s_ses').textContent='≈ '+cop(t/s)+' + IVA'; el('s_sesc').textContent=cop(t)+' + IVA ÷ '+s+' sesiones estimadas';
-      el('s_min').disabled=(n<=MIN); el('s_plus').disabled=(n>=MAX);
-      el('a_min').disabled=(ant<=30); el('a_plus').disabled=(ant>=70);
-      var msg=[];
-      if(n===MIN) msg.push('Mínimo del programa: 8 participantes.'); else if(n<11) msg.push('El componente fijo no baja: se instala igual.'); else if(n>11) msg.push('Por encima del alcance propuesto de 11 personas.');
-      if(ant!==50) msg.push('Anticipo del '+ant+'%: cambia el valor del primer pago.');
+      var v=PP*n, t=FIX+v, s=n*SES, a=t*ant/100, ps=t/s;
+      el('s_n').textContent=n; el('a_n').textContent=ant+'%'; el('s_ringp').textContent=ant+'%';
+      tween('t',t,function(x){ el('s_tot').textContent=cop(x); });
+      tween('a',a,function(x){ el('s_ant').textContent=cop(x)+' + IVA'; el('s_sal').textContent=cop(cur.t&&t?t-x:0)+' + IVA'; });
+      el('s_fixv').textContent=mill(FIX); el('s_varv').textContent=mill(v); el('s_sesv').textContent=mill(t); el('s_ps').textContent=cop(ps);
+      el('s_varc').textContent=n+' personas'; el('s_sesc').textContent=s+' sesiones';
+      el('sb_fix').style.height=(FIX/MAXV*H)+'px'; el('sb_var').style.height=(v/MAXV*H)+'px'; el('sb_ses').style.height=(t/MAXV*H)+'px';
+      el('s_ring').style.setProperty('--p',ant);
+      el('s_min').disabled=(n<=MIN); el('s_plus').disabled=(n>=MAX); el('a_min').disabled=(ant<=30); el('a_plus').disabled=(ant>=70);
+      var msg=[]; if(n===MIN) msg.push('Mínimo del programa: 8 participantes.'); else if(n<11) msg.push('El componente fijo se mantiene.'); else if(n>11) msg.push('Por encima del alcance propuesto.');
       el('s_note').textContent=msg.join(' ');
+      dots();
     }
-    if(!el('s_n')) return;
     el('s_min').onclick=function(){ if(n>MIN){n--;upd();} };
     el('s_plus').onclick=function(){ if(n<MAX){n++;upd();} };
     el('a_min').onclick=function(){ if(ant>30){ant-=10;upd();} };
     el('a_plus').onclick=function(){ if(ant<70){ant+=10;upd();} };
     el('s_reset').onclick=function(){ n=11; ant=50; upd(); };
-    upd();
+    var box=el('negociacion'), done=false;
+    function go(){ if(done) return; done=true; upd(); }
+    dots();
+    if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ es.forEach(function(x){ if(x.isIntersecting) go(); }); },{threshold:.3}).observe(box); } else go();
   })();
 
   var FR=[['Diseño estructural',74,+3.2],['Comercial',71,+2.9],['Gerencia',68,+2.1],['Patología',66,+2.6],['Vulnerabilidad',62,+2.0],['Administración',60,+1.6],['Dibujo y planos',58,+1.2],['Materiales',55,+1.4]];
