@@ -224,6 +224,19 @@ S.append(section('reveal anim', '  ' + bar('Cronograma 2 meses · Mapa de calor 
     <p class="src">Columnas = semana que inicia ese lunes. En diciembre se hace el kickoff y se trabaja con la dirección; las sesiones quedan abiertas para quien quiera adelantar, sin contar en el plazo. El conteo oficial de 2 meses va del 16 de enero al 16 de marzo. Del 17 al 31 de marzo, estabilización de procesos sin costo y cierre de la fase 1.</p>
   </div>'''))
 
+
+# 10b Fase 2 enunciada
+S.append(section('dark reveal', '  ' + bar('¿Qué pasa después del cierre? Fase 2 · Hiperconectividad', '<span class="tag"><img src="{{GLOBITO}}" alt="">Opcional · no incluida en esta inversión</span>', True) + """
+  <div class="body" style="justify-content:center;gap:22px">
+    <p style="color:#E6E6E6;font-size:22px">Con los procesos ya rediseñados y medidos en la fase 1, la fase 2 los conecta entre sí y con los sistemas de EESE. <b style="color:#fff">Es opcional</b> y se decide al cierre de la fase 1, con los resultados en la mano.</p>
+    <div class="cards c3">
+      <div class="card"><h3 style="color:#C00000">Conectar</h3><p>Los agentes y tableros de cada persona se conectan con el software, el correo y la contabilidad de la firma.</p></div>
+      <div class="card"><h3 style="color:#C00000">Escalar</h3><p>Más procesos con IA, nuevos agentes y mayor autonomía donde el riesgo lo permite.</p></div>
+      <div class="card"><h3 style="color:#C00000">Consolidar</h3><p>La gobernanza de la IA pasa de plan a política formal de la firma.</p></div>
+    </div>
+    <p class="roi" style="margin:0"><b>Duración estimada:</b> de 6 a 12 meses. Alcance e inversión se definen al cierre de la fase 1.</p>
+  </div>"""))
+
 # 11 Bolsa & 12 Macroprocesos: reuse from EESE deck
 eb = src[i_main:i_endmain]
 m = re.search(r'<section class="slide dark reveal" id="bolsa">.*?</section>', eb, re.S).group(0)
