@@ -12,6 +12,13 @@ def bar(t, tag=T, dark=False):
     return '<div class="bar"%s><h2>%s</h2>%s</div>' % (' style="background:#000"' if dark else '', t, tag)
 
 extra_css = """
+.vchart{width:100%;height:auto;display:block}
+.vchart text{font:13px var(--body);fill:#5A5A5A}
+.vchart .vlab{font:700 16px var(--display)}.vchart #vt1{fill:#C00000}.vchart #vt2{fill:#8B0000}.vchart #vt3{fill:#0A0A0A}
+.vl{fill:none;stroke-width:4;stroke-linecap:round;stroke-dasharray:900;stroke-dashoffset:900;transition:stroke-dashoffset 1.8s cubic-bezier(.3,.7,.2,1)}
+.on .vl{stroke-dashoffset:0}
+.vl.v1{stroke:#C00000}.vl.v2{stroke:#8B0000;transition-delay:.25s}.vl.v3{stroke:#0A0A0A;transition-delay:.5s}
+@media (prefers-reduced-motion:reduce){.vl{transition:none;stroke-dashoffset:0}}
 .flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:f}
 .flow .st2{position:relative;background:#fff;border:1px solid var(--line);border-top:5px solid var(--ink);padding:12px 12px 14px;opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
 .on .flow .st2{opacity:1;transform:none}
@@ -198,7 +205,7 @@ S.append(section('reveal', '  ' + bar('Plan de gobernanza de la IA: desde el dí
     </div>
     <div class="cards c4">
       <div class="card"><h3>Capa 0 · Semana 1</h3><p><b>Semáforo de datos</b>: qué información se usa libre, cuál solo en la herramienta empresarial y cuál nunca.</p></div>
-      <div class="card"><h3>Capa 1 · Semanas 1 y 2</h3><p><b>Acceso controlado</b>: inventario de las IA en uso y paso a cuentas empresariales.</p></div>
+      <div class="card"><h3>Capa 1 · Semanas 1 y 2</h3><p><b>Herramientas en uso</b>: inventario de las IA que usa cada persona y reglas de uso por herramienta.</p></div>
       <div class="card"><h3>Capa 2 · Semanas 2 a 6</h3><p><b>Registro de agentes</b>: dueño, datos, nivel de autonomía y punto de aprobación humana.</p></div>
       <div class="card"><h3>Capa 3 · Semanas 4 a 9</h3><p><b>Medición y comité</b>: tablero IAE™, alertas de uso y comité mensual liderado por la sponsor.</p></div>
     </div>
@@ -229,36 +236,34 @@ m3 = re.search(r'<section class="slide reveal">\s*<div class="bar"><h2>Caso docu
 S.append(m3 + '\n')
 
 
-# 13b Proyección simulada
-S.append(section('reveal anim', '  ' + bar('Proyección simulada: cuánto vale el tiempo que se recupera', '<span class="tag"><img src="{{GLOBITO}}" alt="">Simulación con costos de mercado</span>') + """
+# 13b Proyección: las mismas horas a tres tarifas (como Comfacesar)
+S.append(section('reveal anim', '  ' + bar('La cuenta: las mismas horas, valoradas a tres tarifas', '<span class="tag"><img src="{{GLOBITO}}" alt="">Proyección simulada</span>') + """
   <div class="body">
-    <p class="callout">Costo hora promedio del equipo, con salarios de referencia del mercado en Barranquilla y la carga prestacional. <b>Es una simulación:</b> EESE la reemplaza con su nómina real para calcular el retorno exacto.</p>
-    <div class="cards c2" style="align-items:start">
-      <div class="scroll"><table class="tbl" style="min-width:520px">
-        <thead><tr><th>Rol</th><th style="text-align:center">Personas</th><th>Salario de referencia</th><th>Costo hora</th></tr></thead>
-        <tbody>
-          <tr><td>Dirección general</td><td class="n">1</td><td>$18.000.000</td><td><b>$150.330</b></td></tr>
-          <tr><td>Dirección administrativa, 12 años</td><td class="n">1</td><td>$5.000.000</td><td>$41.758</td></tr>
-          <tr><td>Ingenieros de diseño</td><td class="n">3</td><td>$5.000.000</td><td>$41.758</td></tr>
-          <tr><td>Geología</td><td class="n">1</td><td>$4.000.000</td><td>$33.407</td></tr>
-          <tr><td>Digitadores de planos</td><td class="n">3</td><td>$2.500.000</td><td>$20.879</td></tr>
-          <tr><td>Revisoría fiscal, honorarios</td><td class="n">1</td><td>$3.500.000</td><td>$19.231</td></tr>
-          <tr><td>Auxiliar contable</td><td class="n">1</td><td>$2.200.000</td><td>$18.374</td></tr>
-          <tr><td>Gestión documental</td><td class="n">1</td><td>$2.200.000</td><td>$18.374</td></tr>
-          <tr><td><b>Promedio ponderado</b></td><td class="n"><b>12</b></td><td></td><td><b style="color:var(--red)">$39.115</b></td></tr>
-        </tbody>
-      </table></div>
-      <div style="display:grid;gap:14px">
-        <h3 style="font-family:var(--display);font-size:22px">Horas y valor recuperado al año</h3>
-        <div class="hb"><span>Conservador · 2,5 h/sem</span><div class="t"><i style="--w:50%"></i></div><b style="white-space:nowrap">1.320 h</b></div>
-        <div class="hb"><span>Medido en Comfacesar · 5 h/sem</span><div class="t"><i style="--w:100%"></i></div><b style="white-space:nowrap">2.640 h</b></div>
-        <div class="cards c2">
-          <div class="card k"><span class="big" style="font-size:clamp(30px,3.4vw,42px)">≈ $51,6 M</span><p><b>al año</b> en el escenario conservador</p><span class="s">La inversión se recupera en ≈ 29 semanas</span></div>
-          <div class="card k"><span class="big" style="font-size:clamp(30px,3.4vw,42px)">≈ $103,3 M</span><p><b>al año</b> al ritmo medido en Comfacesar</p><span class="s">La inversión se recupera en ≈ 14 semanas</span></div>
-        </div>
+    <p class="callout"><b>60 horas por semana</b> recuperadas: 12 personas × 5 h, el ritmo medido en Comfacesar. Son <b>3.120 horas al año</b>, el equivalente a 1,4 profesionales de tiempo completo que EESE no tiene que contratar.</p>
+    <div class="cards c2" style="align-items:center">
+      <div style="min-width:0">
+        <svg viewBox="0 0 640 330" class="vchart" role="img" aria-label="Valor acumulado a 12 meses de las horas recuperadas: 156, 261 y 469 millones según la tarifa">
+          <g id="vgrid"></g>
+          <path class="vl v3" id="vl3" d=""></path><path class="vl v2" id="vl2" d=""></path><path class="vl v1" id="vl1" d=""></path>
+          <text id="vt3" class="vlab" fill="#0A0A0A">$469,0 M</text><text id="vt2" class="vlab" fill="#8B0000">$260,6 M</text><text id="vt1" class="vlab" fill="#C00000">$156,3 M</text>
+        </svg>
+        <div class="legend"><span><i style="background:#C00000"></i>Tarifa profesional</span><span><i style="background:#8B0000"></i>Tarifa directiva</span><span><i style="background:#0A0A0A"></i>Tarifa dirección general</span></div>
+      </div>
+      <div style="display:grid;gap:12px">
+        <div class="card k"><span class="big" style="font-size:clamp(34px,3.8vw,48px)">$156,3 M</span><p><b>Piso verificable</b> a 12 meses, a tarifa profesional: $50.110 la hora</p></div>
+        <div class="card k"><span class="big" style="font-size:clamp(34px,3.8vw,48px)">4,6×</span><p><b>la inversión</b> de $33.800.000, en el escenario más bajo</p></div>
+        <div class="card k"><span class="big" style="font-size:clamp(34px,3.8vw,48px)">≈ 11 semanas</span><p><b>para recuperar la inversión</b> a tarifa profesional</p></div>
       </div>
     </div>
-    <p class="src">Cálculo: costo hora = salario × 1,52 de carga prestacional y aportes ÷ 182 horas al mes (jornada de 42 horas semanales). Revisoría fiscal por honorarios, sin carga. Horas al año = 12 personas × horas por semana × 44 semanas laborales. Salarios de referencia estimados por IAM™ con ofertas publicadas en Barranquilla y promedios nacionales de 2026; esto es aproximado y se reemplaza con la nómina de EESE. Valores sin IVA.</p>
+    <div class="scroll"><table class="tbl" style="min-width:640px">
+      <thead><tr><th>Tarifa</th><th>Salario de referencia</th><th>Costo hora</th><th>3.120 horas al año</th></tr></thead>
+      <tbody>
+        <tr><td>Profesional · ingenieros, geología y equipo técnico</td><td>$6.000.000</td><td>$50.110</td><td><b style="color:var(--red)">$156,3 M</b></td></tr>
+        <tr><td>Directiva · dirección administrativa</td><td>$10.000.000</td><td>$83.516</td><td><b>$260,6 M</b></td></tr>
+        <tr><td>Dirección general</td><td>$18.000.000</td><td>$150.330</td><td><b>$469,0 M</b></td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Cálculo: costo hora = salario mensual × 1,52 (prestaciones, seguridad social y aportes) ÷ 182 horas al mes de la jornada de 42 horas. Horas al año = 60 h por semana × 52, igual que en Comfacesar. Salarios de referencia de mercado para profesionales en Barranquilla, estimados por IAM™; es una proyección aproximada que se reemplaza con la nómina real de EESE en la línea base.</p>
   </div>""", ' id="proyeccion"'))
 
 # 14 Inversión
@@ -282,7 +287,7 @@ S.append(section('dark reveal', '''  <div style="padding:26px 28px 6px"><h2 styl
       </ul>
     </div>
   </div>
-  <p class="roi"><b>Retorno estimado:</b> entre <b>1.320 y 2.640 horas al año</b>, ≈ <b>$51,6 M a $103,3 M</b> con un costo hora promedio simulado de $39.115. La inversión se recupera en 14 a 29 semanas. <span style="opacity:.9">Simulación de IAM™ con costos de mercado; se ajusta con la nómina real de EESE.</span></p>
+  <p class="roi"><b>Retorno estimado:</b> 60 horas por semana recuperadas, <b>3.120 horas al año</b>. A tarifa profesional son <b>$156,3 M</b>, 4,6 veces la inversión; a tarifa directiva, $260,6 M. <span style="opacity:.9">Proyección simulada de IAM™ con salarios de mercado; se ajusta con la nómina real de EESE.</span></p>
   <p class="src" style="padding:12px 28px 20px">Todos los valores + IVA. <b style="color:#fff">Vigencia de la propuesta: hasta el 31 de diciembre de 2026.</b></p>'''))
 
 # 15 De dónde sale + simulador
@@ -340,14 +345,12 @@ S.append(section('reveal', '  ' + bar('Para que no haya sorpresas: lo que no inc
     <div class="scroll"><table class="tbl" style="min-width:720px">
       <thead><tr><th>Concepto</th><th>Quién lo compra</th><th>Valor de referencia</th></tr></thead>
       <tbody>
-        <tr><td><b>Licencias de Claude para el equipo</b><br><span class="src">Plan Team o Enterprise según los controles que pida la gobernanza</span></td><td>EESE · IAM™ recomienda el plan</td><td>≈ USD 20 por persona al mes con pago anual</td></tr>
         <tr><td><b>Equipos de cómputo</b><br><span class="src">Solo si el inventario de la semana 1 muestra equipos que no soportan el trabajo con IA</span></td><td>EESE</td><td>Por cotizar</td></tr>
         <tr><td><b>Pantalla para el tablero IAE™</b><br><span class="src">Opcional, para ver el índice en la oficina</span></td><td>EESE</td><td>Por cotizar</td></tr>
         <tr><td><b>Conexión con software y sistemas</b><br><span class="src">Hiperconectividad de la fase 2</span></td><td>EESE · con propuesta de fase 2</td><td>Se define al cierre de la fase 1</td></tr>
       </tbody>
     </table></div>
     <p class="alert">⭕ La metodología, la dirección del programa, la gobernanza, los tableros y las sesiones ilimitadas sí están dentro de la inversión.</p>
-    <p class="src">El valor de las licencias es de referencia y puede cambiar; se confirma con Anthropic al momento de la compra.</p>
   </div>"""))
 
 # 16 Forma de pago
@@ -434,6 +437,20 @@ extra_js = r"""
         else h+='<td class="cl v'+c[0]+'" style="'+d+'">'+c[1]+'</td>'; });
       tr.innerHTML=h; cb.appendChild(tr);
     });
+  })();
+
+
+  /* Curva de valor acumulado */
+  (function(){
+    var g=document.getElementById('vgrid'); if(!g) return;
+    var x0=56,x1=560,y0=20,y1=290,MAX=500;
+    function X(m){return x0+(x1-x0)*m/12;} function Y(v){return y1-(y1-y0)*v/MAX;}
+    var h='';[0,100,200,300,400,500].forEach(function(v){h+='<line x1="'+x0+'" x2="'+x1+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="#E4E4E7"/><text x="'+(x0-8)+'" y="'+(Y(v)+4)+'" text-anchor="end">'+v+'</text>';});
+    [0,3,6,9,12].forEach(function(m){h+='<text x="'+X(m)+'" y="'+(y1+20)+'" text-anchor="middle">Mes '+m+'</text>';});
+    h+='<line x1="'+x0+'" x2="'+x1+'" y1="'+Y(33.8)+'" y2="'+Y(33.8)+'" stroke="#0A0A0A" stroke-dasharray="5 5"/><text x="'+(x0+6)+'" y="'+(Y(33.8)-6)+'">Inversión $33,8 M</text>';
+    g.innerHTML=h;
+    [[1,156.3],[2,260.6],[3,469.0]].forEach(function(r){var d='M'+X(0)+' '+Y(0);for(var m=1;m<=12;m++){d+=' L'+X(m).toFixed(1)+' '+Y(r[1]*m/12).toFixed(1);}
+      document.getElementById('vl'+r[0]).setAttribute('d',d); var t=document.getElementById('vt'+r[0]); t.setAttribute('x',X(12)+8); t.setAttribute('y',Y(r[1])+5); });
   })();
 
   /* Simulador */
