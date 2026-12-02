@@ -28,7 +28,7 @@ extra_css = """
 .vt{background:var(--coal2);border-top:4px solid var(--red);padding:14px 16px;display:grid;gap:4px;opacity:0;transform:translateY(12px);transition:opacity .5s ease,transform .5s ease}
 .on .vt{opacity:1;transform:none}
 .vt b{font:700 clamp(30px,3.4vw,44px) var(--display);color:#FF3B3B;line-height:1}
-.vt span{font-size:17px;color:#E6E6E6}.vt b span{font:inherit;color:inherit}
+.vt span{font-size:17px;color:#E6E6E6}#negociacion td b{white-space:nowrap}.casc .iva2{display:inline;font:700 14px var(--display);color:inherit;opacity:.8}.vt b span{font:inherit;color:inherit}
 .vt.hot{background:#2A0000}
 .ichips{display:flex;flex-wrap:wrap;gap:8px;padding:12px 28px 0}
 .ichips span{border:1px solid #444;color:#fff;padding:8px 12px;font:700 15px var(--display)}
@@ -315,22 +315,22 @@ S.append(section('dark reveal', '''  <div style="padding:26px 28px 6px"><h2 styl
       <div class="vt hot" style="transition-delay:.6s"><b><span data-count="6240">6.240</span> h</b><span>al año de capacidad liberada</span></div>
     </div>
   </div>
-  <div class="ichips"><span>≈ $307.000 por sesión</span><span>Todo queda en EESE</span><span>Diciembre y estabilización sin costo</span><span>50% en diciembre · 50% el 16 de febrero</span></div>
+  <div class="ichips"><span>≈ $307.000 + IVA por sesión</span><span>Todo queda en EESE</span><span>Diciembre y estabilización sin costo</span><span>50% en diciembre · 50% el 16 de febrero</span></div>
   <p class="src" style="padding:10px 28px 20px"><b style="color:#fff">Vigencia de la propuesta: hasta el 31 de diciembre de 2026.</b></p>'''))
 
 # 15 De dónde sale
 S.append(section('reveal anim', '  ' + bar('De dónde sale el valor: del total a la sesión') + '''
   <div class="body">
     <div class="stack" role="img" aria-label="Componente fijo 16,9 millones, 50%; componente variable 16,9 millones, 50%">
-      <div class="sfix" style="--w:50%"><span>Fijo IAM™ · $16.900.000</span></div>
-      <div class="svar" style="--w:50%"><span>11 personas · $16.900.000</span></div>
+      <div class="sfix" style="--w:50%"><span>Fijo IAM™ · $16.900.000 + IVA</span></div>
+      <div class="svar" style="--w:50%"><span>11 personas · $16.900.000 + IVA</span></div>
     </div>
     <div class="casc">
-      <div class="row2 top" style="transition-delay:.05s"><b>Inversión total<small>Programa completo</small></b><span class="v">$33.800.000</span></div>
-      <div class="row2" style="transition-delay:.15s"><b>Fijo IAM™<small>Dirección, método, gobernanza y medición</small></b><span class="v">$16.900.000</span></div>
-      <div class="row2" style="transition-delay:.25s"><b>Variable<small>Sesiones ilimitadas por persona</small></b><span class="v">$16.900.000</span></div>
-      <div class="row2 red" style="transition-delay:.35s"><b>Por persona</b><span class="v">$1.536.364</span></div>
-      <div class="row2 red" style="transition-delay:.45s"><b>Por sesión<small>÷ 110 sesiones estimadas</small></b><span class="v">≈ $307.273</span></div>
+      <div class="row2 top" style="transition-delay:.05s"><b>Inversión total<small>Programa completo</small></b><span class="v">$33.800.000 <small class="iva2">+ IVA</small></span></div>
+      <div class="row2" style="transition-delay:.15s"><b>Fijo IAM™<small>Dirección, método, gobernanza y medición</small></b><span class="v">$16.900.000 <small class="iva2">+ IVA</small></span></div>
+      <div class="row2" style="transition-delay:.25s"><b>Variable<small>Sesiones ilimitadas por persona</small></b><span class="v">$16.900.000 <small class="iva2">+ IVA</small></span></div>
+      <div class="row2 red" style="transition-delay:.35s"><b>Por persona</b><span class="v">$1.536.364 <small class="iva2">+ IVA</small></span></div>
+      <div class="row2 red" style="transition-delay:.45s"><b>Por sesión<small>÷ 110 sesiones estimadas</small></b><span class="v">≈ $307.273 <small class="iva2">+ IVA</small></span></div>
     </div>
     <p class="alert">⭕ Entre más use el equipo el calendario abierto, menor el valor por sesión.</p>
   </div>''', ' id="valor"'))
@@ -351,12 +351,12 @@ S.append(section('reveal', '  ' + bar('Simulador de inversión') + '''
         <div class="scroll"><table class="tbl" style="min-width:560px">
           <thead><tr><th>Concepto</th><th>Valor</th><th>Nota</th></tr></thead>
           <tbody>
-            <tr><td>Componente fijo IAM™</td><td><b>$16.900.000</b></td><td>No baja aunque salgan personas</td></tr>
-            <tr><td>Componente variable</td><td><b id="s_var">$16.900.000</b></td><td id="s_varc">11 personas × $1.536.364</td></tr>
-            <tr><td><b>Valor del programa</b></td><td><b id="s_tot" style="color:var(--red)">$33.800.000</b></td><td id="s_ivan">+ IVA</td></tr>
-            <tr><td>Anticipo</td><td><b id="s_ant">$16.900.000</b></td><td id="s_antn">A la firma, diciembre de 2026</td></tr>
-            <tr><td>Saldo</td><td><b id="s_sal">$16.900.000</b></td><td>A los 30 días del inicio, 16 de febrero de 2027, con Acta de Avance firmada por Karen</td></tr>
-            <tr><td>Por sesión</td><td><b id="s_ses">≈ $307.273</b></td><td id="s_sesc">$33.800.000 ÷ 110 sesiones estimadas</td></tr>
+            <tr><td>Componente fijo IAM™</td><td><b>$16.900.000 + IVA</b></td><td>No baja aunque salgan personas</td></tr>
+            <tr><td>Componente variable</td><td><b id="s_var">$16.900.000 + IVA</b></td><td id="s_varc">11 personas × $1.536.364 + IVA</td></tr>
+            <tr><td><b>Valor del programa</b></td><td><b id="s_tot" style="color:var(--red)">$33.800.000 + IVA</b></td><td id="s_ivan">Programa completo</td></tr>
+            <tr><td>Anticipo</td><td><b id="s_ant">$16.900.000 + IVA</b></td><td id="s_antn">A la firma, diciembre de 2026</td></tr>
+            <tr><td>Saldo</td><td><b id="s_sal">$16.900.000 + IVA</b></td><td>A los 30 días del inicio, 16 de febrero de 2027, con Acta de Avance firmada por Karen</td></tr>
+            <tr><td>Por sesión</td><td><b id="s_ses">≈ $307.273 + IVA</b></td><td id="s_sesc">$33.800.000 + IVA ÷ 110 sesiones estimadas</td></tr>
           </tbody>
         </table></div>
         <p class="note2" id="s_note" aria-live="polite"></p>
@@ -474,10 +474,10 @@ extra_js = r"""
     function upd(){
       var v=PP*n, t=FIX+v, s=n*SES, a=t*ant/100;
       el('s_n').textContent=n; el('a_n').textContent=ant+'%';
-      el('s_tot').textContent=cop(t); el('s_var').textContent=cop(v);
-      el('s_varc').textContent=n+' personas × $1.536.364';
-      el('s_ant').textContent=cop(a); el('s_sal').textContent=cop(t-a);
-      el('s_ses').textContent='≈ '+cop(t/s); el('s_sesc').textContent=cop(t)+' ÷ '+s+' sesiones estimadas';
+      el('s_tot').textContent=cop(t)+' + IVA'; el('s_var').textContent=cop(v)+' + IVA';
+      el('s_varc').textContent=n+' personas × $1.536.364 + IVA';
+      el('s_ant').textContent=cop(a)+' + IVA'; el('s_sal').textContent=cop(t-a)+' + IVA';
+      el('s_ses').textContent='≈ '+cop(t/s)+' + IVA'; el('s_sesc').textContent=cop(t)+' + IVA ÷ '+s+' sesiones estimadas';
       el('s_min').disabled=(n<=MIN); el('s_plus').disabled=(n>=MAX);
       el('a_min').disabled=(ant<=30); el('a_plus').disabled=(ant>=70);
       var msg=[];
