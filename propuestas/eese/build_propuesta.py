@@ -244,7 +244,7 @@ S.append(section('reveal', '  ' + bar('Participantes: 11 personas en 3 áreas') 
 S.append(section('reveal', '  ' + bar('Visión 360 en vivo: del correo del cliente al acta de arranque') + """
   <div class="body">
     <div class="circ" id="circ">
-      <div class="chead"><span><span class="dotlive"></span> AGENTE ADMINISTRATIVO EN EJECUCIÓN</span><span class="cclock">Circuito: <b id="cc_t">0 pasos</b></span><span class="out">DATOS SIMULADOS</span></div>
+      <div class="chead"><span><span class="dotlive"></span> AGENTE ADMINISTRATIVO EN EJECUCIÓN</span><span class="cclock">Circuito: <b id="cc_t">0 pasos</b></span><span style="display:flex;gap:8px;align-items:center"><button type="button" class="lpause" id="cc_pause" aria-pressed="false">⏸ Pausar</button><span class="out">DATOS SIMULADOS</span></span></div>
       <p class="c360">El agente conecta el circuito completo. <b>Cada persona interviene solo en su parte.</b></p>
       <div class="ctrack">
         <div class="cline"><i id="cc_fill"></i></div>
@@ -555,19 +555,21 @@ extra_js = r"""
     if(reduce){ N.forEach(function(n,i){ var c=document.getElementById('cn'+i); c.className='cnode done'; c.querySelector('.st').textContent=n[2]; }); ev(N[5],0); ev(N[4],0); fill.style.width='100%'; tok.style.left=pos(5); cnt.textContent='6 de 6 pasos'; return; }
     var i=0, timer=null;
     function step(){
-      if(i>=N.length){ cnt.textContent='6 de 6 pasos · completo'; timer=setTimeout(function(){ reset(); i=0; timer=setTimeout(step,1200); },5000); return; }
+      if(i>=N.length){ cnt.textContent='6 de 6 pasos · completo'; timer=later(function(){ reset(); i=0; timer=later(step,1500); },9000); return; }
       var n=N[i], c=document.getElementById('cn'+i);
       tok.style.left=pos(i); fill.style.width=(i/(N.length-1)*100)+'%';
       c.className='cnode on'; c.querySelector('.st').textContent='Procesando…';
       var k=i; i++;
       setTimeout(function(){
         if(n[5]){ c.className='cnode wait'; c.querySelector('.st').textContent='Esperando a Karen'; var e=ev(n,1);
-          setTimeout(function(){ c.className='cnode done'; c.querySelector('.st').textContent=n[2]; e.className='ev'; var b=e.querySelector('.pend'); b.className='ok'; b.textContent='Aprobado por Karen ✓'; cnt.textContent=(k+1)+' de 6 pasos'; timer=setTimeout(step,1600); },2400);
-        } else { c.className='cnode done'; c.querySelector('.st').textContent=n[2]; ev(n,0); cnt.textContent=(k+1)+' de 6 pasos'; timer=setTimeout(step,1900); }
-      },1400);
+          setTimeout(function(){ c.className='cnode done'; c.querySelector('.st').textContent=n[2]; e.className='ev'; var b=e.querySelector('.pend'); b.className='ok'; b.textContent='Aprobado por Karen ✓'; cnt.textContent=(k+1)+' de 6 pasos'; timer=later(step,3800); },4800);
+        } else { c.className='cnode done'; c.querySelector('.st').textContent=n[2]; ev(n,0); cnt.textContent=(k+1)+' de 6 pasos'; timer=later(step,4200); }
+      },2600);
     }
     reset();
-    var started=false;
+    var started=false, cpaused=false;
+    function later(fn,ms){ return setTimeout(function w(){ if(cpaused){ setTimeout(w,400); return; } fn(); },ms); }
+    var pb=document.getElementById('cc_pause'); if(pb) pb.onclick=function(){ cpaused=!cpaused; pb.textContent=cpaused?'▶ Reanudar':'⏸ Pausar'; pb.setAttribute('aria-pressed',cpaused); };
     function go(){ if(started) return; started=true; timer=setTimeout(step,600); }
     if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ es.forEach(function(x){ if(x.isIntersecting) go(); }); },{threshold:.3}).observe(box); } else go();
   })();
