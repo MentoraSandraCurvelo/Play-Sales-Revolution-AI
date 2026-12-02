@@ -1,0 +1,22 @@
+{
+  "id": "mie-02-recap",
+  "estado": "borrador",
+  "programado_bogota": "2026-12-02 10:00",
+  "archivo_video": "contenido-linkedin/videos/recap-cierre-comfacesar.mp4",
+  "titulo_video": "Así se vivió el cierre de IAM™ con Comfacesar",
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "⭕ Así se vivió el cierre de IAM™ con Comfacesar.\n\nEl lunes te conté los números: 18 áreas trabajando con IA y casi 1.100 horas al mes recuperadas.\n\nHoy te muestro lo que no cabe en un tablero: la gente.\n\nPersonas que hace unos meses miraban la IA con desconfianza y hoy la usan en su día a día para preparar, analizar y decidir mejor. Con la persona siempre al mando.\n\nEso es lo que más me llevo de este proyecto: la transformación no la hace la herramienta, la hacen los equipos que se atreven.\n\nGracias, Comfacesar, por abrirnos la puerta y por hacerlo de verdad.\n\n¿Qué equipo de tu organización sería el primero en dar este paso?\n\n{hashtag|\\#|Comfacesar} {hashtag|\\#|IAMIntelligence} {hashtag|\\#|IAMAmbassadors} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|InteligenciaArtificial} {hashtag|\\#|IAM}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
+  },
+  "primer_comentario": "Si quieres ver el caso completo, con las 18 áreas y cómo medimos las horas, está en el carrusel que publiqué el lunes: https://www.linkedin.com/feed/update/urn:li:ugcPost:7533260178981441536/",
+  "primer_comentario_estado": "propuesto",
+  "nota": "2 dic: video RECAP FINAL de Giovanni (Drive 1HQtBZZMNpQhJ4A9Hqg31y1tOrAZ6YJxl, 78 MB .mov). Sandra pidió publicarlo hoy a las 10:00 a. m. Falta: que el video llegue por Dropbox, revisarlo y el sí de Sandra al texto."
+}
