@@ -1,7 +1,7 @@
 {
   "id": "mie-02-recap",
-  "estado": "borrador",
-  "programado_bogota": "2026-12-02 10:00",
+  "estado": "publicado",
+  "programado_bogota": "2026-12-02 09:20",
   "archivo_video": "contenido-linkedin/videos/recap-cierre-comfacesar.mp4",
   "titulo_video": "Así se vivió el cierre de IAM™ con Comfacesar",
   "payload": {
@@ -17,6 +17,11 @@
     "isReshareDisabledByAuthor": false
   },
   "primer_comentario": "Si quieres ver el caso completo, con las 18 áreas y cómo medimos las horas, está en el carrusel que publiqué el lunes: https://www.linkedin.com/feed/update/urn:li:ugcPost:7533260178981441536/",
-  "primer_comentario_estado": "propuesto",
-  "nota": "2 dic: video RECAP FINAL de Giovanni (Drive 1HQtBZZMNpQhJ4A9Hqg31y1tOrAZ6YJxl, 78 MB .mov). Sandra pidió publicarlo hoy a las 10:00 a. m. Falta: que el video llegue por Dropbox, revisarlo y el sí de Sandra al texto. | 2 dic 8:10: video revisado (49 s, vertical). Se cortaron 1,7 s (33,8 a 35,5 s) donde se veía una pantalla con cifras en pesos (costo del programa); queda de 47,6 s en H.264. Sin Alcaldía. Falta el sí de Sandra. | 2 dic 8:20: Sandra NO quiere el corte: 'no le quites las cifras en pesos, es un caso de éxito y lo podemos mostrar'. Se usa el video completo (49 s) con la pantalla del costo del programa. Excepción de Sandra a la regla de no mostrar dinero en la serie Comfacesar, para este video."
+  "primer_comentario_estado": "aprobado",
+  "nota": "2 dic: video RECAP FINAL de Giovanni (Drive 1HQtBZZMNpQhJ4A9Hqg31y1tOrAZ6YJxl, 78 MB .mov). Sandra pidió publicarlo hoy a las 10:00 a. m. Falta: que el video llegue por Dropbox, revisarlo y el sí de Sandra al texto. | 2 dic 8:10: video revisado (49 s, vertical). Se cortaron 1,7 s (33,8 a 35,5 s) donde se veía una pantalla con cifras en pesos (costo del programa); queda de 47,6 s en H.264. Sin Alcaldía. Falta el sí de Sandra. | 2 dic 8:20: Sandra NO quiere el corte: 'no le quites las cifras en pesos, es un caso de éxito y lo podemos mostrar'. Se usa el video completo (49 s) con la pantalla del costo del programa. Excepción de Sandra a la regla de no mostrar dinero en la serie Comfacesar, para este video. | 2 dic 9:20: Sandra aprobó video, texto y primer comentario y pidió publicar ya.",
+  "aprobado_por": "Sandra",
+  "aprobado_el": "2026-12-02",
+  "video": "urn:li:video:D4E10AQFKtu-9Tialog",
+  "urn": "urn:li:ugcPost:7533906127332376576",
+  "publicado_utc": "2026-12-02T14:53:14+00:00"
 }
