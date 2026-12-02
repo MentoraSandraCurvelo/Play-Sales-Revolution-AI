@@ -108,6 +108,26 @@ extra_css = """
 .cover h1.hx{font:700 clamp(64px,8.4vw,116px) var(--display)!important;line-height:.95!important;letter-spacing:-2px;color:#fff;margin:6px 0 0}
 .cover h1.hx span{color:#C00000}
 .cover .meta2{font-size:19px;color:#9A9A9A;margin-top:18px}.cover .meta2 b{color:#fff;font-weight:700}.cover .meta2 i{color:#C00000;font-style:normal;margin:0 4px}
+.ags{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ag{position:relative;overflow:hidden;background:linear-gradient(160deg,#1C1C1C 0%,#0F0F0F 100%);border:1px solid #2A2A2A;border-top:4px solid #C00000;padding:18px 18px 16px;display:grid;gap:8px;opacity:0;transform:translateY(18px) scale(.98);transition:opacity .6s ease,transform .6s ease,box-shadow .3s ease,border-color .3s}
+.on .ag{opacity:1;transform:none}
+.ag:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(192,0,0,.25);border-color:#C00000}
+.ag::after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;background:radial-gradient(circle,rgba(192,0,0,.35),transparent 70%)}
+.agtop{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1}
+.agic{width:58px;height:58px;border-radius:14px;display:grid;place-items:center;font-size:30px;background:#2A0000;border:1px solid #5A0000;animation:agp 3s ease-in-out infinite}
+.ag:nth-child(2) .agic{animation-delay:.5s}.ag:nth-child(3) .agic{animation-delay:1s}.ag:nth-child(4) .agic{animation-delay:1.5s}.ag:nth-child(5) .agic{animation-delay:2s}.ag:nth-child(6) .agic{animation-delay:2.5s}
+@keyframes agp{50%{box-shadow:0 0 0 8px rgba(192,0,0,.18)}}@keyframes blink{50%{opacity:.25}}
+.agn{font:700 14px var(--display);padding:5px 10px;border-radius:999px;letter-spacing:1px}
+.agn.n2{background:#C00000;color:#fff}.agn.n1{background:#fff;color:#0A0A0A}
+.agno{position:absolute;right:16px;bottom:8px;font:700 54px var(--display);color:rgba(255,255,255,.06);line-height:1}
+.ag h3{font:700 21px var(--display);color:#fff;margin:4px 0 0}
+.ag p{font-size:17px;color:#CFCFCF;margin:0;line-height:1.4}
+.agtag{justify-self:start;font:700 13px var(--display);color:#FF8A8A;letter-spacing:1px;text-transform:uppercase}
+.aglg{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin-top:6px;font-size:16px;color:#CFCFCF}
+.aglg .live{display:flex;align-items:center;gap:8px;color:#fff;font-weight:700}
+.aglg .live i{width:10px;height:10px;border-radius:50%;background:#FF3B3B;animation:blink 1.2s infinite}
+@media (max-width:900px){.ags{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.ag{opacity:1;transform:none;transition:none}.agic,.aglg .live i{animation:none}}
 .flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:f}
 .flow .st2{position:relative;background:#fff;border:1px solid var(--line);border-top:5px solid var(--ink);padding:12px 12px 14px;opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
 .on .flow .st2{opacity:1;transform:none}
@@ -277,18 +297,18 @@ S.append(section('dark reveal', '  ' + bar('El criterio de 38 años, convertido 
   </div>''', ' id="criterio"'))
 
 # 7 Agentes priorizados
-S.append(section('reveal', '  ' + bar('6 agentes priorizados para EESE') + '''
+S.append(section('dark reveal', '  ' + bar('6 agentes priorizados para EESE', '<span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2027</span>', True) + '''
   <div class="body">
-    
-    <div class="tracks">
-      <div class="track"><span class="no">1</span><img src="{{GLOBITO}}" alt=""><div><h3>Ofertas con el criterio del director</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 1</span></div></div><p>Arma la oferta con las ofertas modelo del director y se la deja lista para ajustar el valor y firmar.</p></div>
-      <div class="track"><span class="no">2</span><img src="{{GLOBITO}}" alt=""><div><h3>Proyectos y revisión NSR-10</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 2</span></div></div><p>Controla versiones de arquitectura, aplica la lista de chequeo NSR-10 y alerta los planos afectados.</p></div>
-      <div class="track"><span class="no">3</span><img src="{{GLOBITO}}" alt=""><div><h3>Patología y vulnerabilidad</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 3</span></div></div><p>Convierte notas, fotos y mediciones de campo en el borrador del informe, para revisión y firma.</p></div>
-      <div class="track"><span class="no">4</span><img src="{{GLOBITO}}" alt=""><div><h3>Actas de reunión con clientes</h3><div class="pills"><span class="pill d">N1</span><span class="pill">Administrativa</span></div></div><p>Con aviso a los asistentes, transcribe y envía el acta con compromisos y fechas al cerrar la reunión.</p></div>
-      <div class="track"><span class="no">5</span><img src="{{GLOBITO}}" alt=""><div><h3>Rutina administrativa: de la aceptación al arranque</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 4</span></div></div><p>Radica la aceptación, prepara contrato, pólizas, cuenta de cobro y bienvenida, y agenda el arranque. Responde en el idioma del cliente, con el tono del director.</p></div>
-      <div class="track"><span class="no">6</span><img src="{{GLOBITO}}" alt=""><div><h3>Archivo por logros y base de conocimiento</h3><div class="pills"><span class="pill d">N1</span><span class="pill">Gestión documental</span></div></div><p>Clasifica el archivo histórico por producto y logro, y documenta el criterio técnico del director.</p></div>
+    <div class="ags">
+      <div class="ag" style="transition-delay:0.05s"><div class="agtop"><span class="agic">📐</span><span class="agn n2">N2</span></div><span class="agno">01</span><h3>Ofertas con el criterio del director</h3><p>Arma la oferta con sus ofertas modelo. Él ajusta el valor y firma.</p><span class="agtag">Prueba 1</span></div>
+      <div class="ag" style="transition-delay:0.13s"><div class="agtop"><span class="agic">🏗️</span><span class="agn n2">N2</span></div><span class="agno">02</span><h3>Proyectos y revisión NSR-10</h3><p>Vigila las versiones de arquitectura y aplica la lista de chequeo.</p><span class="agtag">Prueba 2</span></div>
+      <div class="ag" style="transition-delay:0.21s"><div class="agtop"><span class="agic">🔍</span><span class="agn n2">N2</span></div><span class="agno">03</span><h3>Patología y vulnerabilidad</h3><p>De las notas y fotos de campo al borrador del informe.</p><span class="agtag">Prueba 3</span></div>
+      <div class="ag" style="transition-delay:0.29s"><div class="agtop"><span class="agic">✉️</span><span class="agn n2">N2</span></div><span class="agno">04</span><h3>Rutina administrativa</h3><p>Del correo de aceptación al arranque, en el idioma del cliente.</p><span class="agtag">Prueba 4</span></div>
+      <div class="ag" style="transition-delay:0.37s"><div class="agtop"><span class="agic">🎙️</span><span class="agn n1">N1</span></div><span class="agno">05</span><h3>Actas de reunión</h3><p>Con aviso, envía compromisos y fechas al cerrar cada reunión.</p><span class="agtag">Administrativa</span></div>
+      <div class="ag" style="transition-delay:0.45s"><div class="agtop"><span class="agic">📚</span><span class="agn n1">N1</span></div><span class="agno">06</span><h3>Archivo y base de conocimiento</h3><p>Ordena el archivo por logros y documenta el criterio del director.</p><span class="agtag">Gestión documental</span></div>
     </div>
-  </div>'''))
+    <div class="aglg"><span><b class="agn n2">N2</b> Propone y una persona aprueba</span><span><b class="agn n1">N1</b> Asiste, la persona revisa todo</span><span class="live"><i></i> 4 de ellos se ven en vivo en las pruebas de concepto</span></div>
+  </div>''', ' id="agentes"'))
 
 # 8 PoC live (from EESE deck)
 S.append(section('reveal', '  ' + bar('4 pruebas de concepto en vivo · agentes trabajando para EESE') + '''
