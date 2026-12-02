@@ -34,7 +34,7 @@ extra_css = """
 .ichips span{border:1px solid #444;color:#fff;padding:8px 12px;font:700 15px var(--display)}
 @media (max-width:900px){.invx{grid-template-columns:minmax(0,1fr)}.vtiles{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){.vt{opacity:1;transform:none;transition:none}}
-.me{display:flex;align-items:center;gap:16px;margin:16px 0 4px}.me img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid #C00000;box-shadow:0 0 0 6px rgba(192,0,0,.25)}.me b{display:block;font:700 22px var(--display);color:#fff}.me span{display:block;font-size:16px;color:#CFCFCF}
+.me{display:flex;align-items:flex-end;gap:20px;margin:16px 0 8px}.me img{width:230px;height:290px;object-fit:cover;object-position:50% 20%;border-bottom:6px solid #C00000;box-shadow:0 18px 40px rgba(0,0,0,.5)}.me b{display:block;font:700 22px var(--display);color:#fff}.me span{display:block;font-size:16px;color:#CFCFCF}
 .flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:f}
 .flow .st2{position:relative;background:#fff;border:1px solid var(--line);border-top:5px solid var(--ink);padding:12px 12px 14px;opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
 .on .flow .st2{opacity:1;transform:none}
@@ -531,6 +531,6 @@ out = head + body + script2
 open(root + 'eese/src-propuesta-eese.html', 'w').write(out)
 g = 'data:image/png;base64,' + base64.b64encode(open('/home/user/Play-Sales-Revolution-AI/marca/iam-globito.png', 'rb').read()).decode()
 e = 'data:image/png;base64,' + base64.b64encode(open(root + 'eese/logo-eese-oscuro.png', 'rb').read()).decode()
-f = 'data:image/jpeg;base64,' + base64.b64encode(open('/home/user/Play-Sales-Revolution-AI/marca/sandra-curvelo.jpg', 'rb').read()).decode()
+f = 'data:image/jpeg;base64,' + base64.b64encode(open('/home/user/Play-Sales-Revolution-AI/marca/sandra-curvelo-social-selling.jpg', 'rb').read()).decode()
 open(root + 'eese/propuesta-iam-intelligence-eese.html', 'w').write(out.replace('{{GLOBITO}}', g).replace('{{EESE}}', e).replace('{{FOTO}}', f))
 print('ok', out.count('<section'), 'Ultracem' in out)
