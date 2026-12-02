@@ -63,7 +63,7 @@ S.append(section('dark', '''  <div class="cover">
         <img class="glob" src="{{GLOBITO}}" alt="Globito IAM™">
         <span class="wm">IAM<sup>™</sup></span>
         <span style="font-size:34px;color:#8A8A8A">×</span>
-        <span class="coqchip"><img src="{{EESE}}" alt="EESE Ingeniería" style="height:54px"></span>
+        <span style="display:flex;align-items:center"><img src="{{EESE}}" alt="EESE Ingeniería" style="height:60px;width:auto;display:block"></span>
       </div>
       <p class="spaced">Intelligence · IA empresarial por roles</p>
       <div class="redline"></div>
@@ -416,6 +416,6 @@ assert script2 != script
 out = head + body + script2
 open(root + 'eese/src-propuesta-eese.html', 'w').write(out)
 g = 'data:image/png;base64,' + base64.b64encode(open('/home/user/Play-Sales-Revolution-AI/marca/iam-globito.png', 'rb').read()).decode()
-e = 'data:image/png;base64,' + base64.b64encode(open(root + 'eese/logo-eese.png', 'rb').read()).decode()
+e = 'data:image/png;base64,' + base64.b64encode(open(root + 'eese/logo-eese-oscuro.png', 'rb').read()).decode()
 open(root + 'eese/propuesta-iam-intelligence-eese.html', 'w').write(out.replace('{{GLOBITO}}', g).replace('{{EESE}}', e))
 print('ok', out.count('<section'), 'Ultracem' in out)
