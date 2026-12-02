@@ -3,4 +3,4 @@
 - Portada: la misma de Instagram (portada_instagram.jpg), sistema de diseño nuevo.
 - Publicar: vie 4 dic, 6:30 p. m. (Bogotá), después del estreno en IG. Pausa levantada por Sandra el 29 nov ("SI AVANZAMOS YA").
 - Palabra CLAUDE: responder a mano por DM con https://claude.ai/artifact/Ng9wvgLnwoH7fGTWQW8GoN
-- Texto: caption.txt, pendiente del sí de Sandra.
+- Texto y portada: APROBADOS por Sandra el 2 dic ("si adelante").
