@@ -435,7 +435,7 @@ S.append(section('dark reveal', '''  <div class="close">
         <div><b>8</b><span>países LATAM</span></div>
       </div>
       <div class="progs">
-        <span class="lab">CLIENTES IAM™</span>
+        <span class="lab">ALGUNOS CLIENTES IAM™</span>
         <span>→ Comfacesar · IAM™ Intelligence e IAM™ Ambassadors, 2026</span>
         <span>→ Drummond · Grupo Bimbo · Bavaria · Grupo Abstract</span>
       </div>
