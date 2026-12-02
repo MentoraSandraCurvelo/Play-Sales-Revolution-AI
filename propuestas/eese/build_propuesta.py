@@ -35,8 +35,8 @@ extra_css = """
 @media (max-width:900px){.invx{grid-template-columns:minmax(0,1fr)}.vtiles{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){.vt{opacity:1;transform:none;transition:none}}
 .me{display:flex;align-items:flex-end;gap:20px;margin:16px 0 8px}.me img{width:230px;height:290px;object-fit:cover;object-position:50% 20%;border-bottom:6px solid #C00000;box-shadow:0 18px 40px rgba(0,0,0,.5)}.me b{display:block;font:700 22px var(--display);color:#fff}.me span{display:block;font-size:16px;color:#CFCFCF}
-.alert{background:#FFFFFF!important;border:1px solid #E4E4E7!important;border-left:8px solid #C00000!important;color:#0A0A0A!important;padding:14px 20px!important;font-weight:700;font-size:19px;box-shadow:0 6px 18px rgba(10,10,10,.06)}
-.dark .alert{background:#161616!important;border-color:#2A2A2A!important;border-left-color:#C00000!important;color:#FFFFFF!important}
+.alert{background:#C00000!important;border:0!important;color:#FFFFFF!important;padding:16px 22px!important;font:700 20px var(--display)!important;letter-spacing:.2px;box-shadow:0 10px 24px rgba(192,0,0,.28);position:relative}
+.dark .alert{background:#C00000!important;color:#FFFFFF!important}
 .flow .st2.pain{background:#FFFFFF!important;border-top-color:#C00000!important;box-shadow:inset 0 0 0 2px #C00000}
 .flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:f}
 .flow .st2{position:relative;background:#fff;border:1px solid var(--line);border-top:5px solid var(--ink);padding:12px 12px 14px;opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
