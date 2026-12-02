@@ -1,7 +1,7 @@
 {
   "id": "mie-02-recap",
-  "estado": "borrador",
-  "programado_bogota": "por definir",
+  "estado": "aprobado",
+  "programado_bogota": "2026-12-03 07:30",
   "archivo_video": "contenido-linkedin/videos/recap-cierre-comfacesar.mp4",
   "titulo_video": "Así se vivió el cierre de IAM™ con Comfacesar",
   "payload": {
@@ -18,7 +18,7 @@
   },
   "primer_comentario": "Si quieres ver el caso completo, con las 18 áreas y cómo medimos las horas, está en el carrusel que publiqué el lunes: https://www.linkedin.com/feed/update/urn:li:ugcPost:7533260178981441536/",
   "primer_comentario_estado": "aprobado",
-  "nota": "2 dic: video RECAP FINAL de Giovanni (Drive 1HQtBZZMNpQhJ4A9Hqg31y1tOrAZ6YJxl, 78 MB .mov). Sandra pidió publicarlo hoy a las 10:00 a. m. Falta: que el video llegue por Dropbox, revisarlo y el sí de Sandra al texto. | 2 dic 8:10: video revisado (49 s, vertical). Se cortaron 1,7 s (33,8 a 35,5 s) donde se veía una pantalla con cifras en pesos (costo del programa); queda de 47,6 s en H.264. Sin Alcaldía. Falta el sí de Sandra. | 2 dic 8:20: Sandra NO quiere el corte: 'no le quites las cifras en pesos, es un caso de éxito y lo podemos mostrar'. Se usa el video completo (49 s) con la pantalla del costo del programa. Excepción de Sandra a la regla de no mostrar dinero en la serie Comfacesar, para este video. | 2 dic 9:20: Sandra aprobó video, texto y primer comentario y pidió publicar ya. | 2 dic 9:40: Sandra BORRÓ la publicación (era una demostración para un equipo de ventas). Vuelve a la cola sin fecha; el video, el texto y el primer comentario siguen aprobados en contenido, pero no se publica hasta que Sandra dé fecha y hora.",
+  "nota": "2 dic: video RECAP FINAL de Giovanni (Drive 1HQtBZZMNpQhJ4A9Hqg31y1tOrAZ6YJxl, 78 MB .mov). Sandra pidió publicarlo hoy a las 10:00 a. m. Falta: que el video llegue por Dropbox, revisarlo y el sí de Sandra al texto. | 2 dic 8:10: video revisado (49 s, vertical). Se cortaron 1,7 s (33,8 a 35,5 s) donde se veía una pantalla con cifras en pesos (costo del programa); queda de 47,6 s en H.264. Sin Alcaldía. Falta el sí de Sandra. | 2 dic 8:20: Sandra NO quiere el corte: 'no le quites las cifras en pesos, es un caso de éxito y lo podemos mostrar'. Se usa el video completo (49 s) con la pantalla del costo del programa. Excepción de Sandra a la regla de no mostrar dinero en la serie Comfacesar, para este video. | 2 dic 9:20: Sandra aprobó video, texto y primer comentario y pidió publicar ya. | 2 dic 9:40: Sandra BORRÓ la publicación (era una demostración para un equipo de ventas). Vuelve a la cola sin fecha; el video, el texto y el primer comentario siguen aprobados en contenido, pero no se publica hasta que Sandra dé fecha y hora. | 2 dic: Sandra lo reprograma para el jue 3 dic a las 7:30 a. m. (aprobado).",
   "aprobado_por": "Sandra",
   "aprobado_el": "2026-12-02",
   "urn_borrado": "urn:li:ugcPost:7533906127332376576"
