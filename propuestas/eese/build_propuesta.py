@@ -19,6 +19,21 @@ extra_css = """
 .on .vl{stroke-dashoffset:0}
 .vl.v1{stroke:#C00000}.vl.v2{stroke:#8B0000;transition-delay:.25s}.vl.v3{stroke:#0A0A0A;transition-delay:.5s}
 @media (prefers-reduced-motion:reduce){.vl{transition:none;stroke-dashoffset:0}}
+.invx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:16px;padding:8px 28px 4px;align-items:stretch}
+.ibig{background:var(--red);color:#fff;padding:22px;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.ibig .lab{font:700 13px var(--display);letter-spacing:2px;color:#FFD6D6}
+.ibig .v{font:700 clamp(40px,5vw,62px) var(--display);line-height:1.05;font-variant-numeric:tabular-nums}
+.ibig .iva{font:700 22px var(--display)}
+.vtiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.vt{background:var(--coal2);border-top:4px solid var(--red);padding:14px 16px;display:grid;gap:4px;opacity:0;transform:translateY(12px);transition:opacity .5s ease,transform .5s ease}
+.on .vt{opacity:1;transform:none}
+.vt b{font:700 clamp(30px,3.4vw,44px) var(--display);color:#FF3B3B;line-height:1}
+.vt span{font-size:17px;color:#E6E6E6}.vt b span{font:inherit;color:inherit}
+.vt.hot{background:#2A0000}
+.ichips{display:flex;flex-wrap:wrap;gap:8px;padding:12px 28px 0}
+.ichips span{border:1px solid #444;color:#fff;padding:8px 12px;font:700 15px var(--display)}
+@media (max-width:900px){.invx{grid-template-columns:minmax(0,1fr)}.vtiles{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.vt{opacity:1;transform:none;transition:none}}
 .flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:f}
 .flow .st2{position:relative;background:#fff;border:1px solid var(--line);border-top:5px solid var(--ink);padding:12px 12px 14px;opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
 .on .flow .st2{opacity:1;transform:none}
@@ -91,7 +106,7 @@ S.append(section('dark', '''  <div class="cover">
 # 2 Momento
 S.append(section('reveal', '  ' + bar('Por qué ahora para EESE') + '''
   <div class="body">
-    <p class="callout">EESE ya domina el software de cálculo. La oportunidad está en <b>todo lo que rodea al cálculo</b>: ofertas, versiones, correos, actas, informes y el conocimiento acumulado en décadas de proyectos.</p>
+    <p class="callout">EESE ya domina el cálculo. La oportunidad está en <b>todo lo que lo rodea</b>.</p>
     <div class="cards c3">
       <div class="card"><h3>Proyectos más grandes y más exigentes</h3><p>Torres, naves, estadios y clientes internacionales, con correos y versiones que llegan por varios frentes y en otros idiomas.</p></div>
       <div class="card"><h3>Un criterio que debe quedar escrito</h3><p>Lo que sabe el director no está todo en los libros. Documentarlo es la forma de que el equipo crezca sin depender de una sola persona.</p></div>
@@ -104,7 +119,7 @@ S.append(section('reveal', '  ' + bar('Por qué ahora para EESE') + '''
 # 3 Qué es
 S.append(section('reveal', '  ' + bar('IAM Intelligence™: qué es y qué instala en EESE') + '''
   <div class="body">
-    <p class="callout"><b>IAM Intelligence™</b> es un programa de mentoría estratégica en IA aplicada. No es un curso grupal: <b>instala un sistema de trabajo con agentes, gobierno y medición</b>, construido 1 a 1 con cada persona sobre sus procesos reales.</p>
+    <p class="callout">No es un curso: <b>es un sistema de trabajo con agentes, gobierno y medición</b>, construido 1 a 1.</p>
     <div class="cards c4">
       <div class="card"><h3>Agentes por área</h3><p>Cada área construye sus agentes sobre sus propios correos, planos, documentos y formatos.</p></div>
       <div class="card" style="border-top-color:#0A0A0A"><h3>Gobernanza desde el día 1</h3><p>Semáforo de datos, herramientas aprobadas y aprobación humana en cada agente.</p></div>
@@ -194,7 +209,7 @@ S.append(section('dark reveal', '  ' + bar('El criterio de 38 años, convertido 
 # 7 Agentes priorizados
 S.append(section('reveal', '  ' + bar('6 agentes priorizados para EESE') + '''
   <div class="body">
-    <p class="callout">Las 3 áreas trabajan con mentoría ilimitada. Estos son los <b>agentes de mayor impacto</b> que se construyen sobre la operación real de EESE, con su nivel de autonomía.</p>
+    
     <div class="tracks">
       <div class="track"><span class="no">1</span><img src="{{GLOBITO}}" alt=""><div><h3>Ofertas con el criterio del director</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 1</span></div></div><p>Arma la oferta con las ofertas modelo del director y se la deja lista para ajustar el valor y firmar.</p></div>
       <div class="track"><span class="no">2</span><img src="{{GLOBITO}}" alt=""><div><h3>Proyectos y revisión NSR-10</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 2</span></div></div><p>Controla versiones de arquitectura, aplica la lista de chequeo NSR-10 y alerta los planos afectados.</p></div>
@@ -217,7 +232,7 @@ S.append(section('reveal', '  ' + bar('4 pruebas de concepto en vivo · agentes 
 # 9 Gobernanza
 S.append(section('reveal', '  ' + bar('Plan de gobernanza de la IA: desde el día 1, por capas') + '''
   <div class="body">
-    <p class="callout">La gobernanza no espera al final: <b>arranca la primera semana y crece al ritmo de la adopción</b>. Cada agente tiene un dueño, unas reglas y un nivel de autonomía aprobado por la sponsor y la dirección.</p>
+    <p class="callout">La gobernanza <b>arranca la semana 1</b> y crece con la adopción.</p>
     <div class="levels">
       <div class="l1"><b>N1</b><h3>Asiste</h3><p>Prepara borradores, resúmenes y actas. La persona revisa todo antes de usarlo.</p></div>
       <div class="l2"><b>N2</b><h3>Propone</h3><p>Ejecuta el flujo completo y deja la propuesta lista. Una persona aprueba antes de que salga.</p></div>
@@ -264,15 +279,12 @@ m = m.replace('Índice de actividad de IA de EESE · en vivo', 'Tablero IAE™ E
 S.append(m + '\n')
 m2 = re.search(r'<section class="slide reveal anim">\s*<div class="bar"><h2>Semaforización.*?</section>', eb, re.S).group(0)
 S.append(m2 + '\n')
-# 13 Comfacesar
-m3 = re.search(r'<section class="slide reveal">\s*<div class="bar"><h2>Caso documentado.*?</section>', eb, re.S).group(0)
-S.append(m3 + '\n')
 
 
 # 13b Proyección en horas (sin salarios)
 S.append(section('reveal anim', '  ' + bar('Las horas que vuelven a la ingeniería', '<span class="tag"><img src="{{GLOBITO}}" alt="">Proyección simulada</span>') + '''
   <div class="body">
-    <p class="callout"><b>120 horas por semana</b> recuperadas, 10 h por persona en promedio. Es el equivalente a <b>3 personas trabajando 8 horas diarias toda la semana</b>, el mismo orden de lo logrado en Comfacesar. Son <b>6.240 horas al año</b> que EESE no tiene que contratar.</p>
+    <p class="callout"><b>120 h por semana</b> · <b>3 personas</b> de tiempo completo · <b>6.240 h al año</b></p>
     <div class="cards c2" style="align-items:center">
       <div style="display:grid;gap:12px">
         <h3 style="font-family:var(--display);font-size:22px">Horas por semana, por área</h3>
@@ -287,54 +299,46 @@ S.append(section('reveal anim', '  ' + bar('Las horas que vuelven a la ingenier�
         <div class="card"><h3>El valor en pesos</h3><p>Se calcula en la semana 1 con el costo hora real que entregue Karen, y se reporta cada semana en el tablero IAE™.</p></div>
       </div>
     </div>
-    <p class="src">Cálculo: 60 h diseño + 27 h administrativa + 18 h gestión documental + 15 h dirección = 120 h por semana, 10 h por persona en promedio; ÷ 40 h (8 horas × 5 días) = 3 personas; × 52 semanas = 6.240 h al año. Referencia Comfacesar 2026: 133,9 h por semana, equivalentes a 3,3 personas. Proyección simulada que se reemplaza con la línea base de enero.</p>
+    <p class="src">120 h ÷ 40 h (8 horas × 5 días) = 3 personas · × 52 semanas = 6.240 h. Proyección simulada; la confirma la línea base de enero.</p>
   </div>''', ' id="proyeccion"'))
 
 # 14 Inversión
-S.append(section('dark reveal', '''  <div style="padding:26px 28px 6px"><h2 style="font-family:var(--display);font-weight:700;font-size:clamp(36px,4.4vw,54px)">La Inversión</h2><p style="color:#CFCFCF;margin-top:4px">IAM Intelligence™ · EESE Ingeniería · kickoff en diciembre de 2026 · 16 de enero al 16 de marzo de 2027</p></div>
-  <div class="inv">
-    <div class="pbox">
-      <span class="lab">PROGRAMA IAM INTELLIGENCE™</span>
-      <span class="v">$33.800.000</span>
-      <p>COP + IVA</p>
-      <p>Incluye: sesiones individuales ilimitadas (≈110 estimadas, 10 por persona en promedio) · 3 sesiones por área · sesiones de dirección · plan de gobernanza por capas · 4 pruebas de concepto · 6 agentes priorizados · base de conocimiento del director · tablero IAE™ en vivo · informe final.</p>
-      <p>Incluye sin costo: kickoff y sesiones con la dirección en diciembre, y estabilización del 17 al 31 de marzo para el cierre de la fase 1.</p>
-    </div>
-    <div class="why">
-      <span class="lab">¿POR QUÉ VALE ESTA INVERSIÓN?</span>
-      <ul>
-        <li><span><b>Sesiones individuales ilimitadas</b>: con ≈110 estimadas, el programa completo sale a ≈$307.273 por sesión ($33.800.000 ÷ 110).</span></li>
-        <li><span><b>11 participantes</b> en 3 áreas, cada uno con su propio agente o tablero construido sobre su trabajo real.</span></li>
-        <li><span>El valor no es proporcional al número de personas: incluye un componente fijo de dirección, gobernanza, metodología y medición.</span></li>
-        <li><span>El criterio técnico de 30 años queda documentado y disponible para el equipo.</span></li>
-        <li><span>Al cierre, los agentes, el plan de gobernanza y la biblioteca de instrucciones quedan en EESE.</span></li>
-      </ul>
+S.append(section('dark reveal', '''  <div style="padding:26px 28px 6px"><h2 style="font-family:var(--display);font-weight:700;font-size:clamp(36px,4.4vw,54px)">La Inversión</h2><p style="color:#CFCFCF;margin-top:4px">Kickoff en diciembre · 16 de enero al 16 de marzo de 2027</p></div>
+  <div class="invx">
+    <div class="ibig"><span class="lab">PROGRAMA IAM INTELLIGENCE™</span><span class="v">$<span data-count="33800000">33.800.000</span></span><span class="iva">COP + IVA</span></div>
+    <div class="vtiles">
+      <div class="vt" style="transition-delay:.1s"><b>≈<span data-count="110">110</span></b><span>sesiones 1 a 1 ilimitadas</span></div>
+      <div class="vt" style="transition-delay:.2s"><b data-count="4">4</b><span>pruebas de concepto en vivo</span></div>
+      <div class="vt" style="transition-delay:.3s"><b data-count="6">6</b><span>agentes con dueño y reglas</span></div>
+      <div class="vt" style="transition-delay:.4s"><b data-count="1">1</b><span>base de conocimiento del director</span></div>
+      <div class="vt" style="transition-delay:.5s"><b data-count="1">1</b><span>plan de gobernanza por capas</span></div>
+      <div class="vt hot" style="transition-delay:.6s"><b><span data-count="6240">6.240</span> h</b><span>al año de capacidad liberada</span></div>
     </div>
   </div>
-  <p class="roi"><b>Retorno estimado:</b> 120 horas por semana recuperadas, <b>6.240 horas al año</b>, el equivalente a 3 personas de tiempo completo cada semana. <span style="opacity:.9">El valor en pesos se calcula en la semana 1 con el costo hora real de EESE.</span></p>
-  <p class="src" style="padding:12px 28px 20px">Todos los valores + IVA. <b style="color:#fff">Vigencia de la propuesta: hasta el 31 de diciembre de 2026.</b></p>'''))
+  <div class="ichips"><span>≈ $307.000 por sesión</span><span>Todo queda en EESE</span><span>Diciembre y estabilización sin costo</span><span>50% en diciembre · 50% el 16 de febrero</span></div>
+  <p class="src" style="padding:10px 28px 20px"><b style="color:#fff">Vigencia de la propuesta: hasta el 31 de diciembre de 2026.</b></p>'''))
 
-# 15 De dónde sale + simulador
+# 15 De dónde sale
 S.append(section('reveal anim', '  ' + bar('De dónde sale el valor: del total a la sesión') + '''
   <div class="body">
-    <p class="callout">El valor no es proporcional al número de personas. Tiene un <b>componente fijo IAM™</b>, que se instala igual con 8 que con 11 personas, y un <b>componente variable por persona</b>, con sesiones individuales ilimitadas.</p>
-    <div class="cards c2" style="align-items:start">
-      <div class="casc">
-        <div class="row2 top" style="transition-delay:.05s"><b>Inversión total<small>Programa completo, 2 meses</small></b><span class="v">$33.800.000</span></div>
-        <div class="row2" style="transition-delay:.15s"><b>Componente fijo IAM™<small>Dirección, metodología DIAL-3R™, gobernanza, tableros y medición</small></b><span class="v">$16.900.000</span></div>
-        <div class="row2" style="transition-delay:.25s"><b>Componente variable<small>11 personas × $1.536.364</small></b><span class="v">$16.900.000</span></div>
-        <div class="row2 red" style="transition-delay:.35s"><b>Por persona<small>Variable del programa completo</small></b><span class="v">$1.536.364</span></div>
-        <div class="row2 red" style="transition-delay:.45s"><b>Por sesión individual<small>$33.800.000 ÷ 110 sesiones estimadas</small></b><span class="v">≈ $307.273</span></div>
-      </div>
-      <div class="card"><h3>Componente fijo IAM™</h3><p style="font:700 28px var(--display);color:var(--red)">$16.900.000</p><p>• Dirección del programa y mentoría de Sandra Curvelo</p><p>• Plan de gobernanza por capas y registro de agentes</p><p>• Metodología DIAL-3R™, tablero IAE™ en vivo y semaforización</p><p>• Pruebas de concepto, gerencia del proyecto e informe final</p><p style="margin-top:8px"><b>Componente variable:</b> sesiones individuales ilimitadas, diagnóstico, línea base y seguimiento IAE™ de cada persona.</p></div>
+    <div class="stack" role="img" aria-label="Componente fijo 16,9 millones, 50%; componente variable 16,9 millones, 50%">
+      <div class="sfix" style="--w:50%"><span>Fijo IAM™ · $16.900.000</span></div>
+      <div class="svar" style="--w:50%"><span>11 personas · $16.900.000</span></div>
     </div>
-    <p class="alert">⭕ Con 10 sesiones promedio por persona, cada sesión del programa completo sale a ≈ $307.273. Entre más use el equipo el calendario abierto, menor el valor por sesión.</p>
+    <div class="casc">
+      <div class="row2 top" style="transition-delay:.05s"><b>Inversión total<small>Programa completo</small></b><span class="v">$33.800.000</span></div>
+      <div class="row2" style="transition-delay:.15s"><b>Fijo IAM™<small>Dirección, método, gobernanza y medición</small></b><span class="v">$16.900.000</span></div>
+      <div class="row2" style="transition-delay:.25s"><b>Variable<small>Sesiones ilimitadas por persona</small></b><span class="v">$16.900.000</span></div>
+      <div class="row2 red" style="transition-delay:.35s"><b>Por persona</b><span class="v">$1.536.364</span></div>
+      <div class="row2 red" style="transition-delay:.45s"><b>Por sesión<small>÷ 110 sesiones estimadas</small></b><span class="v">≈ $307.273</span></div>
+    </div>
+    <p class="alert">⭕ Entre más use el equipo el calendario abierto, menor el valor por sesión.</p>
   </div>''', ' id="valor"'))
 
 # 15b Simulador de negociación
 S.append(section('reveal', '  ' + bar('Jugar con las cifras: se negocia la caja, no el precio') + '''
   <div class="body">
-    <p class="callout">El componente fijo IAM™ no se mueve. Lo que sí se puede ajustar es <b>cuántas personas entran</b> y <b>cuánto se paga de anticipo</b>. Todos los valores + IVA.</p>
+    <p class="callout">El fijo no se mueve. Se ajustan <b>personas</b> y <b>anticipo</b>. Valores + IVA.</p>
     <div class="sim">
       <div class="ctl">
         <span class="lab">PERSONAS</span>
@@ -362,28 +366,14 @@ S.append(section('reveal', '  ' + bar('Jugar con las cifras: se negocia la caja,
   </div>''', ' id="negociacion"'))
 
 
-# 15c Fuera del fee
-S.append(section('reveal', '  ' + bar('Para que no haya sorpresas: lo que no incluye la inversión') + """
-  <div class="body">
-    <p class="callout">Son compras de EESE, no de IAM™. Ninguna hay que adquirirla ahora: se cotizan cuando el proceso llegue a ellas. Van dichas desde ya para que entren al presupuesto y no aparezcan a mitad de camino. <b>IAM™ acompaña la cotización y deja la recomendación.</b></p>
-    <div class="scroll"><table class="tbl" style="min-width:720px">
-      <thead><tr><th>Concepto</th><th>Quién lo compra</th><th>Valor de referencia</th></tr></thead>
-      <tbody>
-        <tr><td><b>Equipos de cómputo</b><br><span class="src">Solo si el inventario de la semana 1 muestra equipos que no soportan el trabajo con IA</span></td><td>EESE</td><td>Por cotizar</td></tr>
-        <tr><td><b>Conexión con software y sistemas</b><br><span class="src">Hiperconectividad de la fase 2</span></td><td>EESE · con propuesta de fase 2</td><td>Se define al cierre de la fase 1</td></tr>
-      </tbody>
-    </table></div>
-    <p class="alert">⭕ La metodología, la dirección del programa, la gobernanza, los tableros y las sesiones ilimitadas sí están dentro de la inversión.</p>
-  </div>"""))
-
 # 16 Forma de pago
 S.append(section('reveal', '  ' + bar('Forma de pago') + '''
   <div class="body" style="background:#F4F4F5;justify-content:center">
     <div class="pago">
       <h3>Forma de Pago</h3>
       <p>El valor total del contrato se pagará en <b>dos desembolsos</b>: <b>el 50%</b> como anticipo, a la firma del contrato y del acta de inicio del proyecto, y <b>el 50% restante a los treinta (30) días</b> del inicio oficial del proyecto, el 16 de enero de 2027, es decir, el 16 de febrero de 2027, previa suscripción de un Acta de Avance firmada a satisfacción por la líder del proyecto designada por EESE Ingeniería, Karen.</p>
-      <p><b>Por qué esta forma de pago.</b> IAM™ Intelligence es un programa de mentoría con alcances cuantitativos y cualitativos, no un proyecto de entregable único al cierre. El mayor esfuerzo se concentra en las primeras semanas: diagnóstico individual, línea base, gobernanza de la semana 1 y configuración de cada área. Por eso el avance se valida con la firma del sponsor sobre lo que se va logrando.</p>
-      <p>El Acta de Avance deberá ser suscrita dentro de los cinco (5) días hábiles anteriores al vencimiento del plazo. Vencido dicho plazo sin observaciones escritas, el pago se entenderá exigible en los términos acordados.</p>
+      <p>El mayor esfuerzo está en las primeras semanas: por eso el avance se valida con la firma de la líder del proyecto.</p>
+      <p class="src">El Acta de Avance se suscribe dentro de los cinco (5) días hábiles anteriores al vencimiento; sin observaciones escritas, el pago se entiende exigible.</p>
     </div>
     <div class="paygrid">
       <div class="card k"><span class="big" style="font-size:44px">50%</span><p>Anticipo, firma del contrato y acta de inicio (diciembre de 2026): <b>$16.900.000 + IVA</b></p></div>
