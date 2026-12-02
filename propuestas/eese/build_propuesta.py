@@ -50,6 +50,7 @@ extra_css = """
 .cnode{display:grid;justify-items:center;text-align:center;gap:6px}
 .cnode .ic{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-size:30px;background:#162233;border:3px solid #2E4260;transition:all .5s ease}
 .cnode .nm{font:700 16px var(--display);color:#fff}
+.cnode .who{font:700 13px var(--display);color:#FFB3B3;letter-spacing:.3px}.c360{margin:0;font-size:19px;color:#E8EEF6}.c360 b{color:#FF8A8A}
 .cnode .st{font:700 13px var(--display);padding:4px 10px;border-radius:999px;background:#1B2A40;color:#8FA3BF;min-height:22px}
 .cnode.on .ic{background:#C00000;border-color:#FF6B6B;box-shadow:0 0 0 6px rgba(192,0,0,.25)}
 .cnode.done .ic{background:#13351F;border-color:#2BD46A}
@@ -199,10 +200,11 @@ S.append(section('reveal', '  ' + bar('Participantes: 11 personas en 3 áreas') 
   </div>'''))
 
 # 6 Circuito en vivo (reemplaza el proceso en texto)
-S.append(section('reveal', '  ' + bar('El circuito completo, en vivo: del correo del cliente al acta de arranque') + """
+S.append(section('reveal', '  ' + bar('Visión 360 en vivo: del correo del cliente al acta de arranque') + """
   <div class="body">
     <div class="circ" id="circ">
       <div class="chead"><span><span class="dotlive"></span> AGENTE ADMINISTRATIVO EN EJECUCIÓN</span><span class="cclock">Circuito: <b id="cc_t">0 pasos</b></span><span class="out">DATOS SIMULADOS</span></div>
+      <p class="c360">El agente conecta el circuito completo. <b>Cada persona interviene solo en su parte.</b></p>
       <div class="ctrack">
         <div class="cline"><i id="cc_fill"></i></div>
         <div class="ctoken" id="cc_tok">✉️</div>
@@ -504,8 +506,8 @@ extra_js = r"""
            ['🤝','Bienvenida','Contactos enviados','8:15 a. m.','Carta de bienvenida enviada en el idioma del cliente, con ingeniero, digitación y administración',0],
            ['🏗️','Arranque','Jueves 10:00 a. m.','8:16 a. m.','Reunión de arranque agendada; se graba con aviso a los asistentes',0],
            ['📝','Acta','6 compromisos','Jueves','Acta de arranque con 6 compromisos y responsables enviada a los asistentes',0]];
-    var nodes=document.getElementById('cc_nodes'), feed=document.getElementById('cc_feed'), tok=document.getElementById('cc_tok'), fill=document.getElementById('cc_fill'), cnt=document.getElementById('cc_t');
-    N.forEach(function(n,i){ var d=document.createElement('div'); d.className='cnode'; d.id='cn'+i; d.innerHTML='<div class="ic">'+n[0]+'</div><span class="nm">'+n[1]+'</span><span class="st">En espera</span>'; nodes.appendChild(d); });
+    var W=['Asistente','Dirección administrativa','Auxiliar contable','Asistente','Ingeniero y dirección','Dirección']; var nodes=document.getElementById('cc_nodes'), feed=document.getElementById('cc_feed'), tok=document.getElementById('cc_tok'), fill=document.getElementById('cc_fill'), cnt=document.getElementById('cc_t');
+    N.forEach(function(n,i){ var d=document.createElement('div'); d.className='cnode'; d.id='cn'+i; d.innerHTML='<div class="ic">'+n[0]+'</div><span class="nm">'+n[1]+'</span><span class="who">'+W[i]+'</span><span class="st">En espera</span>'; nodes.appendChild(d); });
     function pos(i){ return (8.33+i*16.67)+'%'; }
     function ev(n,wait){ var e=document.createElement('div'); e.className='ev'+(wait?' w':''); e.innerHTML='<time>'+n[3]+'</time><span>'+n[4]+'</span>'+(wait?'<span class="pend">Esperando a Karen</span>':'<span class="ok">Hecho</span>'); feed.insertBefore(e,feed.firstChild); while(feed.children.length>4) feed.removeChild(feed.lastChild); return e; }
     function reset(){ for(var i=0;i<N.length;i++){ var c=document.getElementById('cn'+i); c.className='cnode'; c.querySelector('.st').textContent='En espera'; } feed.innerHTML=''; tok.style.left=pos(0); fill.style.width='0'; cnt.textContent='0 pasos'; }
