@@ -96,3 +96,9 @@ Archivo: portada_tiktok.jpg en cada carpeta. Pendiente sí de Sandra.
 - La foto del robot (blazer rojo en escritorio) YA está en el feed (video de 266 vistas). Se cambió la portada de 4 formas por el montaje de conectores (blusa blanca, pantalón rojo), que no está en el feed de TikTok.
 - Panel SÍ se publicó (570 vistas). UDES queda fuera de TikTok definitivamente.
 - Las otras 4 fotos (carro rojo, blazer negro y blanco, tarima traje rojo, tarima señalando) no aparecen en el feed.
+
+## Portadas con fotos REALES (2 dic). Sandra: "no soy yo, se ve muy IA"
+- Regla nueva: en portadas de TikTok solo fotos reales de Sandra, nada de montajes ni fotos generadas con IA.
+- 4 formas: foto real de Google Drive "Sandra Curvelo (3).png" (camiseta roja Social Selling, mano en el mentón).
+- PROSPECTA: foto real de Google Drive "Imagen Sandra Curvelo Portada.png" (misma camiseta, de pie). Antes era el montaje del carro rojo (IA), descartado por la misma regla.
+- Descartadas de Drive: "Foto Colombia" (ya está en el feed), "Foto Red Conference" y "Foto 1 sentada Social Selling" (se ven generadas con IA).
