@@ -495,6 +495,7 @@ S.append(section('reveal', '  ' + bar('Forma de pago') + '''
       <div class="card k"><span class="big" style="font-size:44px">50%</span><p>Anticipo, firma del contrato y acta de inicio (diciembre de 2026): <b>$16.900.000 + IVA</b></p></div>
       <div class="card k"><span class="big" style="font-size:44px">50%</span><p>A los 30 días del inicio (16 de febrero de 2027), con Acta de Avance firmada por Karen, líder del proyecto: <b>$16.900.000 + IVA</b></p></div>
     </div>
+    <p class="alert" style="margin-top:12px">⭕ Si EESE lo requiere, IAM™ está abierta a constituir pólizas de buen manejo del anticipo y de cumplimiento.</p>
   </div>'''))
 
 
