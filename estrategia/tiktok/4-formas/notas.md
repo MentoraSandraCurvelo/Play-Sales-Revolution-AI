@@ -6,3 +6,4 @@
 - Texto y portada: APROBADOS por Sandra el 2 dic ("si adelante").
 - Portada de 4 formas APROBADA por Sandra (2 dic, "la portada uno"): foto real "Sandra Curvelo (3)".
 - Subido por Sandra a TikTok el 2 dic, con portada corregida.
+- PUBLICADO por Sandra el mar 2 dic (antes del estreno en IG del jue 3). Medir 24 h: mié 3 dic.
