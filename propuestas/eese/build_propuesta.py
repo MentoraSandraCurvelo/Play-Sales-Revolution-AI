@@ -1,0 +1,420 @@
+import base64, re
+root = '/home/user/Play-Sales-Revolution-AI/propuestas/'
+src = open(root + 'eese/src-reunion-eese.html').read()
+lines = src.split('\n')
+i_main = src.index('<main class="deck">')
+i_endmain = src.index('</main>')
+head = src[:i_main]
+script = src[src.index('<script>', i_endmain):]
+
+T = '<span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2027</span>'
+def bar(t, tag=T, dark=False):
+    return '<div class="bar"%s><h2>%s</h2>%s</div>' % (' style="background:#000"' if dark else '', t, tag)
+
+extra_css = """
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:f}
+.flow .st2{position:relative;background:#fff;border:1px solid var(--line);border-top:5px solid var(--ink);padding:12px 12px 14px;opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
+.on .flow .st2{opacity:1;transform:none}
+.flow .st2 b{display:block;font:700 17px var(--display);margin-bottom:4px}
+.flow .st2 p{font-size:16px;color:var(--fg2);line-height:1.35}
+.flow .st2 .n2{font:700 13px var(--display);color:var(--red);letter-spacing:1px}
+.flow .st2.pain{border-top-color:var(--red);background:var(--red-tint)}
+.flow .st2 .dolor{display:block;margin-top:8px;font-size:15px;color:var(--red-deep);font-weight:700}
+.pains{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pains div{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--red);padding:10px 14px}
+.pains b{display:block;font:700 17px var(--display)}
+.pains span{font-size:16px;color:var(--fg2)}
+.pains em{display:block;font-style:normal;margin-top:6px;font-size:15px;color:var(--red-deep);font-weight:700}
+.casc{display:grid;gap:8px}
+.casc .row2{display:grid;grid-template-columns:minmax(0,1fr) 220px;align-items:center;gap:12px;padding:12px 16px;border:1px solid var(--line);background:#fff;opacity:0;transform:translateX(-14px);transition:opacity .5s ease,transform .5s ease}
+.on .casc .row2{opacity:1;transform:none}
+.casc .row2 b{font:700 18px var(--display)}
+.casc .row2 span.v{font:700 24px var(--display);text-align:right;color:var(--ink)}
+.casc .row2.top{background:var(--ink);color:#fff}.casc .row2.top span.v{color:#fff;font-size:30px}
+.casc .row2.red span.v{color:var(--red)}
+.casc .row2 small{display:block;font-size:15px;color:var(--muted);font-weight:400}
+.casc .row2.top small{color:#CFCFCF}
+.sim{display:grid;grid-template-columns:260px minmax(0,1fr);gap:16px;align-items:start}
+.sim .ctl{background:var(--ink);color:#fff;padding:16px;display:grid;gap:10px}
+.sim .ctl .lab{font:700 13px var(--display);letter-spacing:2px;color:#FF8A8A}
+.sim .ctl .pm{display:flex;align-items:center;gap:10px}
+.sim .ctl button{width:44px;height:44px;font:700 24px var(--display);background:var(--red);color:#fff;border:0;cursor:pointer}
+.sim .ctl button:disabled{opacity:.35;cursor:not-allowed}
+.sim .ctl button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.sim .ctl .num{font:700 44px var(--display);min-width:60px;text-align:center}
+.sim .ctl p{font-size:15px;color:#D6D6D6}
+.sim .ctl .reset{width:auto;height:auto;padding:8px 12px;font:700 14px var(--display);background:#fff;color:var(--ink)}
+.sim .note2{font-size:16px;color:var(--red-deep);font-weight:700;min-height:1.4em}
+@media (max-width:900px){.flow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pains{grid-template-columns:minmax(0,1fr)}.sim{grid-template-columns:minmax(0,1fr)}.casc .row2{grid-template-columns:minmax(0,1fr)}.casc .row2 span.v{text-align:left}}
+@media (prefers-reduced-motion:reduce){.flow .st2,.casc .row2{opacity:1;transform:none;transition:none}}
+"""
+head = head.replace('</style>', extra_css + '</style>', 1)
+head = re.sub(r'<title>.*?</title>', '<title>Propuesta EESE × IAM™ Intelligence</title>', head)
+head = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Propuesta IAM™ Intelligence para EESE Ingeniería S.A.S.: 11 participantes, 3 áreas, 3 pruebas de concepto en vivo, gobernanza por capas e inversión.">', head)
+
+def section(cls, inner, extra=''):
+    return '<section class="slide %s"%s>\n%s\n  <span class="pageno"></span>\n</section>\n' % (cls, extra, inner)
+
+S = []
+# 1 Portada
+S.append(section('dark', '''  <div class="cover">
+    <div>
+      <div class="logo-row">
+        <img class="glob" src="{{GLOBITO}}" alt="Globito IAM™">
+        <span class="wm">IAM<sup>™</sup></span>
+        <span style="font-size:34px;color:#8A8A8A">×</span>
+        <span class="coqchip"><img src="{{EESE}}" alt="EESE Ingeniería" style="height:54px"></span>
+      </div>
+      <p class="spaced">Intelligence · IA empresarial por roles</p>
+      <div class="redline"></div>
+      <h1>Programa de Inteligencia Artificial Empresarial para EESE Ingeniería</h1>
+      <p class="meta">11 participantes · 3 áreas · sesiones individuales ilimitadas · kickoff en diciembre · 2 meses oficiales del 16 de enero al 16 de marzo de 2027</p>
+      <div class="chips"><span>Diseño estructural</span><span>Administrativa y financiera</span><span>Gestión documental</span><span>Propuestas</span><span>Proyectos y NSR-10</span><span>Patología y vulnerabilidad</span></div>
+    </div>
+    <div class="lines" aria-label="Líneas IAM™">
+      <div><b>IAM™ Influence</b><span>Marca profesional</span></div>
+      <div><b>IAM™ Social</b><span>Social Selling B2B</span></div>
+      <div><b>IAM™ Ambassadors</b><span>Embajadores de marca</span></div>
+      <div class="on"><b>IAM™ Intelligence ◀</b><span>IA empresarial</span></div>
+      <div><b>IAM™ Commercial</b><span>Dirección comercial</span></div>
+    </div>
+  </div>
+  <p class="sign">Sandra Curvelo · Founder &amp; CSO, IAM™ · Preparada para Jaime Arturo y el equipo de EESE Ingeniería S.A.S. · Diciembre 2026</p>''', ' aria-label="Portada"'))
+
+# 2 Momento
+S.append(section('reveal', '  ' + bar('El momento de EESE: 30 años de criterio estructural, ahora con IA agéntica') + '''
+  <div class="body">
+    <p class="callout">EESE ya domina el software de cálculo. La oportunidad está en <b>todo lo que rodea al cálculo</b>: propuestas, versiones, correos, actas, informes y el conocimiento acumulado en 30 años de proyectos.</p>
+    <div class="cards c3">
+      <div class="card k"><span class="big"><span data-count="33">33</span>%</span><p><b>de las aplicaciones empresariales</b> incluirá IA agéntica en 2028, frente a menos del 1% en 2024.</p><span class="s">Gartner, octubre 2024</span></div>
+      <div class="card k"><span class="big"><span data-count="15">15</span>%</span><p><b>de las decisiones operativas</b> del día a día las tomarán agentes de IA de forma autónoma en 2028.</p><span class="s">Gartner, octubre 2024</span></div>
+      <div class="card k"><span class="big">+<span data-count="40">40</span>%</span><p><b>de los proyectos de IA agéntica</b> se cancelará a 2027 por costos, valor poco claro o controles de riesgo insuficientes.</p><span class="s">Gartner, junio 2025</span></div>
+    </div>
+    <p class="alert">⭕ La IA no calcula ni firma una estructura: eso sigue siendo criterio y responsabilidad del ingeniero. Lo que hace es liberar las horas del equipo para la ingeniería.</p>
+    <p class="src">Fuentes: Gartner, comunicados de octubre 2024 y junio 2025 · eeseingenieria.com, consultado el 1 de diciembre de 2026 · Reunión IAM™ con EESE Ingeniería, 1 de diciembre de 2026.</p>
+  </div>'''))
+
+# 3 Qué es
+S.append(section('reveal', '  ' + bar('IAM Intelligence™: qué es y qué instala en EESE') + '''
+  <div class="body">
+    <p class="callout"><b>IAM Intelligence™</b> es un programa de mentoría estratégica en IA aplicada. No es un curso grupal: <b>instala un sistema de trabajo con agentes, gobierno y medición</b>, construido 1 a 1 con cada persona sobre sus procesos reales.</p>
+    <div class="cards c4">
+      <div class="card"><h3>Agentes por área</h3><p>Cada área construye sus agentes sobre sus propios correos, planos, documentos y formatos.</p></div>
+      <div class="card" style="border-top-color:#0A0A0A"><h3>Gobernanza desde el día 1</h3><p>Semáforo de datos, herramientas aprobadas y aprobación humana en cada agente.</p></div>
+      <div class="card" style="border-top-color:#8B0000"><h3>Conocimiento capturado</h3><p>El criterio del director queda documentado en una base de conocimiento de la firma.</p></div>
+      <div class="card" style="border-top-color:#6B6B6B"><h3>Medición continua</h3><p>Índice IAE™ semanal: adopción, horas recuperadas y calidad por área.</p></div>
+    </div>
+    <div class="strip">
+      <div><b data-count="11">11</b><span>participantes</span></div>
+      <div><b data-count="3">3</b><span>áreas</span></div>
+      <div><b>≈<span data-count="110">110</span></b><span>sesiones individuales</span></div>
+      <div><b data-count="3">3</b><span>pruebas de concepto</span></div>
+      <div><b data-count="6">6</b><span>agentes priorizados</span></div>
+      <div><b data-count="2">2</b><span>meses</span></div>
+    </div>
+  </div>'''))
+
+# 4 DIAL
+S.append(section('dark reveal', '  ' + bar('Metodología propia: Método DIAL-3R™', '<span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™</span>', True) + '''
+  <div class="body">
+    <div><span class="wm" style="font-size:clamp(56px,7vw,92px)">DIAL-3R<sup>™</sup></span><p style="color:#D6D6D6;margin-top:6px">El método que instala la competencia · El ciclo que la vuelve ventaja permanente</p></div>
+    <div class="dial">
+      <div class="col"><span class="L">D</span><div class="box"><b>DIAGNOSTICAR</b><p>Sesión individual con cada persona: tareas, frecuencia y minutos actuales. Línea base del proceso.</p></div></div>
+      <div class="col"><span class="L">I</span><div class="box"><b>INSTRUIR</b><p>Sesión por área: de la IA generativa a la agéntica, diseño de agentes y política de uso.</p></div></div>
+      <div class="col"><span class="L">A</span><div class="box"><b>APLICAR</b><p>Mentoría individual ilimitada: cada persona construye su agente con sus documentos reales.</p></div></div>
+      <div class="col"><span class="L">L</span><div class="box"><b>LIBERAR</b><p>El agente opera en el proceso, con aprobación humana, registrado y medido en el IAE™.</p></div></div>
+    </div>
+    <div class="cycle"><span class="t">CICLO 3R™ →</span><span>⭕ <b>RUTINA</b>, convierte el aprendizaje en hábito diario por rol</span><span>⭕ <b>RESULTADO</b>, mide el impacto de cada agente frente a la línea base</span><span>⭕ <b>REPETICIÓN</b>, itera y mejora con cada ciclo de uso</span></div>
+  </div>'''))
+
+# 5 Participantes
+S.append(section('reveal', '  ' + bar('Participantes: 11 personas en 3 áreas') + '''
+  <div class="body">
+    <div class="scroll"><table class="tbl" style="min-width:760px">
+      <thead><tr><th style="width:40px">#</th><th style="width:260px">Área</th><th>Roles</th><th style="width:96px;text-align:center">Personas</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><b>Diseño estructural</b></td><td>Ingenieros de diseño · Digitadores de planos</td><td class="n">6</td></tr>
+        <tr><td>2</td><td><b>Administrativa y financiera</b></td><td>Dirección administrativa · Auxiliar contable · Revisoría fiscal</td><td class="n">3</td></tr>
+        <tr><td>3</td><td><b>Gestión documental y conocimiento</b></td><td>Geología · Gestión documental del archivo de proyectos</td><td class="n">2</td></tr>
+        <tr><td></td><td><b>Dirección general</b></td><td>Jaime Arturo, director y patrocinador del programa. Su criterio técnico se documenta en la base de conocimiento.</td><td class="n">Sponsor</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Fuente: reunión IAM™ con EESE Ingeniería, 1 de diciembre de 2026. Los nombres y cargos exactos se confirman en la reunión de alineación.</p>
+  </div>'''))
+
+# 6 Proceso mapeado
+S.append(section('reveal', '  ' + bar('El proceso que mapeamos con Jaime Arturo: de la oferta a la factura') + '''
+  <div class="body">
+    <div class="flow">
+      <div class="st2" style="transition-delay:.05s"><span class="n2">1</span><b>Solicitud y oferta</b><p>El cliente pide valor. Las ofertas especiales las prepara el director y sirven de modelo.</p></div>
+      <div class="st2" style="transition-delay:.15s"><span class="n2">2</span><b>Aceptación y contrato</b><p>Correo de aceptación, contrato, pólizas y cuenta de cobro del anticipo.</p></div>
+      <div class="st2" style="transition-delay:.25s"><span class="n2">3</span><b>Bienvenida y arranque</b><p>Carta con los contactos del proyecto y reunión de expectativas y sistema estructural.</p></div>
+      <div class="st2 pain" style="transition-delay:.35s"><span class="n2">4</span><b>Diseño y digitación</b><p>Modelo, memoria, planos y consultas de obra con versiones de arquitectura que cambian.</p><span class="dolor">Punto crítico</span></div>
+      <div class="st2" style="transition-delay:.45s"><span class="n2">5</span><b>Entrega y facturación</b><p>Acta de entrega y facturación del proyecto.</p></div>
+    </div>
+    <div class="pains">
+      <div><b>Correos al destinatario equivocado</b><span>El cliente escribe a quien conoce, no a quien lleva el proyecto.</span><em>→ Agente de radicación de correos</em></div>
+      <div><b>Versión arquitectónica desactualizada</b><span>Se diseña con la versión vieja y se pierde el trabajo.</span><em>→ Agente de control de versiones · Prueba 2</em></div>
+      <div><b>El conocimiento vive en una sola cabeza</b><span>El equipo depende del director para decidir.</span><em>→ Base de conocimiento del director</em></div>
+      <div><b>"Yo no dije eso"</b><span>Lo acordado con el cliente no queda escrito.</span><em>→ Agente de actas de reunión</em></div>
+      <div><b>Archivo ordenado por años</b><span>Las experiencias se piden por logros y por producto.</span><em>→ Agente de archivo por logros</em></div>
+      <div><b>Propuestas que toman días</b><span>Alcance, tarifa y cronograma armados a mano.</span><em>→ Agente comercial · Prueba 1</em></div>
+    </div>
+    <p class="src">Fuente: reunión IAM™ con EESE Ingeniería, 1 de diciembre de 2026. El mapa se valida paso a paso en las sesiones de diagnóstico.</p>
+  </div>''', ' id="proceso"'))
+S[-1] = S[-1].replace('class="slide reveal"', 'class="slide reveal anim"', 1)
+
+# 7 Agentes priorizados
+S.append(section('reveal', '  ' + bar('6 agentes priorizados para EESE') + '''
+  <div class="body">
+    <p class="callout">Las 3 áreas trabajan con mentoría ilimitada. Estos son los <b>agentes de mayor impacto</b> que se construyen sobre la operación real de EESE, con su nivel de autonomía.</p>
+    <div class="tracks">
+      <div class="track"><span class="no">1</span><img src="{{GLOBITO}}" alt=""><div><h3>Propuestas a constructoras</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 1</span></div></div><p>Arma alcance, tarifa por m² y cronograma, hace seguimiento y deja la propuesta lista para el director.</p></div>
+      <div class="track"><span class="no">2</span><img src="{{GLOBITO}}" alt=""><div><h3>Proyectos y revisión NSR-10</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 2</span></div></div><p>Controla versiones de arquitectura, aplica la lista de chequeo NSR-10 y alerta los planos afectados.</p></div>
+      <div class="track"><span class="no">3</span><img src="{{GLOBITO}}" alt=""><div><h3>Patología y vulnerabilidad</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 3</span></div></div><p>Convierte notas, fotos y mediciones de campo en el borrador del informe, para revisión y firma.</p></div>
+      <div class="track"><span class="no">4</span><img src="{{GLOBITO}}" alt=""><div><h3>Actas de reunión con clientes</h3><div class="pills"><span class="pill d">N1</span><span class="pill">Administrativa</span></div></div><p>Con aviso a los asistentes, transcribe y envía el acta con compromisos y fechas al cerrar la reunión.</p></div>
+      <div class="track"><span class="no">5</span><img src="{{GLOBITO}}" alt=""><div><h3>Correo y radicación de proyectos</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Administrativa</span></div></div><p>Lee los correos, los asigna al proyecto y al responsable, y responde en el idioma del cliente.</p></div>
+      <div class="track"><span class="no">6</span><img src="{{GLOBITO}}" alt=""><div><h3>Archivo por logros y base de conocimiento</h3><div class="pills"><span class="pill d">N1</span><span class="pill">Gestión documental</span></div></div><p>Clasifica el archivo histórico por producto y logro, y documenta el criterio técnico del director.</p></div>
+    </div>
+  </div>'''))
+
+# 8 PoC live (from EESE deck)
+S.append(section('reveal', '  ' + bar('3 pruebas de concepto en vivo · agentes trabajando para EESE') + '''
+  <div class="body">
+    <div class="tabs" role="tablist" aria-label="Pruebas de concepto" id="poctabs"></div>
+    <div id="pocpanels"></div>
+    <p class="src">Datos simulados con la estructura típica de una firma de ingeniería estructural. Clientes, proyectos, nombres y cifras son ficticios. La IA propone y el ingeniero revisa y firma. Los tiempos de antes y después se miden con la línea base de enero.</p>
+  </div>'''))
+
+# 9 Gobernanza
+S.append(section('reveal', '  ' + bar('Plan de gobernanza de la IA: desde el día 1, por capas') + '''
+  <div class="body">
+    <p class="callout">La gobernanza no espera al final: <b>arranca la primera semana y crece al ritmo de la adopción</b>. Cada agente tiene un dueño, unas reglas y un nivel de autonomía aprobado por la dirección.</p>
+    <div class="levels">
+      <div class="l1"><b>N1</b><h3>Asiste</h3><p>Prepara borradores, resúmenes y actas. La persona revisa todo antes de usarlo.</p></div>
+      <div class="l2"><b>N2</b><h3>Propone</h3><p>Ejecuta el flujo completo y deja la propuesta lista. Una persona aprueba antes de que salga.</p></div>
+      <div class="l3"><b>N3</b><h3>Ejecuta</h3><p>Actúa solo en tareas de bajo riesgo con revisión por muestreo. Solo después del piloto.</p></div>
+    </div>
+    <div class="cards c4">
+      <div class="card"><h3>Capa 0 · Semana 1</h3><p><b>Semáforo de datos</b>: qué información se usa libre, cuál solo en la herramienta empresarial y cuál nunca.</p></div>
+      <div class="card"><h3>Capa 1 · Semanas 1 y 2</h3><p><b>Acceso controlado</b>: inventario de las IA en uso y paso a cuentas empresariales.</p></div>
+      <div class="card"><h3>Capa 2 · Semanas 2 a 6</h3><p><b>Registro de agentes</b>: dueño, datos, nivel de autonomía y punto de aprobación humana.</p></div>
+      <div class="card"><h3>Capa 3 · Semanas 4 a 9</h3><p><b>Medición y comité</b>: tablero IAE™, alertas de uso y revisión mensual con la dirección.</p></div>
+    </div>
+    <p class="alert">⭕ Toda decisión técnica, financiera o legal la firma una persona. La IA no reemplaza el criterio estructural.</p>
+    <p class="src">Marcos de referencia: ISO/IEC 42001:2023, NIST AI RMF 1.0 (2023), CONPES 4144 de 2025 y Ley 1581 de 2012. IAM™ adapta su lógica a EESE; no es una certificación.</p>
+  </div>'''))
+
+# 10 Cronograma
+S.append(section('reveal anim', '  ' + bar('Cronograma 2 meses · Mapa de calor por actividad') + '''
+  <div class="body">
+    <div class="legend"><span><i class="v0"></i>Sin actividad</span><span><i class="v1"></i>Baja</span><span><i class="v2"></i>Media</span><span><i class="v3"></i>Alta</span><span><i class="v4"></i>Pico / cierre</span><span><i class="vg"></i>Opcional, cortesía</span></div>
+    <div class="scroll">
+      <table class="heat" id="crono"><thead><tr><th style="text-align:left;padding-left:10px">Actividad</th></tr></thead><tbody></tbody>
+      <tfoot><tr><td></td><td colspan="2" class="ph3">DICIEMBRE · CORTESÍA, NO CUENTA EN EL PLAZO</td><td colspan="9" class="ph2">2 MESES OFICIALES · 16 DE ENERO AL 16 DE MARZO DE 2027</td><td class="ph1">CIERRE FASE 1</td></tr></tfoot></table>
+    </div>
+    <p class="src">Columnas = semana que inicia ese lunes. En diciembre se hace el kickoff y se trabaja con la dirección; las sesiones quedan abiertas para quien quiera adelantar, sin contar en el plazo. El conteo oficial de 2 meses va del 16 de enero al 16 de marzo. Del 17 al 31 de marzo, estabilización de procesos sin costo y cierre de la fase 1.</p>
+  </div>'''))
+
+# 11 Bolsa & 12 Macroprocesos: reuse from EESE deck
+eb = src[i_main:i_endmain]
+m = re.search(r'<section class="slide dark reveal" id="bolsa">.*?</section>', eb, re.S).group(0)
+m = m.replace('Índice de actividad de IA de EESE · en vivo', 'Tablero IAE™ EESE · en vivo')
+S.append(m + '\n')
+m2 = re.search(r'<section class="slide reveal anim">\s*<div class="bar"><h2>Semaforización.*?</section>', eb, re.S).group(0)
+S.append(m2 + '\n')
+# 13 Comfacesar
+m3 = re.search(r'<section class="slide reveal">\s*<div class="bar"><h2>Caso documentado.*?</section>', eb, re.S).group(0)
+S.append(m3 + '\n')
+
+# 14 Inversión
+S.append(section('dark reveal', '''  <div style="padding:26px 28px 6px"><h2 style="font-family:var(--display);font-weight:700;font-size:clamp(36px,4.4vw,54px)">La Inversión</h2><p style="color:#CFCFCF;margin-top:4px">IAM Intelligence™ · EESE Ingeniería · kickoff en diciembre de 2026 · 16 de enero al 16 de marzo de 2027</p></div>
+  <div class="inv">
+    <div class="pbox">
+      <span class="lab">PROGRAMA IAM INTELLIGENCE™</span>
+      <span class="v">$33.800.000</span>
+      <p>COP + IVA</p>
+      <p>Incluye: sesiones individuales ilimitadas (≈110 estimadas, 10 por persona en promedio) · 3 sesiones por área · sesiones de dirección · plan de gobernanza por capas · 3 pruebas de concepto · 6 agentes priorizados · base de conocimiento del director · tablero IAE™ en vivo · informe final.</p>
+      <p>Incluye sin costo: kickoff y sesiones con la dirección en diciembre, y estabilización del 17 al 31 de marzo para el cierre de la fase 1.</p>
+    </div>
+    <div class="why">
+      <span class="lab">¿POR QUÉ VALE ESTA INVERSIÓN?</span>
+      <ul>
+        <li><span><b>Sesiones individuales ilimitadas</b>: con ≈110 estimadas, el programa completo sale a ≈$307.273 por sesión ($33.800.000 ÷ 110).</span></li>
+        <li><span><b>11 participantes</b> en 3 áreas, cada uno con su propio agente o tablero construido sobre su trabajo real.</span></li>
+        <li><span>El valor no es proporcional al número de personas: incluye un componente fijo de dirección, gobernanza, metodología y medición.</span></li>
+        <li><span>El criterio técnico de 30 años queda documentado y disponible para el equipo.</span></li>
+        <li><span>Al cierre, los agentes, el plan de gobernanza y la biblioteca de instrucciones quedan en EESE.</span></li>
+      </ul>
+    </div>
+  </div>
+  <p class="roi"><b>Retorno estimado:</b> 11 personas × 2,5 h recuperadas por semana (la mitad de las ≈5 h por persona medidas en Comfacesar) × 44 semanas = <b>1.210 horas al año</b>, cerca de 151 jornadas de 8 horas. <span style="opacity:.9">Supuesto de IAM™; el valor en pesos se calcula con el costo hora real que defina EESE.</span></p>
+  <p class="src" style="padding:12px 28px 20px">Todos los valores + IVA. <b style="color:#fff">Vigencia de la propuesta: hasta el 31 de diciembre de 2026.</b></p>'''))
+
+# 15 De dónde sale + simulador
+S.append(section('reveal anim', '  ' + bar('De dónde sale el valor: del total a la sesión') + '''
+  <div class="body">
+    <p class="callout">El valor no es proporcional al número de personas. Tiene un <b>componente fijo IAM™</b>, que se instala igual con 8 que con 11 personas, y un <b>componente variable por persona</b>, con sesiones individuales ilimitadas.</p>
+    <div class="cards c2" style="align-items:start">
+      <div class="casc">
+        <div class="row2 top" style="transition-delay:.05s"><b>Inversión total<small>Programa completo, 2 meses</small></b><span class="v">$33.800.000</span></div>
+        <div class="row2" style="transition-delay:.15s"><b>Componente fijo IAM™<small>Dirección, metodología DIAL-3R™, gobernanza, tableros y medición</small></b><span class="v">$16.900.000</span></div>
+        <div class="row2" style="transition-delay:.25s"><b>Componente variable<small>11 personas × $1.536.364</small></b><span class="v">$16.900.000</span></div>
+        <div class="row2 red" style="transition-delay:.35s"><b>Por persona<small>Variable del programa completo</small></b><span class="v">$1.536.364</span></div>
+        <div class="row2 red" style="transition-delay:.45s"><b>Por sesión individual<small>$33.800.000 ÷ 110 sesiones estimadas</small></b><span class="v">≈ $307.273</span></div>
+      </div>
+      <div class="card"><h3>Componente fijo IAM™</h3><p style="font:700 28px var(--display);color:var(--red)">$16.900.000</p><p>• Dirección del programa y mentoría de Sandra Curvelo</p><p>• Plan de gobernanza por capas y registro de agentes</p><p>• Metodología DIAL-3R™, tablero IAE™ en vivo y semaforización</p><p>• Pruebas de concepto, gerencia del proyecto e informe final</p><p style="margin-top:8px"><b>Componente variable:</b> sesiones individuales ilimitadas, diagnóstico, línea base y seguimiento IAE™ de cada persona.</p></div>
+    </div>
+    <p class="alert">⭕ Con 10 sesiones promedio por persona, cada sesión del programa completo sale a ≈ $307.273. Entre más use el equipo el calendario abierto, menor el valor por sesión.</p>
+  </div>''', ' id="valor"'))
+
+# 15b Simulador de negociación
+S.append(section('reveal', '  ' + bar('Jugar con las cifras: se negocia la caja, no el precio') + '''
+  <div class="body">
+    <p class="callout">El componente fijo IAM™ no se mueve. Lo que sí se puede ajustar es <b>cuántas personas entran</b>, <b>cuánto se paga de anticipo</b> y <b>la modalidad de facturación</b>.</p>
+    <div class="sim">
+      <div class="ctl">
+        <span class="lab">PERSONAS</span>
+        <div class="pm"><button type="button" id="s_min" aria-label="Una persona menos">−</button><span class="num" id="s_n">11</span><button type="button" id="s_plus" aria-label="Una persona más">+</button></div>
+        <span class="lab">ANTICIPO</span>
+        <div class="pm"><button type="button" id="a_min" aria-label="Menos anticipo">−</button><span class="num" id="a_n">50%</span><button type="button" id="a_plus" aria-label="Más anticipo">+</button></div>
+        <span class="lab">MODALIDAD</span>
+        <div class="pm" style="flex-wrap:wrap"><button type="button" class="reset" id="m_iva" aria-pressed="true">Valor + IVA</button><button type="button" class="reset" id="m_dir" aria-pressed="false">Directa · anticipo en diciembre</button></div>
+        <button type="button" class="reset" id="s_reset" style="background:var(--red);color:#fff">Volver a la propuesta</button>
+      </div>
+      <div>
+        <div class="scroll"><table class="tbl" style="min-width:560px">
+          <thead><tr><th>Concepto</th><th>Valor</th><th>Nota</th></tr></thead>
+          <tbody>
+            <tr><td>Componente fijo IAM™</td><td><b>$16.900.000</b></td><td>No baja aunque salgan personas</td></tr>
+            <tr><td>Componente variable</td><td><b id="s_var">$16.900.000</b></td><td id="s_varc">11 personas × $1.536.364</td></tr>
+            <tr><td><b>Valor del programa</b></td><td><b id="s_tot" style="color:var(--red)">$33.800.000</b></td><td id="s_ivan">+ IVA</td></tr>
+            <tr><td>Anticipo</td><td><b id="s_ant">$16.900.000</b></td><td id="s_antn">A la firma, diciembre de 2026</td></tr>
+            <tr><td>Saldo</td><td><b id="s_sal">$16.900.000</b></td><td>A los 45 días del inicio oficial, 2 de marzo de 2027, con Acta de Avance</td></tr>
+            <tr><td>Por sesión</td><td><b id="s_ses">≈ $307.273</b></td><td id="s_sesc">$33.800.000 ÷ 110 sesiones estimadas</td></tr>
+          </tbody>
+        </table></div>
+        <p class="note2" id="s_note" aria-live="polite"></p>
+      </div>
+    </div>
+    <p class="alert">⭕ Mínimo del programa: 8 participantes. El precio se mantiene; lo que se negocia es el flujo de caja.</p>
+  </div>''', ' id="negociacion"'))
+
+# 16 Forma de pago
+S.append(section('reveal', '  ' + bar('Forma de pago') + '''
+  <div class="body" style="background:#F4F4F5;justify-content:center">
+    <div class="pago">
+      <h3>Forma de Pago</h3>
+      <p>El valor total del contrato se pagará en <b>dos desembolsos</b>: <b>el 50%</b> como anticipo, a la firma del contrato y del acta de inicio del proyecto, y <b>el 50% restante a los cuarenta y cinco (45) días</b> del inicio oficial del proyecto, el 16 de enero de 2027, previa suscripción de un Acta de Avance firmada a satisfacción por el sponsor del proyecto designado por EESE Ingeniería.</p>
+      <p><b>Por qué esta forma de pago.</b> IAM™ Intelligence es un programa de mentoría con alcances cuantitativos y cualitativos, no un proyecto de entregable único al cierre. El mayor esfuerzo se concentra en las primeras semanas: diagnóstico individual, línea base, gobernanza de la semana 1 y configuración de cada área. Por eso el avance se valida con la firma del sponsor sobre lo que se va logrando.</p>
+      <p>El Acta de Avance deberá ser suscrita dentro de los cinco (5) días hábiles anteriores al vencimiento del plazo. Vencido dicho plazo sin observaciones escritas, el pago se entenderá exigible en los términos acordados.</p>
+    </div>
+    <div class="paygrid">
+      <div class="card k"><span class="big" style="font-size:44px">50%</span><p>Anticipo, firma del contrato y acta de inicio (diciembre de 2026): <b>$16.900.000 + IVA</b></p></div>
+      <div class="card k"><span class="big" style="font-size:44px">50%</span><p>A los 45 días del inicio oficial (2 de marzo de 2027), con Acta de Avance firmada por el sponsor: <b>$16.900.000 + IVA</b></p></div>
+    </div>
+  </div>'''))
+
+# 17 Cierre
+S.append(section('dark reveal', '''  <div class="close">
+    <div>
+      <div class="logo-row"><img class="glob" src="{{GLOBITO}}" alt="Globito IAM™"><span class="wm" style="font-size:clamp(56px,7vw,88px)">IAM<sup>™</sup></span></div>
+      <p style="color:#CFCFCF;margin-top:6px">Influence, AI &amp; Monetization</p>
+      <div class="auth">
+        <div><b>1.500+</b><span>profesionales mentoreados</span></div>
+        <div><b>40+</b><span>empresas</span></div>
+        <div><b>8</b><span>países LATAM</span></div>
+      </div>
+      <div class="progs">
+        <span class="lab">CLIENTES IAM™</span>
+        <span>→ Comfacesar · IAM™ Intelligence e IAM™ Ambassadors, 2026</span>
+        <span>→ Drummond · Grupo Bimbo · Bavaria · Grupo Abstract</span>
+      </div>
+    </div>
+    <div class="steps">
+      <h2>¿Qué sigue?</h2>
+      <div class="step"><span class="n">01</span><div><b>Confirmar participantes</b><p>Nombres y cargos de las 11 personas en las 3 áreas.</p></div></div>
+      <div class="step"><span class="n">02</span><div><b>Firma del contrato y anticipo</b><p>50% de anticipo para reservar las fechas y preparar el diagnóstico.</p></div></div>
+      <div class="step"><span class="n">03</span><div><b>Kickoff en diciembre y arranque oficial el 16 de enero</b><p>Sensibilización del equipo, sesiones con la dirección y agenda de las 11 sesiones de diagnóstico.</p></div></div>
+    </div>
+  </div>
+  <div class="foot"><img src="{{GLOBITO}}" alt="">Propuesta vigente hasta el 31 de diciembre de 2026 · Sandra Curvelo · Founder &amp; CSO, IAM™ · linkedin.com/in/sandra-curvelo-iam · iamlatam.co</div>'''))
+S[-1] = S[-1].replace('<span class="pageno"></span>', '<span class="pageno" style="color:#fff"></span>')
+
+body = '<main class="deck">\n\n' + '\n'.join(S) + '\n</main>\n'
+
+# Extra JS: cronograma + simulador
+extra_js = r"""
+  /* Cronograma */
+  (function(){
+    var W=[['14 dic','Kickoff'],['21 dic a 15 ene','Vacaciones equipo'],['18 ene','Sem 1'],['25 ene','Sem 2'],['1 feb','Sem 3'],['8 feb','Sem 4'],['15 feb','Sem 5'],['22 feb','Sem 6'],['1 mar','Sem 7'],['8 mar','Sem 8'],['15 mar','Sem 9 · cierre'],['17 a 31 mar','Estabilización']];
+    var A=[
+      ['Kickoff de sensibilización','Presencial o virtual · todo el equipo',[[4,'Kickoff'],0,0,0,0,0,0,0,0,0,0,0]],
+      ['Configuración y mapeo de procesos','Dashboard de procesos',[[2,'Configuración'],[1,'Director'],[4,'Dashboard'],[3,'Mapeo'],[2,'Mapeo'],0,0,0,0,0,0,0]],
+      ['Sesiones con la dirección','Jaime Arturo · base de conocimiento',[[3,'Director'],[3,'Director'],[2,'Base'],[1,'Base'],0,[1,'Base'],0,0,[1,'Base'],0,0,0]],
+      ['Sesiones abiertas en diciembre','Para quien quiera adelantar',['g','g',0,0,0,0,0,0,0,0,0,0]],
+      ['Diagnóstico individual','1 por persona · 11',[0,0,[3,'6 ses.'],[3,'5 ses.'],0,0,0,0,0,0,0,0]],
+      ['Sesión por área','3 sesiones',[0,0,0,[3,'3 ses.'],0,0,0,0,0,0,0,0]],
+      ['Mentoría individual','Ilimitada · ≈96 estimadas',[0,0,0,[2,'8 ses.'],[4,'14 ses.'],[4,'14 ses.'],[4,'14 ses.'],[4,'14 ses.'],[3,'12 ses.'],[3,'12 ses.'],[2,'8 ses.'],'g']],
+      ['Dirección y comité','Hitos del programa',[0,0,[3,'Acta de inicio'],0,0,[2,'Comité 1'],0,0,[3,'Acta de avance'],0,[4,'Cierre 16 mar'],[3,'Cierre fase 1']]],
+      ['Gobernanza','Por capas',[0,0,[3,'Semáforo'],[2,'Acceso'],[2,'Registro'],0,0,[2,'Comité'],0,0,[3,'Plan'],0]],
+      ['Medición IAE™','Semanal',[0,0,[1,'Línea base'],[1,'IAE'],[1,'IAE'],[2,'IAE'],[2,'IAE'],[2,'IAE'],[2,'IAE'],[2,'IAE'],[4,'IAE final'],'g']]
+    ];
+    var th=document.querySelector('#crono thead tr'); if(!th) return;
+    W.forEach(function(w,i){ var c=document.createElement('th'); if(i<2||i===11) c.className='c'; c.innerHTML=w[0]+'<small>'+w[1]+'</small>'; th.appendChild(c); });
+    var cb=document.querySelector('#crono tbody'), k=0;
+    A.forEach(function(r){
+      var tr=document.createElement('tr'), h='<td class="rl">'+r[0]+'<small>'+r[1]+'</small></td>';
+      r[2].forEach(function(c){ var d='transition-delay:'+(reduce?0:(k++*18))+'ms';
+        if(c==='g') h+='<td class="cl vg" style="'+d+'">Si se requiere</td>';
+        else if(!c) h+='<td class="cl v0" style="'+d+'"></td>';
+        else h+='<td class="cl v'+c[0]+'" style="'+d+'">'+c[1]+'</td>'; });
+      tr.innerHTML=h; cb.appendChild(tr);
+    });
+  })();
+
+  /* Simulador */
+  (function(){
+    var FIX=16900000, PP=16900000/11, SES=10, MIN=8, MAX=15, n=11, ant=50, dir=false;
+    function cop(x){ return '$'+Math.round(x).toLocaleString('es-CO'); }
+    var el=function(id){ return document.getElementById(id); };
+    function upd(){
+      var v=PP*n, t=FIX+v, s=n*SES, a=t*ant/100;
+      el('s_n').textContent=n; el('a_n').textContent=ant+'%';
+      el('s_tot').textContent=cop(t); el('s_var').textContent=cop(v);
+      el('s_varc').textContent=n+' personas × $1.536.364';
+      el('s_ant').textContent=cop(a); el('s_sal').textContent=cop(t-a);
+      el('s_ses').textContent='≈ '+cop(t/s); el('s_sesc').textContent=cop(t)+' ÷ '+s+' sesiones estimadas';
+      el('s_ivan').textContent = dir ? 'Facturación directa, sin IVA' : '+ IVA';
+      el('s_antn').textContent = dir ? 'Pagado en diciembre de 2026, condición de esta modalidad' : 'A la firma, diciembre de 2026';
+      el('m_iva').setAttribute('aria-pressed',!dir); el('m_dir').setAttribute('aria-pressed',dir);
+      el('m_iva').style.background=dir?'#fff':'var(--red)'; el('m_iva').style.color=dir?'var(--ink)':'#fff';
+      el('m_dir').style.background=dir?'var(--red)':'#fff'; el('m_dir').style.color=dir?'#fff':'var(--ink)';
+      el('s_min').disabled=(n<=MIN); el('s_plus').disabled=(n>=MAX);
+      el('a_min').disabled=(ant<=30); el('a_plus').disabled=(ant>=70);
+      var msg=[];
+      if(n===MIN) msg.push('Mínimo del programa: 8 participantes.'); else if(n<11) msg.push('El componente fijo no baja: se instala igual.'); else if(n>11) msg.push('Por encima del alcance propuesto de 11 personas.');
+      if(ant!==50) msg.push('Anticipo del '+ant+'%: cambia la caja del primer pago, no el precio.');
+      if(dir) msg.push('Modalidad directa: el anticipo se paga en diciembre de 2026.');
+      el('s_note').textContent=msg.join(' ');
+    }
+    if(!el('s_n')) return;
+    el('s_min').onclick=function(){ if(n>MIN){n--;upd();} };
+    el('s_plus').onclick=function(){ if(n<MAX){n++;upd();} };
+    el('a_min').onclick=function(){ if(ant>30){ant-=10;upd();} };
+    el('a_plus').onclick=function(){ if(ant<70){ant+=10;upd();} };
+    el('m_iva').onclick=function(){ dir=false; upd(); };
+    el('m_dir').onclick=function(){ dir=true; upd(); };
+    el('s_reset').onclick=function(){ n=11; ant=50; dir=false; upd(); };
+    upd();
+  })();
+"""
+script2 = script.replace("  var FR=[", extra_js + "\n  var FR=[", 1)
+assert script2 != script
+# Count fix: pager "x / 10" will be updated by JS upd()
+out = head + body + script2
+open(root + 'eese/src-propuesta-eese.html', 'w').write(out)
+g = 'data:image/png;base64,' + base64.b64encode(open('/home/user/Play-Sales-Revolution-AI/marca/iam-globito.png', 'rb').read()).decode()
+e = 'data:image/png;base64,' + base64.b64encode(open(root + 'eese/logo-eese.png', 'rb').read()).decode()
+open(root + 'eese/propuesta-iam-intelligence-eese.html', 'w').write(out.replace('{{GLOBITO}}', g).replace('{{EESE}}', e))
+print('ok', out.count('<section'), 'Ultracem' in out)

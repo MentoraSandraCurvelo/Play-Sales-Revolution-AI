@@ -1,0 +1,940 @@
+<title>Propuesta EESE × IAM™ Intelligence</title>
+<meta name="description" content="Propuesta IAM™ Intelligence para EESE Ingeniería S.A.S.: 11 participantes, 3 áreas, 3 pruebas de concepto en vivo, gobernanza por capas e inversión.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* Formato de diapositivas 16:9 igual a la propuesta IAM™ Intelligence Comfacesar Fase 1:
+   barra negra de título con rótulo a la derecha, filete rojo a la izquierda, tarjetas blancas con borde superior rojo,
+   cifras grandes en rojo, portada, inversión y cierre en negro. Letra de Sandra: Arial Bold en títulos y cifras, Calibri en texto (igual a Comfacesar). Globito IAM™, sin beige. */
+:root{
+  --red:#C00000; --red-deep:#8B0000; --red-soft:#FDE8E8; --red-tint:#FFF5F5;
+  --ink:#0A0A0A; --coal:#161616; --coal2:#1F1F1F; --paper:#FFFFFF; --panel:#F7F7F8; --line:#E4E4E7;
+  --fg:#111111; --fg2:#2A2A2A; --muted:#4A4A4A; --dim:#5A5A5A;
+  --display:Arial,'Arimo',Helvetica,sans-serif; --body:Calibri,'Carlito',Arial,Helvetica,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#E9E9EC;color:var(--fg);font-family:var(--body);font-size:18px;line-height:1.5;
+  padding:14px max(16px,env(safe-area-inset-right,0px)) 60px max(16px,env(safe-area-inset-left,0px))}
+.deck{max-width:1180px;margin:0 auto;display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.deck>*{min-width:0}
+p{margin:0}
+h1,h2,h3{margin:0;text-wrap:balance}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+
+.slide{position:relative;background:var(--paper);min-height:min(664px,calc((100vw - 32px)*9/16));box-shadow:0 2px 6px rgba(0,0,0,.08),0 18px 40px rgba(0,0,0,.10);
+  display:flex;flex-direction:column;overflow:hidden;scroll-margin-top:16px;border-left:8px solid var(--red)}
+.slide.dark{background:var(--ink);color:#fff}
+.bar{background:var(--ink);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:16px 28px}
+.bar h2{font-family:var(--display);font-weight:700;font-size:clamp(22px,2.3vw,28px);line-height:1.2}
+.bar .tag{font-size:14px;letter-spacing:.6px;color:#CFCFCF;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.bar .tag img{width:22px;height:auto}
+.body{padding:22px 28px 30px;display:flex;flex-direction:column;gap:18px;flex:1}
+.src{font-size:14px;color:var(--dim)}
+.dark .src{color:#BDBDBD}
+.callout{background:var(--ink);color:#fff;padding:16px 20px;font-size:20px;border-left:6px solid var(--red)}
+.callout b{color:#FF5A5A;font-weight:700}
+.alert{background:var(--red-soft);border:1px solid #F3B4B4;padding:12px 18px;font-weight:700;color:var(--red-deep);font-size:18px}
+.pageno{position:absolute;right:14px;bottom:8px;font-size:13px;color:var(--dim)}
+.dark .pageno{color:#9A9A9A}
+
+.cards{display:grid;gap:14px}
+.c2{grid-template-columns:repeat(2,minmax(0,1fr))}.c3{grid-template-columns:repeat(3,minmax(0,1fr))}.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-top:6px solid var(--red);padding:16px 18px;display:grid;gap:8px;align-content:start}
+.card h3{font-family:var(--display);font-weight:700;font-size:21px;line-height:1.2}
+.card p{font-size:17px;color:var(--fg2)}
+.card.k{border-top:1px solid var(--line);border-left:6px solid var(--red)}
+.big{font-family:var(--display);font-weight:700;color:var(--red);font-size:clamp(44px,5.4vw,68px);line-height:1}
+.card .s{font-size:14px;color:var(--dim);font-style:italic}
+
+.strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border:1px solid var(--line);background:#fff}
+.strip div{padding:14px 8px;text-align:center;border-right:1px solid var(--line)}
+.strip div:last-child{border-right:0}
+.strip b{display:block;font-family:var(--display);font-weight:700;color:var(--red);font-size:clamp(30px,3.6vw,44px);line-height:1}
+.strip span{font-size:15px;color:var(--muted)}
+
+.cover{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;padding:34px 34px 26px;flex:1;position:relative;isolation:isolate}
+.cover::before{content:"IAM";position:absolute;left:16%;top:16%;font:700 clamp(160px,26vw,330px)/1 var(--body);color:rgba(255,255,255,.035);z-index:-1;letter-spacing:-6px}
+.logo-row{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.logo-row .glob{width:64px;animation:bob 5s ease-in-out infinite;filter:drop-shadow(0 6px 14px rgba(0,0,0,.5))}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-6px) rotate(2deg)}}
+.wm{font-family:var(--display);font-weight:700;color:var(--red);font-size:clamp(64px,9vw,110px);line-height:.9;letter-spacing:-2px}
+.wm sup{font-size:.38em;vertical-align:top;position:relative;top:.12em}
+.coqchip{background:#fff;padding:8px 14px;display:flex;align-items:center}
+.coqchip img{height:42px;width:auto;display:block}
+.spaced{letter-spacing:6px;font-size:14px;color:#D9D9D9;text-transform:uppercase;margin-top:14px}
+.redline{width:160px;height:5px;background:var(--red);margin:14px 0 22px}
+.cover h1{font-family:var(--display);font-weight:700;font-size:clamp(34px,4.4vw,54px);line-height:1.08;color:#fff}
+.cover .meta{color:#E2E2E2;font-size:18px;margin-top:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips span{background:rgba(192,0,0,.28);border:1px solid var(--red);color:#fff;font-size:15px;font-weight:700;padding:6px 12px}
+.lines{display:grid;gap:10px;align-content:center;border-left:1px solid #333;padding-left:24px}
+.lines div{background:var(--coal2);padding:12px 16px}
+.lines b{display:block;font-size:17px}
+.lines span{font-size:14px;color:#BDBDBD}
+.lines .on{background:var(--red)}
+.lines .on span{color:#fff}
+.sign{font-size:14px;color:#9A9A9A;padding:0 34px 18px}
+
+.dial{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.dial .L{width:64px;height:64px;background:var(--red);display:grid;place-items:center;font:700 38px var(--display);color:#fff}
+.dial .col{display:grid;gap:10px;align-content:start}
+.dial .box{background:var(--coal2);border-top:4px solid var(--red);padding:14px 16px;display:grid;gap:8px}
+.dial .box b{color:#FF5A5A;letter-spacing:3px;font-size:14px}
+.dial .box p{font-size:17px;color:#E6E6E6}
+.cycle{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:14px;align-items:center;background:#1A0000;border:1px solid var(--red-deep);padding:14px 18px;font-size:16px;color:#E6E6E6}
+.cycle b{color:#fff}
+.cycle .t{color:#FF5A5A;font-weight:700;letter-spacing:1px}
+
+table{border-collapse:collapse;width:100%}
+.tbl th{background:var(--ink);color:#fff;font-size:15px;font-weight:700;text-align:left;padding:10px 12px}
+.tbl td{border-bottom:1px solid var(--line);padding:9px 12px;font-size:16px;vertical-align:top}
+.tbl td.n{font-family:var(--display);font-weight:700;color:var(--red);font-size:22px;text-align:center}
+.tbl tr:nth-child(even) td{background:#FAFAFB}
+.scroll{overflow-x:auto}
+
+.tracks{display:grid;gap:10px}
+.track{display:grid;grid-template-columns:56px 42px minmax(0,300px) minmax(0,1fr);gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-left:6px solid var(--red);padding:10px 14px}
+.track .no{width:46px;height:46px;background:var(--red);color:#fff;display:grid;place-items:center;font:700 24px var(--display)}
+.track img{width:38px}
+.track h3{font-family:var(--body);font-weight:700;font-size:19px}
+.track .pills{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.pill{font-size:13px;font-weight:700;padding:3px 10px;background:var(--red-soft);border:1px solid #F0B0B0;color:var(--red-deep)}
+.pill.d{background:var(--ink);border-color:var(--ink);color:#fff}
+.track p{font-size:17px;color:var(--fg2)}
+.track p::before{content:"→ ";color:var(--red)}
+
+.heat{border-collapse:separate;border-spacing:4px;min-width:820px}
+.heat th{font-size:14px;font-weight:700;color:#fff;background:var(--ink);padding:10px 6px;text-align:center}
+.heat th small{display:block;font-weight:400;color:#BDBDBD;font-size:12px}
+.heat th.c{background:var(--red-deep)}
+.heat td{height:50px;text-align:center;font-size:14px;font-weight:700;transition:opacity .5s ease}
+.heat td.rl{background:#fff;border-left:5px solid var(--red);text-align:left;padding:6px 10px;font-size:15px;color:var(--fg);font-weight:700;width:210px}
+.heat td.rl small{display:block;font-weight:400;color:var(--dim);font-size:13px}
+.v0{background:#EEEEF0;color:#888}.v1{background:#FBD3D3;color:#7A0000}.v2{background:#F28B8B;color:#4A0000}.v3{background:#D10000;color:#fff}.v4{background:#7A0000;color:#fff}
+.vg{background:repeating-linear-gradient(135deg,#FFF5F5 0 8px,#FBD3D3 8px 16px);color:var(--red-deep);outline:2px dashed var(--red);outline-offset:-2px}
+.anim td.cl{opacity:0}.anim.on td.cl{opacity:1}
+.legend{display:flex;gap:16px;flex-wrap:wrap;justify-content:flex-end;font-size:14px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}.legend i{width:22px;height:14px;display:inline-block}
+.phases{display:grid;grid-template-columns:214px minmax(0,3fr) minmax(0,6fr) minmax(0,1fr);gap:4px;min-width:820px}
+.phases div{padding:9px;font-size:13px;font-weight:700;text-align:center;color:#fff}
+.heat tfoot td{height:auto;padding:9px 6px;font-size:13px;font-weight:700}.ph1{background:#F28B8B;color:#4A0000}.ph2{background:var(--red);color:#fff}.ph3{background:#fff;color:var(--red-deep);outline:2px dashed var(--red);outline-offset:-2px}
+.phases .p1{background:#F28B8B;color:#4A0000}.phases .p2{background:var(--red)}.phases .p3{border:2px dashed var(--red);color:var(--red-deep);background:#fff}
+
+.hb{display:grid;grid-template-columns:200px minmax(0,1fr) 60px;gap:12px;align-items:center;font-size:17px}
+.hb .t{height:22px;background:var(--panel);border:1px solid var(--line)}
+.hb .t i{display:block;height:100%;width:var(--w);background:var(--red);transition:width 1.3s cubic-bezier(.2,.7,.2,1)}
+.anim .hb .t i{width:0}.anim.on .hb .t i{width:var(--w)}
+.hb b{font-family:var(--display);font-weight:700;color:var(--red);font-size:22px;text-align:right}
+
+.levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.levels div{padding:16px 18px;display:grid;gap:6px}
+.levels .l1{background:var(--red-tint);border:1px solid #F3C4C4}.levels .l2{background:#F9CFCF}.levels .l3{background:var(--ink);color:#fff}
+.levels b{font:700 30px var(--display);color:var(--red)}
+.levels .l3 b{color:#FF5A5A}
+.levels h3{font-size:19px;font-family:var(--body);font-weight:700}
+.levels p{font-size:16px}
+.levels .l3 p{color:#E6E6E6}
+
+.inv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px;padding:6px 28px 0}
+.pbox{border:1px solid var(--red-deep);border-top:6px solid var(--red);background:var(--coal);padding:20px 22px;display:grid;gap:10px;align-content:start}
+.lab{color:#FF5A5A;letter-spacing:3px;font-size:14px;font-weight:700}
+.pbox .v{font-family:var(--display);font-weight:700;font-size:clamp(40px,5vw,62px);line-height:1;color:#fff}
+.pbox p{color:#E0E0E0;font-size:17px}
+.why{background:var(--coal);border:1px solid #2E2E2E;padding:20px 22px;display:grid;gap:12px;align-content:start}
+.why ul{margin:0;padding:0;display:grid;gap:10px}
+.why li{list-style:none;display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;font-size:17px;color:#EDEDED}
+.why li::before{content:"";width:16px;height:16px;border:3px solid var(--red);border-radius:50%;margin-top:4px}
+.roi{margin:18px 28px 0;background:var(--red);color:#fff;padding:16px 20px;font-size:19px}
+
+.pago{max-width:900px;margin:0 auto;background:#fff;border:1px solid var(--line);border-left:10px solid #6B6B6B;border-right:10px solid var(--red);padding:24px 30px;display:grid;gap:14px}
+.pago h3{color:var(--red);font-family:var(--display);font-size:28px}
+.pago p{font-size:19px;color:var(--fg2);line-height:1.6}
+.paygrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:900px;margin:0 auto;width:100%}
+
+.close{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding:30px 34px;flex:1}
+.auth{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
+.auth div{background:var(--coal2);padding:14px;text-align:center}
+.auth b{display:block;font:700 clamp(30px,3.6vw,44px)/1 var(--display);color:var(--red)}
+.auth span{font-size:14px;color:#CFCFCF}
+.progs{margin-top:20px;display:grid;gap:8px;font-size:17px;color:#E0E0E0}
+.steps{border-left:1px solid #333;padding-left:26px;display:grid;gap:18px;align-content:start}
+.steps h2{font-family:var(--display);font-weight:700;color:#FF3A3A;font-size:clamp(30px,3.4vw,42px)}
+.step{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px}
+.step .n{width:52px;height:52px;background:var(--red);display:grid;place-items:center;font:700 22px var(--display)}
+.step b{font-size:19px}
+.step p{font-size:16px;color:#D6D6D6}
+.foot{background:var(--red);color:#fff;text-align:center;font-size:15px;padding:12px;display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap}
+.foot img{width:26px}
+
+
+/* Pestañas de pruebas de concepto */
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tabs button{font:700 15px var(--body);border:1px solid var(--line);background:#fff;color:var(--fg);padding:9px 14px;cursor:pointer;border-top:4px solid #D4D4D8}
+.tabs button[aria-selected="true"]{background:var(--ink);color:#fff;border-top-color:var(--red)}
+.tabs button:hover{border-top-color:var(--red)}
+.ppanel{display:grid;gap:12px;animation:fadein .5s ease}
+.ppanel[hidden]{display:none}
+@keyframes fadein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.phead{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;background:var(--ink);color:#fff;padding:10px 16px;font-size:16px}
+.phead b{color:#FF5A5A}
+.out{background:var(--red);color:#fff;font-weight:700;font-size:13px;letter-spacing:2px;padding:6px 12px}
+.st{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:15px}
+.st i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.st.g i{background:#1E9E4A}.st.g{color:#17703A}.st.y i{background:#E5A800}.st.y{color:#8A6400}.st.r i{background:#E02020}.st.r{color:#B00000}
+.exec{background:#fff;border:1px solid var(--line);border-left:6px solid var(--red);padding:12px 16px;display:grid;gap:6px}
+.exec .lab{color:var(--red)}
+.exec li{font-size:17px;list-style:none}
+.exec li::before{content:"→ ";color:var(--red);font-weight:700}
+.exec ul{margin:0;padding:0;display:grid;gap:4px}
+.ba{display:flex;gap:10px;flex-wrap:wrap;font-size:16px;font-weight:700;color:var(--red-deep);font-style:italic}
+
+/* Tablero tipo bolsa */
+.ticker{background:#111;border-top:1px solid #2A2A2A;border-bottom:1px solid #2A2A2A;overflow:hidden;white-space:nowrap}
+.tk{display:inline-block;padding:8px 0;font:700 16px var(--display);animation:tick 38s linear infinite}
+.tk span{margin:0 22px;color:#EDEDED}
+.tk .up{color:#2BD46A}.tk .dn{color:#FF4D4D}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.wall{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.idx{grid-template-columns:minmax(0,300px) minmax(0,1fr);column-gap:24px;align-items:center}
+.idx .lab,.idx .idxv,.idx .src{grid-column:1}
+.idx .chart{grid-column:2;grid-row:1 / span 3}
+.idx,.bars3{background:#141414;border:1px solid #2A2A2A;padding:16px 18px;display:grid;gap:8px;align-content:start}
+.idxv{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+#iv{font:700 clamp(54px,7vw,84px)/1 var(--display);color:#fff;font-variant-numeric:tabular-nums}
+.chg{font:700 24px var(--display);color:#2BD46A}
+.chg.dn{color:#FF4D4D}
+.chart{width:100%;height:auto;display:block}
+.chart text{font:600 12px var(--body);fill:#9A9A9A}
+.b3wrap{height:250px;display:flex;align-items:flex-end;justify-content:space-around;gap:8px;padding:30px 14px 0 4px;border-bottom:2px solid #333}
+.b3col{display:grid;justify-items:center;gap:6px;flex:1;min-width:0}
+.b3col .v{font:700 15px var(--display);color:#fff;margin-bottom:12px}
+.b3{position:relative;width:min(34px,70%);height:0;transition:height 1.4s cubic-bezier(.2,.7,.2,1);background:linear-gradient(90deg,var(--c1),var(--c2));margin-right:10px}
+.b3::before{content:"";position:absolute;left:0;top:-10px;width:100%;height:10px;background:var(--c3);transform:skewX(-45deg);transform-origin:bottom left}
+.b3::after{content:"";position:absolute;right:-10px;top:-10px;width:10px;height:100%;background:var(--c4);transform:skewY(-45deg);transform-origin:bottom left;top:0}
+.b3col small{font-size:13px;color:#CFCFCF;text-align:center;line-height:1.2;height:32px}
+.sem{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;color:#CFCFCF}
+.sem span{display:inline-flex;gap:6px;align-items:center}.sem i{width:12px;height:12px;border-radius:50%;display:inline-block}
+
+/* Macroprocesos */
+.mp td{vertical-align:middle}
+.mp .grp td{background:var(--ink)!important;color:#fff;font-weight:700;letter-spacing:2px;font-size:13px;padding:6px 12px}
+.mpbar{height:16px;background:var(--panel);border:1px solid var(--line);position:relative}
+.mpbar i{position:absolute;left:0;top:0;bottom:0;width:var(--w);background:var(--red);transition:width 1.2s ease}
+.anim .mpbar i{width:0}.anim.on .mpbar i{width:var(--w)}
+.tr-up{color:#17703A;font-weight:700}.tr-dn{color:#B00000;font-weight:700}
+@media (max-width:900px){.idx{grid-template-columns:minmax(0,1fr)}.idx .chart{grid-column:1;grid-row:auto}.b3col small{font-size:11px}.b3{width:min(22px,60%)}}
+@media (prefers-reduced-motion:reduce){.tk{animation:none}.b3{transition:none}.anim .mpbar i{width:var(--w)}}
+@media print{.ppanel[hidden]{display:grid}.tabs{display:none}}
+
+.appwrap{border:1px solid var(--line);background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.apphead{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;background:#243854;color:#fff;padding:10px 14px;font-size:16px}
+.applink{color:#fff;background:#71A971;padding:6px 12px;font-weight:700;text-decoration:none}
+.applink:hover{background:#4F8A50}
+.appwrap iframe{display:block;width:100%;height:600px;border:0}
+@media (max-width:600px){.appwrap iframe{height:640px}}
+.stack{display:flex;height:56px;border:1px solid var(--line);overflow:hidden}
+.stack div{width:var(--w);display:flex;align-items:center;padding:0 14px;color:#fff;font-weight:700;font-size:16px;white-space:nowrap;overflow:hidden;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.sfix{background:var(--ink)}.svar{background:var(--red)}
+.anim .stack div{width:0}.anim.on .stack div{width:var(--w)}
+@media (prefers-reduced-motion:reduce){.anim .stack div{width:var(--w)}}
+@media (max-width:600px){.stack{flex-direction:column;height:auto}.stack div{width:100%!important;padding:10px 14px;white-space:normal}}
+
+/* Pruebas de concepto en vivo */
+.lp{background:#0E1520;border-radius:12px;padding:14px;gap:12px;color:#E8EEF5}
+.lphead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:16px;color:#CFD8E3}
+.lphead b{color:#fff}
+.dotlive{display:inline-block;width:10px;height:10px;border-radius:50%;background:#FF4D4D;animation:pulse 1.2s infinite;vertical-align:middle;margin-right:4px}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.lpk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.lpk div{background:#162233;border:1px solid #24364F;border-radius:10px;padding:10px 14px;display:grid;gap:2px}
+.lpk .v{font:700 28px var(--display);color:#fff;transition:color .3s}
+.lpk .v.flash{color:#4BE07A}
+.lpk .l{font-size:14px;color:#9FB0C3}
+.lpgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:12px;align-items:start}
+.lp .tbl td{background:#fff!important;color:#0A0A0A!important;font-size:17px;font-weight:500;border-bottom:1px solid #D4D4D8}
+.lp .tbl td:first-child{font-weight:700}
+.lp .tbl th{font-size:16px;background:#000}
+.lp .tbl .st{font-size:16px}
+.lp .tbl .st.y{color:#7A5700}
+.lp tr.proc td{background:#FFF1B8!important}
+.lp tr.proc td{background:#FFF8D6!important;transition:background .3s}
+.lp tr.ok td{transition:background .6s}
+.st.p{color:#8A6400}.st.p i{background:#E5A800;animation:pulse .6s infinite}
+.lplog{background:#162233;border:1px solid #24364F;border-radius:10px;padding:10px;display:grid;gap:8px;align-content:start;min-height:220px}
+.lplog .lab{color:#FF6B6B}
+.lplog .log{display:grid;gap:6px}
+.lplog .ev{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:8px;align-items:center;font-size:14px;color:#E8EEF5;border-left:3px solid #4BE07A;padding:4px 8px;background:#0E1520;border-radius:6px;animation:fadein .4s ease}
+.lplog .ev.n2{border-left-color:#F2B233}
+.lplog .ev{font-size:15px;line-height:1.4}
+.lpause{background:#fff;color:#0A0A0A;border:0;border-radius:6px;padding:6px 12px;font:700 14px var(--body);cursor:pointer}
+.lpause[aria-pressed="true"]{background:#4BE07A}
+.lplog time{color:#7F93AA;font-variant-numeric:tabular-nums}
+.lplog button{background:#4BE07A;color:#0A2A12;border:0;border-radius:6px;padding:4px 8px;font:700 13px var(--body);cursor:pointer}
+.lplog button.done{background:#24364F;color:#9FB0C3;cursor:default}
+.lp .ba{color:#FF8A8A}
+.lanes{display:grid;gap:8px}
+.lane{display:grid;grid-template-columns:150px minmax(0,1fr) 200px;gap:10px;align-items:center;font-size:14px;color:#CFD8E3}
+.road{position:relative;height:30px;background:repeating-linear-gradient(90deg,#24364F 0 18px,#162233 18px 30px);border-radius:6px}
+.truck{position:absolute;top:3px;left:0;background:#C00000;color:#fff;font-weight:700;font-size:13px;padding:2px 8px;border-radius:5px;white-space:nowrap;transition:left 1.1s linear}
+.lane .to b{color:#4BE07A}
+.gauges{display:flex;gap:20px;flex-wrap:wrap;justify-content:space-around}
+.gauge{display:grid;justify-items:center;gap:6px;font-size:14px;color:#CFD8E3}
+.ring{--p:0;width:110px;height:110px;border-radius:50%;background:conic-gradient(#4BE07A calc(var(--p)*1%),#24364F 0);display:grid;place-items:center;transition:--p 1.6s}
+.ring span{width:84px;height:84px;border-radius:50%;background:#0E1520;display:grid;place-items:center;font:700 22px var(--display);color:#fff}
+@property --p{syntax:'<number>';inherits:false;initial-value:0}
+@media (max-width:900px){.lpgrid{grid-template-columns:minmax(0,1fr)}.lane{grid-template-columns:minmax(0,1fr)}.lpk{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.dotlive,.st.p i{animation:none}.truck,.ring{transition:none}}
+.tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;position:relative}
+.tl li.gov .tn{background:#0A0A0A;box-shadow:0 0 0 2px #0A0A0A}
+.tl li.gov div{border-top-color:#0A0A0A}
+.tl::before{content:"";position:absolute;left:0;right:0;top:27px;height:4px;background:#E4E4E7}
+.tl::after{content:"";position:absolute;left:0;top:27px;height:4px;width:var(--tw,100%);background:var(--red);transition:width 2.4s ease}
+.anim .tl::after{--tw:0}.anim.on .tl::after{--tw:86%}
+.tl li{position:relative;z-index:1;display:grid;gap:10px;align-content:start;opacity:1;transform:none;transition:opacity .5s ease,transform .5s ease}
+.anim .tl li{opacity:0;transform:translateY(12px)}.anim.on .tl li{opacity:1;transform:none}
+.anim.on .tl li:nth-child(2){transition-delay:.4s}.anim.on .tl li:nth-child(3){transition-delay:.8s}.anim.on .tl li:nth-child(4){transition-delay:1.2s}.anim.on .tl li:nth-child(5){transition-delay:1.6s}.anim.on .tl li:nth-child(6){transition-delay:2s}.anim.on .tl li:nth-child(7){transition-delay:2.4s}
+.tn{width:58px;height:58px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:700 22px var(--display);border:4px solid #fff;box-shadow:0 0 0 2px var(--red)}
+.tl li div{background:#fff;border:1px solid var(--line);border-top:5px solid var(--red);padding:12px;display:grid;gap:6px}
+.tl li b{font-size:17px}
+.tl li p{font-size:15px;color:var(--fg2)}
+.tl li em{font-style:normal;font-size:14px;font-weight:700;color:var(--red-deep)}
+.tl li.f2 .tn{background:#fff;color:var(--red);border:3px dashed var(--red);box-shadow:none;font-size:16px}
+.tl li.f2 div{border-top:5px dashed #8A8A8A;background:#F7F7F8}
+.tl li.f2 em{color:#555}
+@media (max-width:900px){.tl{grid-template-columns:minmax(0,1fr)}.tl::before,.tl::after{display:none}.tl li{grid-template-columns:58px minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.anim .tl li{opacity:1;transform:none}.anim .tl::after{--tw:86%}}
+.progress{position:fixed;top:0;left:0;right:0;height:5px;background:rgba(10,10,10,.08);z-index:50}
+.progress i{display:block;height:100%;width:0;background:var(--red)}
+.nav{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:16px;z-index:50;display:flex;gap:8px;align-items:center;background:var(--ink);color:#fff;border-radius:999px;padding:6px 8px 6px 16px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px}
+.nav button{width:38px;height:38px;border-radius:50%;border:0;background:#2A2A2A;color:#fff;font-size:18px;cursor:pointer}
+.nav button:hover{background:var(--red)}
+.nav b{min-width:62px;text-align:center;font-weight:700}
+
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+.reveal.on{opacity:1;transform:none}
+
+@media (max-width:900px){
+  .cover,.close,.inv{grid-template-columns:minmax(0,1fr)}
+  .lines,.steps{border-left:0;padding-left:0}
+  .c3,.c4,.dial{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .strip{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .strip div:nth-child(3){border-right:0}
+  .track{grid-template-columns:48px minmax(0,1fr)}
+  .track img{display:none}
+  .track p{grid-column:1/-1}
+  .levels,.cycle{grid-template-columns:minmax(0,1fr)}
+  .slide{min-height:auto}
+}
+@media (max-width:600px){
+  .c2,.c3,.c4,.dial,.paygrid{grid-template-columns:minmax(0,1fr)}
+  .strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .strip div{border-right:0!important;border-bottom:1px solid var(--line)}
+  .auth{grid-template-columns:minmax(0,1fr)}
+  .bar,.body{padding-left:18px;padding-right:18px}
+  .inv{padding:6px 18px 0}.roi{margin:16px 18px 0}
+  .cover,.close{padding:24px 18px}
+  .hb{grid-template-columns:minmax(0,1fr) 54px}.hb .t{grid-column:1/-1;grid-row:2}
+  .pago{padding:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+  .anim td.cl{opacity:1}.anim .hb .t i{width:var(--w)}
+}
+@media print{.progress,.nav{display:none}.slide{break-after:page;box-shadow:none}.reveal{opacity:1;transform:none}.anim td.cl{opacity:1}.anim .hb .t i{width:var(--w)}}
+
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:f}
+.flow .st2{position:relative;background:#fff;border:1px solid var(--line);border-top:5px solid var(--ink);padding:12px 12px 14px;opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
+.on .flow .st2{opacity:1;transform:none}
+.flow .st2 b{display:block;font:700 17px var(--display);margin-bottom:4px}
+.flow .st2 p{font-size:16px;color:var(--fg2);line-height:1.35}
+.flow .st2 .n2{font:700 13px var(--display);color:var(--red);letter-spacing:1px}
+.flow .st2.pain{border-top-color:var(--red);background:var(--red-tint)}
+.flow .st2 .dolor{display:block;margin-top:8px;font-size:15px;color:var(--red-deep);font-weight:700}
+.pains{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pains div{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--red);padding:10px 14px}
+.pains b{display:block;font:700 17px var(--display)}
+.pains span{font-size:16px;color:var(--fg2)}
+.pains em{display:block;font-style:normal;margin-top:6px;font-size:15px;color:var(--red-deep);font-weight:700}
+.casc{display:grid;gap:8px}
+.casc .row2{display:grid;grid-template-columns:minmax(0,1fr) 220px;align-items:center;gap:12px;padding:12px 16px;border:1px solid var(--line);background:#fff;opacity:0;transform:translateX(-14px);transition:opacity .5s ease,transform .5s ease}
+.on .casc .row2{opacity:1;transform:none}
+.casc .row2 b{font:700 18px var(--display)}
+.casc .row2 span.v{font:700 24px var(--display);text-align:right;color:var(--ink)}
+.casc .row2.top{background:var(--ink);color:#fff}.casc .row2.top span.v{color:#fff;font-size:30px}
+.casc .row2.red span.v{color:var(--red)}
+.casc .row2 small{display:block;font-size:15px;color:var(--muted);font-weight:400}
+.casc .row2.top small{color:#CFCFCF}
+.sim{display:grid;grid-template-columns:260px minmax(0,1fr);gap:16px;align-items:start}
+.sim .ctl{background:var(--ink);color:#fff;padding:16px;display:grid;gap:10px}
+.sim .ctl .lab{font:700 13px var(--display);letter-spacing:2px;color:#FF8A8A}
+.sim .ctl .pm{display:flex;align-items:center;gap:10px}
+.sim .ctl button{width:44px;height:44px;font:700 24px var(--display);background:var(--red);color:#fff;border:0;cursor:pointer}
+.sim .ctl button:disabled{opacity:.35;cursor:not-allowed}
+.sim .ctl button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.sim .ctl .num{font:700 44px var(--display);min-width:60px;text-align:center}
+.sim .ctl p{font-size:15px;color:#D6D6D6}
+.sim .ctl .reset{width:auto;height:auto;padding:8px 12px;font:700 14px var(--display);background:#fff;color:var(--ink)}
+.sim .note2{font-size:16px;color:var(--red-deep);font-weight:700;min-height:1.4em}
+@media (max-width:900px){.flow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pains{grid-template-columns:minmax(0,1fr)}.sim{grid-template-columns:minmax(0,1fr)}.casc .row2{grid-template-columns:minmax(0,1fr)}.casc .row2 span.v{text-align:left}}
+@media (prefers-reduced-motion:reduce){.flow .st2,.casc .row2{opacity:1;transform:none;transition:none}}
+</style>
+<div class="progress" aria-hidden="true"><i id="prog"></i></div>
+<nav class="nav" aria-label="Navegación de la presentación">
+  <button type="button" id="prev" aria-label="Diapositiva anterior">‹</button>
+  <b id="count">1 / 10</b>
+  <button type="button" id="next" aria-label="Diapositiva siguiente">›</button>
+</nav>
+
+<main class="deck">
+
+<section class="slide dark" aria-label="Portada">
+  <div class="cover">
+    <div>
+      <div class="logo-row">
+        <img class="glob" src="{{GLOBITO}}" alt="Globito IAM™">
+        <span class="wm">IAM<sup>™</sup></span>
+        <span style="font-size:34px;color:#8A8A8A">×</span>
+        <span class="coqchip"><img src="{{EESE}}" alt="EESE Ingeniería" style="height:54px"></span>
+      </div>
+      <p class="spaced">Intelligence · IA empresarial por roles</p>
+      <div class="redline"></div>
+      <h1>Programa de Inteligencia Artificial Empresarial para EESE Ingeniería</h1>
+      <p class="meta">11 participantes · 3 áreas · sesiones individuales ilimitadas · kickoff en diciembre · 2 meses oficiales del 16 de enero al 16 de marzo de 2027</p>
+      <div class="chips"><span>Diseño estructural</span><span>Administrativa y financiera</span><span>Gestión documental</span><span>Propuestas</span><span>Proyectos y NSR-10</span><span>Patología y vulnerabilidad</span></div>
+    </div>
+    <div class="lines" aria-label="Líneas IAM™">
+      <div><b>IAM™ Influence</b><span>Marca profesional</span></div>
+      <div><b>IAM™ Social</b><span>Social Selling B2B</span></div>
+      <div><b>IAM™ Ambassadors</b><span>Embajadores de marca</span></div>
+      <div class="on"><b>IAM™ Intelligence ◀</b><span>IA empresarial</span></div>
+      <div><b>IAM™ Commercial</b><span>Dirección comercial</span></div>
+    </div>
+  </div>
+  <p class="sign">Sandra Curvelo · Founder &amp; CSO, IAM™ · Preparada para Jaime Arturo y el equipo de EESE Ingeniería S.A.S. · Diciembre 2026</p>
+  <span class="pageno"></span>
+</section>
+
+<section class="slide reveal">
+  <div class="bar"><h2>El momento de EESE: 30 años de criterio estructural, ahora con IA agéntica</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2027</span></div>
+  <div class="body">
+    <p class="callout">EESE ya domina el software de cálculo. La oportunidad está en <b>todo lo que rodea al cálculo</b>: propuestas, versiones, correos, actas, informes y el conocimiento acumulado en 30 años de proyectos.</p>
+    <div class="cards c3">
+      <div class="card k"><span class="big"><span data-count="33">33</span>%</span><p><b>de las aplicaciones empresariales</b> incluirá IA agéntica en 2028, frente a menos del 1% en 2024.</p><span class="s">Gartner, octubre 2024</span></div>
+      <div class="card k"><span class="big"><span data-count="15">15</span>%</span><p><b>de las decisiones operativas</b> del día a día las tomarán agentes de IA de forma autónoma en 2028.</p><span class="s">Gartner, octubre 2024</span></div>
+      <div class="card k"><span class="big">+<span data-count="40">40</span>%</span><p><b>de los proyectos de IA agéntica</b> se cancelará a 2027 por costos, valor poco claro o controles de riesgo insuficientes.</p><span class="s">Gartner, junio 2025</span></div>
+    </div>
+    <p class="alert">⭕ La IA no calcula ni firma una estructura: eso sigue siendo criterio y responsabilidad del ingeniero. Lo que hace es liberar las horas del equipo para la ingeniería.</p>
+    <p class="src">Fuentes: Gartner, comunicados de octubre 2024 y junio 2025 · eeseingenieria.com, consultado el 1 de diciembre de 2026 · Reunión IAM™ con EESE Ingeniería, 1 de diciembre de 2026.</p>
+  </div>
+  <span class="pageno"></span>
+</section>
+
+<section class="slide reveal">
+  <div class="bar"><h2>IAM Intelligence™: qué es y qué instala en EESE</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2027</span></div>
+  <div class="body">
+    <p class="callout"><b>IAM Intelligence™</b> es un programa de mentoría estratégica en IA aplicada. No es un curso grupal: <b>instala un sistema de trabajo con agentes, gobierno y medición</b>, construido 1 a 1 con cada persona sobre sus procesos reales.</p>
+    <div class="cards c4">
+      <div class="card"><h3>Agentes por área</h3><p>Cada área construye sus agentes sobre sus propios correos, planos, documentos y formatos.</p></div>
+      <div class="card" style="border-top-color:#0A0A0A"><h3>Gobernanza desde el día 1</h3><p>Semáforo de datos, herramientas aprobadas y aprobación humana en cada agente.</p></div>
+      <div class="card" style="border-top-color:#8B0000"><h3>Conocimiento capturado</h3><p>El criterio del director queda documentado en una base de conocimiento de la firma.</p></div>
+      <div class="card" style="border-top-color:#6B6B6B"><h3>Medición continua</h3><p>Índice IAE™ semanal: adopción, horas recuperadas y calidad por área.</p></div>
+    </div>
+    <div class="strip">
+      <div><b data-count="11">11</b><span>participantes</span></div>
+      <div><b data-count="3">3</b><span>áreas</span></div>
+      <div><b>≈<span data-count="110">110</span></b><span>sesiones individuales</span></div>
+      <div><b data-count="3">3</b><span>pruebas de concepto</span></div>
+      <div><b data-count="6">6</b><span>agentes priorizados</span></div>
+      <div><b data-count="2">2</b><span>meses</span></div>
+    </div>
+  </div>
+  <span class="pageno"></span>
+</section>
+
+<section class="slide dark reveal">
+  <div class="bar" style="background:#000"><h2>Metodología propia: Método DIAL-3R™</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™</span></div>
+  <div class="body">
+    <div><span class="wm" style="font-size:clamp(56px,7vw,92px)">DIAL-3R<sup>™</sup></span><p style="color:#D6D6D6;margin-top:6px">El método que instala la competencia · El ciclo que la vuelve ventaja permanente</p></div>
+    <div class="dial">
+      <div class="col"><span class="L">D</span><div class="box"><b>DIAGNOSTICAR</b><p>Sesión individual con cada persona: tareas, frecuencia y minutos actuales. Línea base del proceso.</p></div></div>
+      <div class="col"><span class="L">I</span><div class="box"><b>INSTRUIR</b><p>Sesión por área: de la IA generativa a la agéntica, diseño de agentes y política de uso.</p></div></div>
+      <div class="col"><span class="L">A</span><div class="box"><b>APLICAR</b><p>Mentoría individual ilimitada: cada persona construye su agente con sus documentos reales.</p></div></div>
+      <div class="col"><span class="L">L</span><div class="box"><b>LIBERAR</b><p>El agente opera en el proceso, con aprobación humana, registrado y medido en el IAE™.</p></div></div>
+    </div>
+    <div class="cycle"><span class="t">CICLO 3R™ →</span><span>⭕ <b>RUTINA</b>, convierte el aprendizaje en hábito diario por rol</span><span>⭕ <b>RESULTADO</b>, mide el impacto de cada agente frente a la línea base</span><span>⭕ <b>REPETICIÓN</b>, itera y mejora con cada ciclo de uso</span></div>
+  </div>
+  <span class="pageno"></span>
+</section>
+
+<section class="slide reveal">
+  <div class="bar"><h2>Participantes: 11 personas en 3 áreas</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2027</span></div>
+  <div class="body">
+    <div class="scroll"><table class="tbl" style="min-width:760px">
+      <thead><tr><th style="width:40px">#</th><th style="width:260px">Área</th><th>Roles</th><th style="width:96px;text-align:center">Personas</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><b>Diseño estructural</b></td><td>Ingenieros de diseño · Digitadores de planos</td><td class="n">6</td></tr>
+        <tr><td>2</td><td><b>Administrativa y financiera</b></td><td>Dirección administrativa · Auxiliar contable · Revisoría fiscal</td><td class="n">3</td></tr>
+        <tr><td>3</td><td><b>Gestión documental y conocimiento</b></td><td>Geología · Gestión documental del archivo de proyectos</td><td class="n">2</td></tr>
+        <tr><td></td><td><b>Dirección general</b></td><td>Jaime Arturo, director y patrocinador del programa. Su criterio técnico se documenta en la base de conocimiento.</td><td class="n">Sponsor</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Fuente: reunión IAM™ con EESE Ingeniería, 1 de diciembre de 2026. Los nombres y cargos exactos se confirman en la reunión de alineación.</p>
+  </div>
+  <span class="pageno"></span>
+</section>
+
+<section class="slide reveal anim" id="proceso">
+  <div class="bar"><h2>El proceso que mapeamos con Jaime Arturo: de la oferta a la factura</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2027</span></div>
+  <div class="body">
+    <div class="flow">
+      <div class="st2" style="transition-delay:.05s"><span class="n2">1</span><b>Solicitud y oferta</b><p>El cliente pide valor. Las ofertas especiales las prepara el director y sirven de modelo.</p></div>
+      <div class="st2" style="transition-delay:.15s"><span class="n2">2</span><b>Aceptación y contrato</b><p>Correo de aceptación, contrato, pólizas y cuenta de cobro del anticipo.</p></div>
+      <div class="st2" style="transition-delay:.25s"><span class="n2">3</span><b>Bienvenida y arranque</b><p>Carta con los contactos del proyecto y reunión de expectativas y sistema estructural.</p></div>
+      <div class="st2 pain" style="transition-delay:.35s"><span class="n2">4</span><b>Diseño y digitación</b><p>Modelo, memoria, planos y consultas de obra con versiones de arquitectura que cambian.</p><span class="dolor">Punto crítico</span></div>
+      <div class="st2" style="transition-delay:.45s"><span class="n2">5</span><b>Entrega y facturación</b><p>Acta de entrega y facturación del proyecto.</p></div>
+    </div>
+    <div class="pains">
+      <div><b>Correos al destinatario equivocado</b><span>El cliente escribe a quien conoce, no a quien lleva el proyecto.</span><em>→ Agente de radicación de correos</em></div>
+      <div><b>Versión arquitectónica desactualizada</b><span>Se diseña con la versión vieja y se pierde el trabajo.</span><em>→ Agente de control de versiones · Prueba 2</em></div>
+      <div><b>El conocimiento vive en una sola cabeza</b><span>El equipo depende del director para decidir.</span><em>→ Base de conocimiento del director</em></div>
+      <div><b>"Yo no dije eso"</b><span>Lo acordado con el cliente no queda escrito.</span><em>→ Agente de actas de reunión</em></div>
+      <div><b>Archivo ordenado por años</b><span>Las experiencias se piden por logros y por producto.</span><em>→ Agente de archivo por logros</em></div>
+      <div><b>Propuestas que toman días</b><span>Alcance, tarifa y cronograma armados a mano.</span><em>→ Agente comercial · Prueba 1</em></div>
+    </div>
+    <p class="src">Fuente: reunión IAM™ con EESE Ingeniería, 1 de diciembre de 2026. El mapa se valida paso a paso en las sesiones de diagnóstico.</p>
+  </div>
+  <span class="pageno"></span>
+</section>
+
+<section class="slide reveal">
+  <div class="bar"><h2>6 agentes priorizados para EESE</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2027</span></div>
+  <div class="body">
+    <p class="callout">Las 3 áreas trabajan con mentoría ilimitada. Estos son los <b>agentes de mayor impacto</b> que se construyen sobre la operación real de EESE, con su nivel de autonomía.</p>
+    <div class="tracks">
+      <div class="track"><span class="no">1</span><img src="{{GLOBITO}}" alt=""><div><h3>Propuestas a constructoras</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 1</span></div></div><p>Arma alcance, tarifa por m² y cronograma, hace seguimiento y deja la propuesta lista para el director.</p></div>
+      <div class="track"><span class="no">2</span><img src="{{GLOBITO}}" alt=""><div><h3>Proyectos y revisión NSR-10</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 2</span></div></div><p>Controla versiones de arquitectura, aplica la lista de chequeo NSR-10 y alerta los planos afectados.</p></div>
+      <div class="track"><span class="no">3</span><img src="{{GLOBITO}}" alt=""><div><h3>Patología y vulnerabilidad</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Prueba de concepto 3</span></div></div><p>Convierte notas, fotos y mediciones de campo en el borrador del informe, para revisión y firma.</p></div>
+      <div class="track"><span class="no">4</span><img src="{{GLOBITO}}" alt=""><div><h3>Actas de reunión con clientes</h3><div class="pills"><span class="pill d">N1</span><span class="pill">Administrativa</span></div></div><p>Con aviso a los asistentes, transcribe y envía el acta con compromisos y fechas al cerrar la reunión.</p></div>
+      <div class="track"><span class="no">5</span><img src="{{GLOBITO}}" alt=""><div><h3>Correo y radicación de proyectos</h3><div class="pills"><span class="pill d">N2</span><span class="pill">Administrativa</span></div></div><p>Lee los correos, los asigna al proyecto y al responsable, y responde en el idioma del cliente.</p></div>
+      <div class="track"><span class="no">6</span><img src="{{GLOBITO}}" alt=""><div><h3>Archivo por logros y base de conocimiento</h3><div class="pills"><span class="pill d">N1</span><span class="pill">Gestión documental</span></div></div><p>Clasifica el archivo histórico por producto y logro, y documenta el criterio técnico del director.</p></div>
+    </div>
+  </div>
+  <span class="pageno"></span>
+</section>
+
+<section class="slide reveal">
+  <div class="bar"><h2>3 pruebas de concepto en vivo · agentes trabajando para EESE</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2027</span></div>
+  <div class="body">
+    <div class="tabs" role="tablist" aria-label="Pruebas de concepto" id="poctabs"></div>
+    <div id="pocpanels"></div>
+    <p class="src">Datos simulados con la estructura típica de una firma de ingeniería estructural. Clientes, proyectos, nombres y cifras son ficticios. La IA propone y el ingeniero revisa y firma. Los tiempos de antes y después se miden con la línea base de enero.</p>
+  </div>
+  <span class="pageno"></span>
+</section>
+
+<section class="slide reveal">
+  <div class="bar"><h2>Plan de gobernanza de la IA: desde el día 1, por capas</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2027</span></div>
+  <div class="body">
+    <p class="callout">La gobernanza no espera al final: <b>arranca la primera semana y crece al ritmo de la adopción</b>. Cada agente tiene un dueño, unas reglas y un nivel de autonomía aprobado por la dirección.</p>
+    <div class="levels">
+      <div class="l1"><b>N1</b><h3>Asiste</h3><p>Prepara borradores, resúmenes y actas. La persona revisa todo antes de usarlo.</p></div>
+      <div class="l2"><b>N2</b><h3>Propone</h3><p>Ejecuta el flujo completo y deja la propuesta lista. Una persona aprueba antes de que salga.</p></div>
+      <div class="l3"><b>N3</b><h3>Ejecuta</h3><p>Actúa solo en tareas de bajo riesgo con revisión por muestreo. Solo después del piloto.</p></div>
+    </div>
+    <div class="cards c4">
+      <div class="card"><h3>Capa 0 · Semana 1</h3><p><b>Semáforo de datos</b>: qué información se usa libre, cuál solo en la herramienta empresarial y cuál nunca.</p></div>
+      <div class="card"><h3>Capa 1 · Semanas 1 y 2</h3><p><b>Acceso controlado</b>: inventario de las IA en uso y paso a cuentas empresariales.</p></div>
+      <div class="card"><h3>Capa 2 · Semanas 2 a 6</h3><p><b>Registro de agentes</b>: dueño, datos, nivel de autonomía y punto de aprobación humana.</p></div>
+      <div class="card"><h3>Capa 3 · Semanas 4 a 9</h3><p><b>Medición y comité</b>: tablero IAE™, alertas de uso y revisión mensual con la dirección.</p></div>
+    </div>
+    <p class="alert">⭕ Toda decisión técnica, financiera o legal la firma una persona. La IA no reemplaza el criterio estructural.</p>
+    <p class="src">Marcos de referencia: ISO/IEC 42001:2023, NIST AI RMF 1.0 (2023), CONPES 4144 de 2025 y Ley 1581 de 2012. IAM™ adapta su lógica a EESE; no es una certificación.</p>
+  </div>
+  <span class="pageno"></span>
+</section>
+
+<section class="slide reveal anim">
+  <div class="bar"><h2>Cronograma 2 meses · Mapa de calor por actividad</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2027</span></div>
+  <div class="body">
+    <div class="legend"><span><i class="v0"></i>Sin actividad</span><span><i class="v1"></i>Baja</span><span><i class="v2"></i>Media</span><span><i class="v3"></i>Alta</span><span><i class="v4"></i>Pico / cierre</span><span><i class="vg"></i>Opcional, cortesía</span></div>
+    <div class="scroll">
+      <table class="heat" id="crono"><thead><tr><th style="text-align:left;padding-left:10px">Actividad</th></tr></thead><tbody></tbody>
+      <tfoot><tr><td></td><td colspan="2" class="ph3">DICIEMBRE · CORTESÍA, NO CUENTA EN EL PLAZO</td><td colspan="9" class="ph2">2 MESES OFICIALES · 16 DE ENERO AL 16 DE MARZO DE 2027</td><td class="ph1">CIERRE FASE 1</td></tr></tfoot></table>
+    </div>
+    <p class="src">Columnas = semana que inicia ese lunes. En diciembre se hace el kickoff y se trabaja con la dirección; las sesiones quedan abiertas para quien quiera adelantar, sin contar en el plazo. El conteo oficial de 2 meses va del 16 de enero al 16 de marzo. Del 17 al 31 de marzo, estabilización de procesos sin costo y cierre de la fase 1.</p>
+  </div>
+  <span class="pageno"></span>
+</section>
+
+<section class="slide dark reveal" id="bolsa">
+  <div class="bar" style="background:#000"><h2>Tablero IAE™ EESE · en vivo</h2><span class="tag"><img src="{{GLOBITO}}" alt="">Ejemplo con datos simulados</span></div>
+  <div class="ticker" aria-hidden="true"><div class="tk" id="tk"></div></div>
+  <div class="body">
+    <div class="wall">
+      <div class="idx">
+        <span class="lab">ÍNDICE IAE™ EESE</span>
+        <div class="idxv"><span id="iv">0,0</span><span class="chg" id="ic">▲ 0,0</span></div>
+        <p class="src">Semana 8 de 8 · 0 a 100 · actualización semanal</p>
+        <svg viewBox="0 0 640 260" class="chart" role="img" aria-label="Evolución simulada del índice IAE de 24 a 67 puntos en 8 semanas">
+          <defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C00000" stop-opacity=".55"/><stop offset="1" stop-color="#C00000" stop-opacity="0"/></linearGradient></defs>
+          <g id="grid"></g><path id="area" fill="url(#ga)"></path><path id="line" fill="none" stroke="#FF3B3B" stroke-width="3" stroke-linejoin="round"></path><circle id="dot" r="6" fill="#fff" stroke="#FF3B3B" stroke-width="3"></circle>
+        </svg>
+      </div>
+      <div class="bars3">
+        <span class="lab">IAE™ POR ÁREA</span>
+        <div class="b3wrap" id="b3"></div>
+        <div class="sem"><span><i style="background:#1E9E4A"></i>70 a 100 instalada</span><span><i style="background:#E5A800"></i>40 a 70 adoptando</span><span><i style="background:#E02020"></i>0 a 40 arrancando</span></div>
+      </div>
+    </div>
+  </div>
+  <span class="pageno"></span>
+</section>
+
+<section class="slide reveal anim">
+  <div class="bar"><h2>Semaforización por macroprocesos · vista de la gerencia</h2><span class="tag"><img src="{{GLOBITO}}" alt="">Ejemplo con datos simulados</span></div>
+  <div class="body">
+    <div class="scroll"><table class="tbl mp" style="min-width:860px">
+      <thead><tr><th>Macroproceso</th><th>Procesos</th><th style="width:220px">Procesos habilitados con IA</th><th>Horas/sem recuperadas</th><th>IAE™</th><th>Tendencia</th><th>Estado</th></tr></thead>
+      <tbody id="mpb"></tbody>
+    </table></div>
+    <p class="alert">⭕ La gerencia ve en una sola pantalla qué proceso avanza, cuál se estanca y dónde decidir.</p>
+  </div>
+  <span class="pageno"></span>
+</section>
+
+<section class="slide reveal">
+  <div class="bar"><h2>Caso documentado: IAM™ Intelligence en Comfacesar 2026</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2026</span></div>
+  <div class="body">
+    <div class="cards c4">
+      <div class="card k"><span class="big" data-count="18">18</span><p><b>áreas</b> intervenidas</p></div>
+      <div class="card k"><span class="big" data-count="51">51</span><p><b>colaboradores</b> en el programa</p></div>
+      <div class="card k"><span class="big">≈<span data-count="256">256</span></span><p><b>horas por semana</b> recuperadas frente a la línea base</p></div>
+      <div class="card k"><span class="big">≈<span data-count="5">5</span></span><p><b>horas por semana</b> por persona</p></div>
+    </div>
+    <div class="scroll"><table class="tbl" style="min-width:640px">
+      <thead><tr><th>Indicador</th><th>Resultado</th><th>Cálculo</th></tr></thead>
+      <tbody>
+        <tr><td>Horas recuperadas por semana</td><td><b style="color:var(--red)">≈ 256 h</b></td><td>255,5 h medidas frente a la línea base, redondeado</td></tr>
+        <tr><td>Horas por persona a la semana</td><td><b>≈ 5 h</b></td><td>255,5 h ÷ 51 colaboradores = 5,0 h</td></tr>
+        <tr><td>Agentes creados por los equipos</td><td colspan="2">marIA · Requi · Harvey S IA · sofIA · afilIA · Agente INFRA · Matías · matIA · mIA Reports</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Fuente: medición IAM™ Intelligence Comfacesar 2026, horas recuperadas por semana frente a la línea base.</p>
+  </div>
+  <span class="pageno"></span>
+</section>
+
+<section class="slide dark reveal">
+  <div style="padding:26px 28px 6px"><h2 style="font-family:var(--display);font-weight:700;font-size:clamp(36px,4.4vw,54px)">La Inversión</h2><p style="color:#CFCFCF;margin-top:4px">IAM Intelligence™ · EESE Ingeniería · kickoff en diciembre de 2026 · 16 de enero al 16 de marzo de 2027</p></div>
+  <div class="inv">
+    <div class="pbox">
+      <span class="lab">PROGRAMA IAM INTELLIGENCE™</span>
+      <span class="v">$33.800.000</span>
+      <p>COP + IVA</p>
+      <p>Incluye: sesiones individuales ilimitadas (≈110 estimadas, 10 por persona en promedio) · 3 sesiones por área · sesiones de dirección · plan de gobernanza por capas · 3 pruebas de concepto · 6 agentes priorizados · base de conocimiento del director · tablero IAE™ en vivo · informe final.</p>
+      <p>Incluye sin costo: kickoff y sesiones con la dirección en diciembre, y estabilización del 17 al 31 de marzo para el cierre de la fase 1.</p>
+    </div>
+    <div class="why">
+      <span class="lab">¿POR QUÉ VALE ESTA INVERSIÓN?</span>
+      <ul>
+        <li><span><b>Sesiones individuales ilimitadas</b>: con ≈110 estimadas, el programa completo sale a ≈$307.273 por sesión ($33.800.000 ÷ 110).</span></li>
+        <li><span><b>11 participantes</b> en 3 áreas, cada uno con su propio agente o tablero construido sobre su trabajo real.</span></li>
+        <li><span>El valor no es proporcional al número de personas: incluye un componente fijo de dirección, gobernanza, metodología y medición.</span></li>
+        <li><span>El criterio técnico de 30 años queda documentado y disponible para el equipo.</span></li>
+        <li><span>Al cierre, los agentes, el plan de gobernanza y la biblioteca de instrucciones quedan en EESE.</span></li>
+      </ul>
+    </div>
+  </div>
+  <p class="roi"><b>Retorno estimado:</b> 11 personas × 2,5 h recuperadas por semana (la mitad de las ≈5 h por persona medidas en Comfacesar) × 44 semanas = <b>1.210 horas al año</b>, cerca de 151 jornadas de 8 horas. <span style="opacity:.9">Supuesto de IAM™; el valor en pesos se calcula con el costo hora real que defina EESE.</span></p>
+  <p class="src" style="padding:12px 28px 20px">Todos los valores + IVA. <b style="color:#fff">Vigencia de la propuesta: hasta el 31 de diciembre de 2026.</b></p>
+  <span class="pageno"></span>
+</section>
+
+<section class="slide reveal anim" id="valor">
+  <div class="bar"><h2>De dónde sale el valor: del total a la sesión</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2027</span></div>
+  <div class="body">
+    <p class="callout">El valor no es proporcional al número de personas. Tiene un <b>componente fijo IAM™</b>, que se instala igual con 8 que con 11 personas, y un <b>componente variable por persona</b>, con sesiones individuales ilimitadas.</p>
+    <div class="cards c2" style="align-items:start">
+      <div class="casc">
+        <div class="row2 top" style="transition-delay:.05s"><b>Inversión total<small>Programa completo, 2 meses</small></b><span class="v">$33.800.000</span></div>
+        <div class="row2" style="transition-delay:.15s"><b>Componente fijo IAM™<small>Dirección, metodología DIAL-3R™, gobernanza, tableros y medición</small></b><span class="v">$16.900.000</span></div>
+        <div class="row2" style="transition-delay:.25s"><b>Componente variable<small>11 personas × $1.536.364</small></b><span class="v">$16.900.000</span></div>
+        <div class="row2 red" style="transition-delay:.35s"><b>Por persona<small>Variable del programa completo</small></b><span class="v">$1.536.364</span></div>
+        <div class="row2 red" style="transition-delay:.45s"><b>Por sesión individual<small>$33.800.000 ÷ 110 sesiones estimadas</small></b><span class="v">≈ $307.273</span></div>
+      </div>
+      <div class="card"><h3>Componente fijo IAM™</h3><p style="font:700 28px var(--display);color:var(--red)">$16.900.000</p><p>• Dirección del programa y mentoría de Sandra Curvelo</p><p>• Plan de gobernanza por capas y registro de agentes</p><p>• Metodología DIAL-3R™, tablero IAE™ en vivo y semaforización</p><p>• Pruebas de concepto, gerencia del proyecto e informe final</p><p style="margin-top:8px"><b>Componente variable:</b> sesiones individuales ilimitadas, diagnóstico, línea base y seguimiento IAE™ de cada persona.</p></div>
+    </div>
+    <p class="alert">⭕ Con 10 sesiones promedio por persona, cada sesión del programa completo sale a ≈ $307.273. Entre más use el equipo el calendario abierto, menor el valor por sesión.</p>
+  </div>
+  <span class="pageno"></span>
+</section>
+
+<section class="slide reveal" id="negociacion">
+  <div class="bar"><h2>Jugar con las cifras: se negocia la caja, no el precio</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2027</span></div>
+  <div class="body">
+    <p class="callout">El componente fijo IAM™ no se mueve. Lo que sí se puede ajustar es <b>cuántas personas entran</b>, <b>cuánto se paga de anticipo</b> y <b>la modalidad de facturación</b>.</p>
+    <div class="sim">
+      <div class="ctl">
+        <span class="lab">PERSONAS</span>
+        <div class="pm"><button type="button" id="s_min" aria-label="Una persona menos">−</button><span class="num" id="s_n">11</span><button type="button" id="s_plus" aria-label="Una persona más">+</button></div>
+        <span class="lab">ANTICIPO</span>
+        <div class="pm"><button type="button" id="a_min" aria-label="Menos anticipo">−</button><span class="num" id="a_n">50%</span><button type="button" id="a_plus" aria-label="Más anticipo">+</button></div>
+        <span class="lab">MODALIDAD</span>
+        <div class="pm" style="flex-wrap:wrap"><button type="button" class="reset" id="m_iva" aria-pressed="true">Valor + IVA</button><button type="button" class="reset" id="m_dir" aria-pressed="false">Directa · anticipo en diciembre</button></div>
+        <button type="button" class="reset" id="s_reset" style="background:var(--red);color:#fff">Volver a la propuesta</button>
+      </div>
+      <div>
+        <div class="scroll"><table class="tbl" style="min-width:560px">
+          <thead><tr><th>Concepto</th><th>Valor</th><th>Nota</th></tr></thead>
+          <tbody>
+            <tr><td>Componente fijo IAM™</td><td><b>$16.900.000</b></td><td>No baja aunque salgan personas</td></tr>
+            <tr><td>Componente variable</td><td><b id="s_var">$16.900.000</b></td><td id="s_varc">11 personas × $1.536.364</td></tr>
+            <tr><td><b>Valor del programa</b></td><td><b id="s_tot" style="color:var(--red)">$33.800.000</b></td><td id="s_ivan">+ IVA</td></tr>
+            <tr><td>Anticipo</td><td><b id="s_ant">$16.900.000</b></td><td id="s_antn">A la firma, diciembre de 2026</td></tr>
+            <tr><td>Saldo</td><td><b id="s_sal">$16.900.000</b></td><td>A los 45 días del inicio oficial, 2 de marzo de 2027, con Acta de Avance</td></tr>
+            <tr><td>Por sesión</td><td><b id="s_ses">≈ $307.273</b></td><td id="s_sesc">$33.800.000 ÷ 110 sesiones estimadas</td></tr>
+          </tbody>
+        </table></div>
+        <p class="note2" id="s_note" aria-live="polite"></p>
+      </div>
+    </div>
+    <p class="alert">⭕ Mínimo del programa: 8 participantes. El precio se mantiene; lo que se negocia es el flujo de caja.</p>
+  </div>
+  <span class="pageno"></span>
+</section>
+
+<section class="slide reveal">
+  <div class="bar"><h2>Forma de pago</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · EESE 2027</span></div>
+  <div class="body" style="background:#F4F4F5;justify-content:center">
+    <div class="pago">
+      <h3>Forma de Pago</h3>
+      <p>El valor total del contrato se pagará en <b>dos desembolsos</b>: <b>el 50%</b> como anticipo, a la firma del contrato y del acta de inicio del proyecto, y <b>el 50% restante a los cuarenta y cinco (45) días</b> del inicio oficial del proyecto, el 16 de enero de 2027, previa suscripción de un Acta de Avance firmada a satisfacción por el sponsor del proyecto designado por EESE Ingeniería.</p>
+      <p><b>Por qué esta forma de pago.</b> IAM™ Intelligence es un programa de mentoría con alcances cuantitativos y cualitativos, no un proyecto de entregable único al cierre. El mayor esfuerzo se concentra en las primeras semanas: diagnóstico individual, línea base, gobernanza de la semana 1 y configuración de cada área. Por eso el avance se valida con la firma del sponsor sobre lo que se va logrando.</p>
+      <p>El Acta de Avance deberá ser suscrita dentro de los cinco (5) días hábiles anteriores al vencimiento del plazo. Vencido dicho plazo sin observaciones escritas, el pago se entenderá exigible en los términos acordados.</p>
+    </div>
+    <div class="paygrid">
+      <div class="card k"><span class="big" style="font-size:44px">50%</span><p>Anticipo, firma del contrato y acta de inicio (diciembre de 2026): <b>$16.900.000 + IVA</b></p></div>
+      <div class="card k"><span class="big" style="font-size:44px">50%</span><p>A los 45 días del inicio oficial (2 de marzo de 2027), con Acta de Avance firmada por el sponsor: <b>$16.900.000 + IVA</b></p></div>
+    </div>
+  </div>
+  <span class="pageno"></span>
+</section>
+
+<section class="slide dark reveal">
+  <div class="close">
+    <div>
+      <div class="logo-row"><img class="glob" src="{{GLOBITO}}" alt="Globito IAM™"><span class="wm" style="font-size:clamp(56px,7vw,88px)">IAM<sup>™</sup></span></div>
+      <p style="color:#CFCFCF;margin-top:6px">Influence, AI &amp; Monetization</p>
+      <div class="auth">
+        <div><b>1.500+</b><span>profesionales mentoreados</span></div>
+        <div><b>40+</b><span>empresas</span></div>
+        <div><b>8</b><span>países LATAM</span></div>
+      </div>
+      <div class="progs">
+        <span class="lab">CLIENTES IAM™</span>
+        <span>→ Comfacesar · IAM™ Intelligence e IAM™ Ambassadors, 2026</span>
+        <span>→ Drummond · Grupo Bimbo · Bavaria · Grupo Abstract</span>
+      </div>
+    </div>
+    <div class="steps">
+      <h2>¿Qué sigue?</h2>
+      <div class="step"><span class="n">01</span><div><b>Confirmar participantes</b><p>Nombres y cargos de las 11 personas en las 3 áreas.</p></div></div>
+      <div class="step"><span class="n">02</span><div><b>Firma del contrato y anticipo</b><p>50% de anticipo para reservar las fechas y preparar el diagnóstico.</p></div></div>
+      <div class="step"><span class="n">03</span><div><b>Kickoff en diciembre y arranque oficial el 16 de enero</b><p>Sensibilización del equipo, sesiones con la dirección y agenda de las 11 sesiones de diagnóstico.</p></div></div>
+    </div>
+  </div>
+  <div class="foot"><img src="{{GLOBITO}}" alt="">Propuesta vigente hasta el 31 de diciembre de 2026 · Sandra Curvelo · Founder &amp; CSO, IAM™ · linkedin.com/in/sandra-curvelo-iam · iamlatam.co</div>
+  <span class="pageno" style="color:#fff"></span>
+</section>
+
+</main>
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.slide').forEach(function(s,i){ var n=s.querySelector('.pageno'); if(n) n.textContent=i+1; });
+  var G='<span class="st g"><i></i>', Y='<span class="st y"><i></i>', R='<span class="st r"><i></i>', E='</span>';
+
+  /* ===== Pruebas de concepto en vivo: agentes trabajando (datos simulados) ===== */
+  var Q='<span class="st y"><i></i>En cola</span>', P='<span class="st p"><i></i>Procesando…</span>';
+  var LIVE=[
+   {t:'Propuestas a constructoras', ag:'Agente comercial', ba:'Antes: 1 a 2 días armando cada propuesta · Con el agente: borrador en 1 hora para revisión del director',
+    k:[['Propuestas en curso',9,0,''],['Valor cotizado','$ 612 M',0,''],['Seguimientos enviados hoy',4,1,'']],
+    th:['Cliente','Proyecto','Área','Servicio','Etapa','Resultado del agente'],
+    rows:[['Constructora A','Torre residencial de 18 pisos','24.000 m²','Diseño estructural','Solicitud nueva',G+'Propuesta lista'+E,'Constructora A: propuesta armada con alcance, tarifa por m² y cronograma; lista para revisión del director',1],
+          ['Promotora B','Centro comercial de 3 niveles','11.500 m²','Diseño y materiales','Enviada hace 12 días',Y+'Seguimiento enviado'+E,'Promotora B lleva 12 días sin responder: seguimiento enviado con la ficha de un proyecto comercial similar',0],
+          ['Industrial C','Nave con luces de 30 m','8.000 m²','Revisión de diseño de terceros','Ajuste de alcance',Y+'Alcance recalculado'+E,'Industrial C pidió incluir fundaciones: alcance y valor recalculados, esperan aprobación',1],
+          ['Conjunto D','Edificio de 1985','6.200 m²','Estudio de vulnerabilidad','Solicitud nueva',G+'Propuesta lista'+E,'Conjunto D: propuesta de estudio de vulnerabilidad sísmica con visita de inspección incluida',0],
+          ['Constructora E','Conjunto de 6 torres','40.000 m²','Diseño estructural','Aceptada',G+'Arranque agendado'+E,'Constructora E aceptó: lista de insumos de arquitectura enviada y reunión de arranque agendada',0]],
+    viz:'none'},
+   {t:'Proyectos y revisión NSR-10', ag:'Agente de proyectos', ba:'Antes: medio día a la semana consolidando avances, versiones y cambios · Con el agente: tablero al día y lista de chequeo en minutos',
+    k:[['Proyectos activos',12,0,''],['Planos revisados hoy',46,6,''],['Cambios de arquitectura detectados',3,1,'']],
+    th:['Proyecto','Etapa','Entregable','Versión','Compromiso','Resultado del agente'],
+    rows:[['Torre 1 · 18 pisos','Modelo estructural','Memoria de cálculo','v3','12 de dic.',G+'Chequeo NSR-10 completo'+E,'Torre 1: lista de chequeo NSR-10 aplicada a la memoria v3, sin pendientes; lista para firma del ingeniero',0],
+          ['Conjunto 2 · 6 torres','Planos','Planos de despiece','v2','9 de dic.',R+'Cambio de arquitectura'+E,'Conjunto 2: arquitectura cambió las luces del eje C en su versión 5; impacta 14 planos, alerta al ingeniero',1],
+          ['Centro comercial 3','Revisión de terceros','Informe de revisión','v1','15 de dic.',Y+'Observaciones listas'+E,'Centro comercial 3: 7 observaciones al diseño de terceros redactadas para revisión y firma',1],
+          ['Nave 4 · industrial','Obra','Consulta de obra','—','Hoy',G+'Respuesta en borrador'+E,'Nave 4: consulta de obra sobre anclajes respondida en borrador, con referencia al plano E-104',0]],
+    viz:'lanes'},
+   {t:'Patología y vulnerabilidad', ag:'Agente de inspección', ba:'Antes: 2 a 3 días pasando notas y fotos de campo al informe · Con el agente: borrador el mismo día, revisado y firmado por el ingeniero',
+    k:[['Hallazgos clasificados',64,3,''],['Elementos inspeccionados','38 de 42',0,''],['Alertas críticas',1,0,'']],
+    th:['Elemento','Ubicación','Hallazgo de campo','Medición','Referencia','Resultado del agente'],
+    rows:[['Columna C-12','Sótano 1','Fisura diagonal','0,8 mm','NSR-10 · Título C',R+'Crítico · revisión urgente'+E,'Columna C-12: fisura diagonal de 0,8 mm clasificada como crítica; sugiere apuntalamiento temporal, decide el ingeniero',1],
+          ['Viga V-204','Piso 2','Acero expuesto con corrosión','Pérdida de sección por medir','NSR-10 · Título C',Y+'Reparación propuesta'+E,'Viga V-204: corrosión con acero expuesto; propuesta de reparación y ensayo de pérdida de sección',0],
+          ['Losa L-3','Cubierta','Humedad y eflorescencias','≈ 18 m²','Mantenimiento',Y+'Seguimiento'+E,'Losa L-3: humedad en cubierta; recomendación de impermeabilización y monitoreo',0],
+          ['Muro M-7','Fachada','Sin daño visible','—','—',G+'Conforme'+E,'Muro M-7 conforme; registro fotográfico enlazado al informe',0]],
+    viz:'gauges'}
+  ];
+  var tabs=document.getElementById('poctabs'), pans=document.getElementById('pocpanels'), runners=[];
+  function now(){ var d=new Date(); return ('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)+':'+('0'+d.getSeconds()).slice(-2); }
+  LIVE.forEach(function(p,i){
+    var b=document.createElement('button'); b.type='button'; b.setAttribute('role','tab'); b.id='pt'+i; b.setAttribute('aria-controls','pp'+i); b.setAttribute('aria-selected',i===0?'true':'false'); b.textContent=(i+1)+'. '+p.t; tabs.appendChild(b);
+    var d=document.createElement('div'); d.className='ppanel lp'; d.id='pp'+i; d.setAttribute('role','tabpanel'); d.setAttribute('aria-labelledby','pt'+i); if(i) d.hidden=true;
+    var h='<div class="lphead"><span><span class="dotlive"></span> AGENTE EN EJECUCIÓN · <b>'+p.ag+'</b></span><span style="display:flex;gap:8px;align-items:center"><button type="button" class="lpause" aria-pressed="false">⏸ Pausar</button><span class="out">DATOS SIMULADOS</span></span></div><div class="lpk">';
+    p.k.forEach(function(k,j){ h+='<div><span class="v" id="k'+i+'_'+j+'">'+(typeof k[1]==='number'?k[1].toLocaleString('es-CO'):k[1])+'</span><span class="l">'+k[0]+'</span></div>'; });
+    h+='</div>';
+    if(p.viz==='lanes'){ h+='<div class="lanes">'; [['Memoria v3','Firma · Torre 1','Torre 1'],['Arquitectura v5','Planos · Conjunto 2','Conjunto 2'],['Diseño de terceros','Informe · C. comercial 3','C. comercial 3'],['Consulta de obra','Respuesta · Nave 4','Nave 4']].forEach(function(l,j){ h+='<div class="lane"><span class="from">'+l[0]+'</span><div class="road"><span class="truck" id="tr'+j+'">📐 '+l[2]+'</span></div><span class="to">'+l[1]+' · <b id="eta'+j+'">--</b></span></div>'; }); h+='</div>'; }
+    if(p.viz==='gauges'){ h+='<div class="gauges">'; [['Inspección completada',90],['Hallazgos con foto y medida',96],['Informe redactado',75]].forEach(function(g,j){ h+='<div class="gauge"><div class="ring" id="g'+j+'" data-v="'+g[1]+'"><span>'+''+g[1]+'%</span></div><small>'+g[0]+'</small></div>'; }); h+='</div>'; }
+    h+='<div class="lpgrid"><div class="scroll"><table class="tbl" style="min-width:640px"><thead><tr>'+p.th.map(function(x){return '<th>'+x+'</th>';}).join('')+'</tr></thead><tbody>';
+    p.rows.forEach(function(r,j){ h+='<tr id="r'+i+'_'+j+'">'+r.slice(0,5).map(function(c){return '<td>'+c+'</td>';}).join('')+'<td class="res">'+Q+'</td></tr>'; });
+    h+='</tbody></table></div><div class="lplog"><span class="lab">BITÁCORA DEL AGENTE</span><div class="log" id="log'+i+'"></div></div></div><p class="ba">'+p.ba+' (simulado)</p>';
+    d.innerHTML=h; pans.appendChild(d);
+    var st={i:i,j:0,busy:false};
+    function bump(){ p.k.forEach(function(k,jj){ if(typeof k[1]==='number' && k[2]){ k[1]+=k[2]; var el=document.getElementById('k'+i+'_'+jj); el.textContent=k[1].toLocaleString('es-CO'); el.classList.add('flash'); setTimeout(function(){el.classList.remove('flash');},600);} }); }
+    function log(txt,n2){ var L=document.getElementById('log'+i), e=document.createElement('div'); e.className='ev'+(n2?' n2':'');
+      e.innerHTML='<time>'+now()+'</time><span>'+txt+'</span>'+(n2?'<button type="button">Aprobar</button>':''); var bt=e.querySelector('button'); if(bt) bt.onclick=function(){ bt.textContent='Aprobado ✓'; bt.disabled=true; bt.className='done'; };
+      L.insertBefore(e,L.firstChild); while(L.children.length>7) L.removeChild(L.lastChild); }
+    st.step=function(){
+      if(st.j>=p.rows.length){ st.wait=(st.wait||0)+1; if(st.wait<3) return; st.wait=0; st.j=0; p.rows.forEach(function(r,j){ var row=document.getElementById('r'+i+'_'+j); row.className=''; row.querySelector('.res').innerHTML=Q; }); return; }
+      var r=p.rows[st.j], row=document.getElementById('r'+i+'_'+st.j); row.className='proc'; row.querySelector('.res').innerHTML=P; var jj=st.j; st.j++;
+      setTimeout(function(){ row.className='ok'; row.querySelector('.res').innerHTML=r[5]; log(r[6],r[7]); bump(); },2200);
+    };
+    st.final=function(){ p.rows.forEach(function(r,j){ document.getElementById('r'+i+'_'+j).querySelector('.res').innerHTML=r[5]; log(r[6],r[7]); }); };
+    runners.push(st);
+    b.addEventListener('click',function(){ tabs.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-selected','false')}); pans.querySelectorAll('.ppanel').forEach(function(x){x.hidden=true}); b.setAttribute('aria-selected','true'); d.hidden=false; active=i; });
+  });
+  var active=0, paused=false;
+  document.querySelectorAll('.lpause').forEach(function(btn){ btn.addEventListener('click',function(){ paused=!paused; document.querySelectorAll('.lpause').forEach(function(x){ x.textContent=paused?'▶ Reanudar':'⏸ Pausar'; x.setAttribute('aria-pressed',paused?'true':'false'); }); }); });
+  if(reduce){ runners.forEach(function(r){ r.final(); }); document.querySelectorAll('.ring').forEach(function(g){ g.style.setProperty('--p',g.dataset.v); }); }
+  else {
+    setInterval(function(){ if(!paused) runners[active].step(); },7000);
+    runners.forEach(function(r){ r.step(); });
+    setTimeout(function(){ document.querySelectorAll('.ring').forEach(function(g){ g.style.setProperty('--p',g.dataset.v); }); },400);
+    var eta=[18,34,12,46];
+    function trucks(){ for(var j=0;j<4;j++){ var tr=document.getElementById('tr'+j); if(!tr) return; eta[j]=eta[j]<=0?(20+Math.round(Math.random()*30)):eta[j]-1; var pos=Math.max(0,Math.min(100,100-eta[j]*2)); tr.style.left='calc('+pos+'% - '+(pos*0.9)+'px)'; document.getElementById('eta'+j).textContent=eta[j]<=0?'entregado':eta[j]+' h'; } }
+    trucks(); setInterval(trucks,1200);
+  }
+
+
+  /* Cronograma */
+  (function(){
+    var W=[['14 dic','Kickoff'],['21 dic a 15 ene','Vacaciones equipo'],['18 ene','Sem 1'],['25 ene','Sem 2'],['1 feb','Sem 3'],['8 feb','Sem 4'],['15 feb','Sem 5'],['22 feb','Sem 6'],['1 mar','Sem 7'],['8 mar','Sem 8'],['15 mar','Sem 9 · cierre'],['17 a 31 mar','Estabilización']];
+    var A=[
+      ['Kickoff de sensibilización','Presencial o virtual · todo el equipo',[[4,'Kickoff'],0,0,0,0,0,0,0,0,0,0,0]],
+      ['Configuración y mapeo de procesos','Dashboard de procesos',[[2,'Configuración'],[1,'Director'],[4,'Dashboard'],[3,'Mapeo'],[2,'Mapeo'],0,0,0,0,0,0,0]],
+      ['Sesiones con la dirección','Jaime Arturo · base de conocimiento',[[3,'Director'],[3,'Director'],[2,'Base'],[1,'Base'],0,[1,'Base'],0,0,[1,'Base'],0,0,0]],
+      ['Sesiones abiertas en diciembre','Para quien quiera adelantar',['g','g',0,0,0,0,0,0,0,0,0,0]],
+      ['Diagnóstico individual','1 por persona · 11',[0,0,[3,'6 ses.'],[3,'5 ses.'],0,0,0,0,0,0,0,0]],
+      ['Sesión por área','3 sesiones',[0,0,0,[3,'3 ses.'],0,0,0,0,0,0,0,0]],
+      ['Mentoría individual','Ilimitada · ≈96 estimadas',[0,0,0,[2,'8 ses.'],[4,'14 ses.'],[4,'14 ses.'],[4,'14 ses.'],[4,'14 ses.'],[3,'12 ses.'],[3,'12 ses.'],[2,'8 ses.'],'g']],
+      ['Dirección y comité','Hitos del programa',[0,0,[3,'Acta de inicio'],0,0,[2,'Comité 1'],0,0,[3,'Acta de avance'],0,[4,'Cierre 16 mar'],[3,'Cierre fase 1']]],
+      ['Gobernanza','Por capas',[0,0,[3,'Semáforo'],[2,'Acceso'],[2,'Registro'],0,0,[2,'Comité'],0,0,[3,'Plan'],0]],
+      ['Medición IAE™','Semanal',[0,0,[1,'Línea base'],[1,'IAE'],[1,'IAE'],[2,'IAE'],[2,'IAE'],[2,'IAE'],[2,'IAE'],[2,'IAE'],[4,'IAE final'],'g']]
+    ];
+    var th=document.querySelector('#crono thead tr'); if(!th) return;
+    W.forEach(function(w,i){ var c=document.createElement('th'); if(i<2||i===11) c.className='c'; c.innerHTML=w[0]+'<small>'+w[1]+'</small>'; th.appendChild(c); });
+    var cb=document.querySelector('#crono tbody'), k=0;
+    A.forEach(function(r){
+      var tr=document.createElement('tr'), h='<td class="rl">'+r[0]+'<small>'+r[1]+'</small></td>';
+      r[2].forEach(function(c){ var d='transition-delay:'+(reduce?0:(k++*18))+'ms';
+        if(c==='g') h+='<td class="cl vg" style="'+d+'">Si se requiere</td>';
+        else if(!c) h+='<td class="cl v0" style="'+d+'"></td>';
+        else h+='<td class="cl v'+c[0]+'" style="'+d+'">'+c[1]+'</td>'; });
+      tr.innerHTML=h; cb.appendChild(tr);
+    });
+  })();
+
+  /* Simulador */
+  (function(){
+    var FIX=16900000, PP=16900000/11, SES=10, MIN=8, MAX=15, n=11, ant=50, dir=false;
+    function cop(x){ return '$'+Math.round(x).toLocaleString('es-CO'); }
+    var el=function(id){ return document.getElementById(id); };
+    function upd(){
+      var v=PP*n, t=FIX+v, s=n*SES, a=t*ant/100;
+      el('s_n').textContent=n; el('a_n').textContent=ant+'%';
+      el('s_tot').textContent=cop(t); el('s_var').textContent=cop(v);
+      el('s_varc').textContent=n+' personas × $1.536.364';
+      el('s_ant').textContent=cop(a); el('s_sal').textContent=cop(t-a);
+      el('s_ses').textContent='≈ '+cop(t/s); el('s_sesc').textContent=cop(t)+' ÷ '+s+' sesiones estimadas';
+      el('s_ivan').textContent = dir ? 'Facturación directa, sin IVA' : '+ IVA';
+      el('s_antn').textContent = dir ? 'Pagado en diciembre de 2026, condición de esta modalidad' : 'A la firma, diciembre de 2026';
+      el('m_iva').setAttribute('aria-pressed',!dir); el('m_dir').setAttribute('aria-pressed',dir);
+      el('m_iva').style.background=dir?'#fff':'var(--red)'; el('m_iva').style.color=dir?'var(--ink)':'#fff';
+      el('m_dir').style.background=dir?'var(--red)':'#fff'; el('m_dir').style.color=dir?'#fff':'var(--ink)';
+      el('s_min').disabled=(n<=MIN); el('s_plus').disabled=(n>=MAX);
+      el('a_min').disabled=(ant<=30); el('a_plus').disabled=(ant>=70);
+      var msg=[];
+      if(n===MIN) msg.push('Mínimo del programa: 8 participantes.'); else if(n<11) msg.push('El componente fijo no baja: se instala igual.'); else if(n>11) msg.push('Por encima del alcance propuesto de 11 personas.');
+      if(ant!==50) msg.push('Anticipo del '+ant+'%: cambia la caja del primer pago, no el precio.');
+      if(dir) msg.push('Modalidad directa: el anticipo se paga en diciembre de 2026.');
+      el('s_note').textContent=msg.join(' ');
+    }
+    if(!el('s_n')) return;
+    el('s_min').onclick=function(){ if(n>MIN){n--;upd();} };
+    el('s_plus').onclick=function(){ if(n<MAX){n++;upd();} };
+    el('a_min').onclick=function(){ if(ant>30){ant-=10;upd();} };
+    el('a_plus').onclick=function(){ if(ant<70){ant+=10;upd();} };
+    el('m_iva').onclick=function(){ dir=false; upd(); };
+    el('m_dir').onclick=function(){ dir=true; upd(); };
+    el('s_reset').onclick=function(){ n=11; ant=50; dir=false; upd(); };
+    upd();
+  })();
+
+  var FR=[['Diseño estructural',74,+3.2],['Comercial',71,+2.9],['Gerencia',68,+2.1],['Patología',66,+2.6],['Vulnerabilidad',62,+2.0],['Administración',60,+1.6],['Dibujo y planos',58,+1.2],['Materiales',55,+1.4]];
+  function semc(v){ return v>=70?['#2BD46A','#17853D','#5BE08C','#0F5C2A']:v>=40?['#FFC93A','#C99300','#FFDA70','#8A6400']:['#FF5050','#B00000','#FF8080','#700000']; }
+  function f1(x){ return x.toFixed(1).replace('.',','); }
+  var th=''; FR.forEach(function(f){ th+='<span>'+f[0].toUpperCase()+' '+f1(f[1])+' <b class="'+(f[2]>=0?'up':'dn')+'">'+(f[2]>=0?'▲ +':'▼ ')+f1(f[2])+'</b></span>'; });
+  document.getElementById('tk').innerHTML=th+th;
+  var b3=document.getElementById('b3');
+  FR.forEach(function(f){ var c=semc(f[1]), col=document.createElement('div'); col.className='b3col';
+    col.innerHTML='<span class="v">'+f[1]+'</span><div class="b3" data-h="'+(f[1]*2.2)+'" style="--c1:'+c[0]+';--c2:'+c[1]+';--c3:'+c[2]+';--c4:'+c[3]+'"></div><small>'+f[0]+'</small>'; b3.appendChild(col); });
+  var N=40, pts=[], v=18, seed=5; function rnd(){ seed=(seed*9301+49297)%233280; return seed/233280; }
+  for(var i=0;i<N;i++){ v=24+(66.8-24)*i/(N-1)+(i===N-1?0:(rnd()-0.5)*3); pts.push(v); }
+  var x0=36,y0=14,x1=628,y1=236; function X(i){ return x0+(x1-x0)*i/(N-1); } function Yv(val){ return y1-(y1-y0)*(val-10)/80; }
+  var gh=''; [20,40,60,80].forEach(function(g){ gh+='<line x1="'+x0+'" x2="'+x1+'" y1="'+Yv(g)+'" y2="'+Yv(g)+'" stroke="#2A2A2A"/><text x="4" y="'+(Yv(g)+4)+'">'+g+'</text>'; });
+  for(var s=1;s<=8;s++){ gh+='<text x="'+(X(Math.round((N-1)*s/8))-12)+'" y="254">S'+s+'</text>'; }
+  document.getElementById('grid').innerHTML=gh;
+  var line=document.getElementById('line'), area=document.getElementById('area'), dot=document.getElementById('dot'), iv=document.getElementById('iv'), ic=document.getElementById('ic');
+  function draw(n,last){ var d=''; for(var i=0;i<n;i++){ var val=(i===n-1&&last!=null)?last:pts[i]; d+=(i?'L':'M')+X(i).toFixed(1)+' '+Yv(val).toFixed(1); }
+    line.setAttribute('d',d); area.setAttribute('d',d+'L'+X(n-1).toFixed(1)+' '+y1+'L'+x0+' '+y1+'Z');
+    var lv=(last!=null?last:pts[n-1]); dot.setAttribute('cx',X(n-1)); dot.setAttribute('cy',Yv(lv)); iv.textContent=f1(lv);
+    var ch=lv-pts[Math.max(0,n-6)]; ic.textContent=(ch>=0?'▲ +':'▼ ')+f1(ch); ic.className='chg'+(ch<0?' dn':''); }
+  var started=false;
+  function start(){ if(started) return; started=true; b3.querySelectorAll('.b3').forEach(function(b){ b.style.height=b.getAttribute('data-h')+'px'; });
+    if(reduce){ draw(N); return; } var n=2, t1=setInterval(function(){ draw(n); n++; if(n>N){ clearInterval(t1); setInterval(function(){ draw(N,pts[N-1]+(Math.random()-0.5)*1.2); },1600); } },70); }
+  draw(2);
+  if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting) start(); }); },{threshold:.3}).observe(document.getElementById('bolsa')); } else start();
+
+  var MP=[['TÉCNICOS'],['Análisis y diseño estructural','Ingeniería',8,5,16,74,+3],['Revisión de diseños de terceros','Ingeniería',5,3,8,63,+2],['Patología y rehabilitación','Patología',6,4,11,66,+2],['Estudios de vulnerabilidad','Vulnerabilidad',5,3,7,62,+2],['Dibujo y planos','Dibujo',6,3,9,58,+1],
+          ['COMERCIALES'],['Propuestas y relación con constructoras','Comercial',6,4,10,71,+3],
+          ['DE APOYO'],['Facturación y cartera por proyecto','Administración',5,3,6,60,+1],['Seguimiento de proyectos de la gerencia','Gerencia',4,3,7,68,+2]];
+  var mh=''; MP.forEach(function(m){ if(m.length===1){ mh+='<tr class="grp"><td colspan="7">PROCESOS '+m[0]+'</td></tr>'; return; }
+    var pct=Math.round(m[3]/m[2]*100), st=m[5]>=70?G+'Instalada'+E:m[5]>=40?Y+'Adoptando'+E:R+'Arrancando'+E;
+    mh+='<tr><td><b>'+m[0]+'</b><br><span class="src">'+m[1]+'</span></td><td>'+m[2]+'</td><td><div class="mpbar"><i style="--w:'+pct+'%"></i></div><span class="src">'+m[3]+' de '+m[2]+' · '+pct+'%</span></td><td>'+m[4]+' h</td><td><b>'+m[5]+'</b></td><td class="'+(m[6]>=0?'tr-up':'tr-dn')+'">'+(m[6]>=0?'▲ +':'▼ ')+m[6]+'</td><td>'+st+'</td></tr>'; });
+  document.getElementById('mpb').innerHTML=mh;
+
+  function fmt(n){ return n.toLocaleString('es-CO'); }
+  function count(el){ var to=+el.getAttribute('data-count'); if(reduce){ el.textContent=fmt(to); return; } var t0=null;
+    function st(t){ if(!t0)t0=t; var p=Math.min(1,(t-t0)/1300); el.textContent=fmt(Math.round(to*(1-Math.pow(1-p,3)))); if(p<1) requestAnimationFrame(st); } el.textContent='0'; requestAnimationFrame(st); }
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ var s=e.target; s.classList.add('on'); s.querySelectorAll('[data-count]').forEach(function(c){ if(!c.dataset.done){c.dataset.done=1;count(c);} }); io.unobserve(s);} }); },{threshold:.12}):null;
+  document.querySelectorAll('.reveal').forEach(function(s){ io?io.observe(s):s.classList.add('on'); });
+
+  var slides=[].slice.call(document.querySelectorAll('.slide')), cnt=document.getElementById('count'), prog=document.getElementById('prog');
+  function cur(){ var y=innerHeight*.35, i=0; slides.forEach(function(s,j){ if(s.getBoundingClientRect().top<=y) i=j; }); return i; }
+  function upd(){ cnt.textContent=(cur()+1)+' / '+slides.length; var h=document.documentElement.scrollHeight-innerHeight; prog.style.width=(h>0?scrollY/h*100:0)+'%'; }
+  function go(d){ var i=Math.max(0,Math.min(slides.length-1,cur()+d)); slides[i].scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'}); }
+  document.getElementById('prev').onclick=function(){go(-1)}; document.getElementById('next').onclick=function(){go(1)};
+  document.addEventListener('keydown',function(e){ if(e.target.closest&&e.target.closest('button')) return; if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();go(1)} if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(-1)} });
+  addEventListener('scroll',upd,{passive:true}); addEventListener('resize',upd); upd();
+})();
+</script>
