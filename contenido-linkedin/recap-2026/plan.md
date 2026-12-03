@@ -6,7 +6,7 @@ Formato: vertical 1080x1920, 60 a 90 s, música instrumental emocionante libre d
 - Grupo Logis (terminó contrato en noviembre)
 - Grupo Abstract
 - Escandón Abogados
-- Competitividad territorial (fases 1 y 2): en el video va como "competitividad territorial", SIN nombre de entidad. Se agradece por nombre a Gelca Gutierrez (así lo escribe Sandra, 3 dic), rectora del Área Andina, que orquestó el proyecto y confió en la IA. Falta el link de su perfil de LinkedIn para etiquetarla.
+- Competitividad territorial (fases 1 y 2): en el video va como "competitividad territorial", SIN nombre de entidad. Se agradece por nombre a Gelca Gutiérrez Barranco, rectora del Área Andina, que orquestó el proyecto y confió en la IA.
 - Comfacesar (IAM™ Intelligence y Ambassadors)
 - Klaren's (IAM™ Social)
 - Novasoft (IAM™ Intelligence)
@@ -17,3 +17,12 @@ NO van: Alcaldía de Valledupar (aunque está en la carpeta de cerradas 2026), M
 - Dropbox: /3-Clientes/1.Cerradas/2. IAM Social/2026/ (Comfacesar, Klarens, Novasot) y carpetas de clientes activos.
 - Drive de Giovanni (cierre Comfacesar).
 - Google Fotos: Chrome descarga a Descargas/Recap 2026 (regla 61).
+
+## Música (Pixabay, licencia de uso comercial sin atribución; marcadas "Content ID Registered", aplica a YouTube)
+- Principal: Inspirational Music, NastelBom (2:41) https://pixabay.com/music/epic-classical-inspirational-inspirational-music-623758/
+- Plan B: Uplifting, AtlasAudio (1:59) https://pixabay.com/music/instrumental-uplifting-632764/
+- Descartada: Cinematic Inspirational Epic Music, SigmaMusicArt (2:39)
+Archivos en recap-2026/musica/.
+
+## Etiqueta
+- Gelca Gutiérrez Barranco, 1.er grado: https://www.linkedin.com/in/gelca-guti%C3%A9rrez-barranco-/ (titular: Rectora, Valledupar).
