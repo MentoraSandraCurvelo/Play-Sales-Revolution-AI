@@ -30,6 +30,7 @@ Siempre que una pieza pida comentar una palabra clave, antes de publicarla:
 3. Recordarle a Sandra que comparta la guía con "cualquier persona con el enlace".
 
 ## Publicación
+**PAUSA TOTAL (3 dic 2026):** Meta bloqueó la API de Instagram el 2 dic ("API access blocked", subcódigo 5258005). Sandra ordenó pausar todo mientras ella lo arregla: publicaciones, respuesta a comentarios y radar desactivados. Nada se reactiva sin su orden. Pendiente: portada del carrusel 5 tareas con blazer blanco (foto 4562), en una de las 2 composiciones nuevas (lateral o título arriba).
 **Pausa levantada (29 nov 2026):** Sandra ordenó "Activamos todo otra vez". La pausa del 26 nov ya no aplica; las 11 piezas quedaron reprogramadas del 30 nov al 16 dic.
 **Pausa levantada (23 nov 2026):** Sandra ordenó reactivar las publicaciones en Instagram. La pausa total del 11 nov ya no aplica. Cada pieza sigue necesitando su aprobación y Claude le avisa la fecha y la hora antes de programarla.
 **Revisiones automáticas (23 nov 2026):** la respuesta a comentarios corre 1 vez al día (5:43 p. m.) y el radar de métricas cada 2 semanas (1 y 15 de cada mes, 9:13 a. m.). Nada de seguimiento por horas.
