@@ -32,3 +32,6 @@ Archivos en recap-2026/musica/.
 - Descartar: 0 (flyer), 1, 5 y 47 (pantallazos de historias), 24 (no sale Sandra).
 - Faltan fotos de: Grupo Logis, Grupo Abstract, Klaren's, Novasoft (virtuales). Comfacesar: usar fotos de Giovanni (Dropbox Descargas, DSC087xx) y cuadros del video recap.
 - Propuesta: pantallazo grupal (con permiso) en Klaren's sesión 15 (jue 3 dic 3 p. m.) y Grupo Abstract (vie 4 dic 10 a. m.).
+- Grupo Logis (3 dic): 10 fotos del álbum "Sandra · 2025 · Taller Dic" (20 dic 2025, cierre comercial con la mira puesta en 2026). Usar L0 (grupal) y L6 (selfie). NO usar L5, L8, L9 (pantallas con cifras internas del cliente).
+- Klaren's: no hay pantallazos con cámaras. Sandra toma uno en la sesión 15 (jue 3 dic 3 p. m.). Respaldo: selfies en planta del 9 sept 2025.
+- Novasoft: solo pantallazos con cámaras apagadas: va como tarjeta con nombre y programa.
