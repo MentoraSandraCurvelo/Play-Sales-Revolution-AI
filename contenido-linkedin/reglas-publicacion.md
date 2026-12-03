@@ -357,3 +357,6 @@ Los tableros de las POC (PQRSDF, radar de pliegos, Plan de Desarrollo) son el si
 
 ## 60. Perfiles que parecen agentes de IA (3 dic 2026, Sandra)
 - (Nota: el 3 dic ya se le respondió una vez a Tiago en "Las horas recuperadas"; se deja así.) Tiago Diaz (LeadLinked AI) y perfiles con comentarios genéricos que solo parafrasean el post, a los pocos minutos y en varios posts seguidos: solo "Recomendar". No se responden, no se invitan, no se escriben, no son oportunidad. No se borran sus comentarios. Si algún día escriben algo concreto, se le muestra a Sandra antes de actuar.
+
+## 61. Lo que Claude no alcanza, lo hace Chrome (3 dic 2026, Sandra)
+- Cuando algo esté en Google Fotos, en una web o en cualquier servicio sin conexión directa, Claude NO dice "no puedo": entrega de una vez el prompt 🟢 PEGA EN CHROME para que Chrome lo haga (por ejemplo, descargar a la carpeta Descargas del Mac, que se sincroniza con Dropbox) y sigue el trabajo cuando llegue.
