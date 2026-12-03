@@ -35,3 +35,4 @@ Archivos en recap-2026/musica/.
 - Grupo Logis (3 dic): 10 fotos del álbum "Sandra · 2025 · Taller Dic" (20 dic 2025, cierre comercial con la mira puesta en 2026). Usar L0 (grupal) y L6 (selfie). NO usar L5, L8, L9 (pantallas con cifras internas del cliente).
 - Klaren's: no hay pantallazos con cámaras. Sandra toma uno en la sesión 15 (jue 3 dic 3 p. m.). Respaldo: selfies en planta del 9 sept 2025.
 - Novasoft: solo pantallazos con cámaras apagadas: va como tarjeta con nombre y programa.
+- Identificación (Sandra, 3 dic): 3 = panel en el diplomado de gerencia empresarial, Universidad Popular del Cesar. 4 = fuera (no sale Sandra). 45, 51, 15, 50 = competitividad territorial. 21 = firma del acuerdo con Comfacesar (día de partido de Colombia); 20 parece del mismo momento (mismo señor con camiseta de Colombia): por confirmar. 31 y 32 = NO se publican (cliente que no se concretó).
