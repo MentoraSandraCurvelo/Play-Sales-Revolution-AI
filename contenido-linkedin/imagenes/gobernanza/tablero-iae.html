@@ -1,0 +1,55 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1350px;background:#fff;font-family:'Helvetica Neue',Arial,sans-serif;color:#141414;padding:54px 56px 40px;display:flex;flex-direction:column}
+.k{font-size:20px;font-weight:800;letter-spacing:.14em;color:#d4141c}
+h1{font-size:54px;line-height:1.04;font-weight:800;letter-spacing:-.02em;margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:24px}
+.t{border:2px solid #e6e6e6;padding:14px 14px 12px;min-height:150px;display:flex;flex-direction:column}
+.t.d{background:#111;color:#fff;border-color:#111}
+.n{font-size:46px;font-weight:800;color:#d4141c;letter-spacing:-.02em;line-height:1}
+.t.d .n{color:#ff3b3b}.n small{font-size:22px;color:#555}
+.x{font-size:16.5px;line-height:1.25;margin-top:8px}
+.s{font-size:12px;color:#777;margin-top:auto;padding-top:8px}.t.d .s{color:#aaa}
+.pan{margin-top:22px;background:#111;color:#fff;padding:24px 28px;flex:1;display:flex;flex-direction:column;border-radius:4px}
+.ph{display:flex;justify-content:space-between;align-items:baseline}
+.ph b{font-size:30px}.ph span{font-size:14px;color:#bbb;border:1px solid #555;padding:4px 10px;border-radius:20px}
+.sub{font-size:17px;color:#ccc;margin-top:6px}
+.bars{margin-top:16px;position:relative}
+.row{display:flex;align-items:center;height:36px}
+.lab{width:200px;font-size:17px;color:#eee}
+.tr{flex:1;height:20px;background:#2a2a2a;position:relative;border-radius:3px}
+.f{height:100%;border-radius:3px}
+.v{width:56px;text-align:right;font-size:18px;font-weight:700}
+.line{position:absolute;top:-6px;bottom:-6px;border-left:3px dashed #fff;opacity:.85}
+.leg{display:flex;gap:18px;margin-top:12px;font-size:15px;color:#ddd}.leg i{display:inline-block;width:14px;height:14px;border-radius:2px;margin-right:6px;vertical-align:-2px}
+.cnt{display:flex;gap:14px;margin-top:16px}
+.c{flex:1;background:#1d1d1d;border-left:4px solid #d4141c;padding:10px 14px}
+.c b{font-size:30px;color:#ff3b3b}.c div{font-size:14px;color:#ccc;margin-top:2px}
+.foot{display:flex;justify-content:space-between;align-items:center;margin-top:16px;font-size:18px;color:#555}
+.foot .r{color:#d4141c;font-weight:800}
+</style></head><body>
+<div class="k">LA ADOPCIÓN VA MÁS RÁPIDO QUE EL GOBIERNO</div>
+<h1>No se puede gobernar la IA <span style="color:#d4141c">sin medirla primero.</span></h1>
+<div class="grid">
+<div class="t"><div class="n">75%</div><div class="x">de los trabajadores del conocimiento ya usa IA generativa</div><div class="s">Microsoft y LinkedIn, 2024</div></div>
+<div class="t"><div class="n">78%</div><div class="x">trae sus propias herramientas de IA (BYOAI)</div><div class="s">Microsoft y LinkedIn, 2024</div></div>
+<div class="t d"><div class="n">57%</div><div class="x">de los empleados oculta a su empleador que usa IA</div><div class="s">KPMG y U. de Melbourne, 2025</div></div>
+<div class="t"><div class="n">69%</div><div class="x">de las organizaciones sospecha o confirma IA prohibida</div><div class="s">Gartner, 2025</div></div>
+<div class="t d"><div class="n">82%</div><div class="x">de los CIO: los empleados crean agentes más rápido que TI</div><div class="s">Cloud Security Alliance, 2026</div></div>
+<div class="t"><div class="n">48%</div><div class="x">de las juntas no ha fijado reglas de gobernanza de IA</div><div class="s">Grant Thornton, 2026</div></div>
+<div class="t"><div class="n">63% <small>vs 13%</small></div><div class="x">de juntas con alto retorno tiene la IA en todas sus agendas</div><div class="s">Protiviti, 2026</div></div>
+<div class="t"><div class="n">28%</div><div class="x">tiene al CEO supervisando la gobernanza; 17% la junta</div><div class="s">McKinsey, 2025</div></div>
+</div>
+<div class="pan">
+<div class="ph"><b>IAE™ · Tablero de adopción por área</b><span>Ejemplo ilustrativo</span></div>
+<div class="sub">Línea base: cuántas áreas usan IA, en qué nivel y cuántas horas recuperan.</div>
+<div class="bars" id="bars"></div>
+<div class="leg"><span><i style="background:#d4141c"></i>70 o más · Consolidada</span><span><i style="background:#8a8a8a"></i>60 a 69 · En adopción</span><span><i style="background:#4a4a4a"></i>Menos de 60 · NIVEL3</span></div>
+<div class="cnt"><div class="c"><b>6 de 8</b><div>áreas con IA en uso</div></div><div class="c"><b>+ horas</b><div>recuperadas por microproceso, área por área</div></div><div class="c"><b>70</b><div>umbral de adopción consolidada</div></div></div>
+</div>
+<div class="foot"><div class="r">Sandra Curvelo · IAM™</div><div style="display:flex;align-items:center;gap:14px">iamlatam.co<img src="logo-sandra-oscuro.png" style="height:48px"></div></div>
+<script>
+const a=[["Comercial",82],["Servicio al cliente",76],["Finanzas",71],["Talento humano",66],["Jurídica",61],["Operaciones",54],["Compras",42],["Comunicaciones",35]];
+const b=document.getElementById('bars');
+a.forEach(([n,v])=>{const c=v>=70?'#d4141c':v>=60?'#8a8a8a':'#4a4a4a';b.insertAdjacentHTML('beforeend',`<div class="row"><div class="lab">${n}</div><div class="tr"><div class="f" style="width:${v}%;background:${c}"></div></div><div class="v">${v}</div></div>`)});
+b.insertAdjacentHTML('beforeend','<div class="line" style="left:calc(200px + (100% - 256px)*0.70)"></div>');
+</script></body></html>
