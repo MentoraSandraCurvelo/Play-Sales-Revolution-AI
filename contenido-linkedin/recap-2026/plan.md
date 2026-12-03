@@ -6,7 +6,7 @@ Formato: vertical 1080x1920, 60 a 90 s, música instrumental emocionante libre d
 - Grupo Logis (terminó contrato en noviembre)
 - Grupo Abstract
 - Escandón Abogados
-- Competitividad territorial (fases 1 y 2): en el video va como "competitividad territorial", SIN nombre de entidad. Se agradece por nombre a Gelca Gutiérrez, rectora del Área Andina, que orquestó el proyecto y confió en la IA (Sandra, 3 dic). Ortografía exacta del nombre y perfil de LinkedIn por verificar con Chrome.
+- Competitividad territorial (fases 1 y 2): en el video va como "competitividad territorial", SIN nombre de entidad. Se agradece por nombre a Gelca Gutierrez (así lo escribe Sandra, 3 dic), rectora del Área Andina, que orquestó el proyecto y confió en la IA. Falta el link de su perfil de LinkedIn para etiquetarla.
 - Comfacesar (IAM™ Intelligence y Ambassadors)
 - Klaren's (IAM™ Social)
 - Novasoft (IAM™ Intelligence)
