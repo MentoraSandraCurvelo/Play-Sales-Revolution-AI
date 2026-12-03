@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gobernanza de IA IAM™</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --display:Arial,'Arimo',Helvetica,sans-serif;
+  --text:Calibri,'Carlito',Arial,sans-serif;
+  --red:#C00000;--red2:#8B0000;--ink:#0A0A0A;--ink2:#2A2A2E;--mut:#4A4A52;
+  --bg:#FFFFFF;--panel:#F7F7F8;--line:#E4E4E7;--card:#FFFFFF;
+  --band:#0A0A0A;--bandtx:#FFFFFF;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --ink:#F4F4F5;--ink2:#E4E4E7;--mut:#B4B4BC;--bg:#0E0E10;--panel:#17171A;--line:#2C2C31;--card:#141416;--band:#000;--red:#E01E1E}}
+:root[data-theme="dark"]{--ink:#F4F4F5;--ink2:#E4E4E7;--mut:#B4B4BC;--bg:#0E0E10;--panel:#17171A;--line:#2C2C31;--card:#141416;--band:#000;--red:#E01E1E}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 19px/1.55 var(--text)}
+img{max-width:100%}
+a{color:var(--red);text-underline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+h1,h2,h3,.num,.wm{font-family:var(--display);font-weight:700}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.15;margin-bottom:10px}
+h3{font-size:22px;line-height:1.25;margin-bottom:6px}
+p+p{margin-top:10px}
+.kick{font:700 14px var(--display);letter-spacing:3px;color:var(--red);text-transform:uppercase;display:block;margin-bottom:8px}
+.lead{font-size:21px;color:var(--ink2);max-width:860px}
+.note{font-size:15px;color:var(--mut)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+/* Header */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand img{width:34px;height:34px}
+.wm{font-size:22px;letter-spacing:.5px}.wm sup{font-size:11px}
+.top .tag{font:700 13px var(--display);letter-spacing:2px;color:var(--mut)}
+/* Hero */
+.hero{background:var(--band);color:var(--bandtx);padding:64px 0 56px;border:0}
+.hero h1{font-size:clamp(38px,7vw,78px);line-height:1.02;letter-spacing:-1px}
+.hero h1 .r{color:#FF3B3B}
+.hero h1 small{display:block;font-size:clamp(20px,2.6vw,28px);letter-spacing:0;font-weight:400;font-family:var(--text);color:#D4D4D8;margin-top:14px;line-height:1.3}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.hero .meta span{border:1px solid #3A3A40;padding:8px 12px;font:700 14px var(--display);color:#fff}
+/* Resumen */
+.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.sum div{background:var(--panel);border-top:4px solid var(--red);padding:18px}
+.sum b{display:block;font:700 20px var(--display);margin-bottom:6px}
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}
+.st{background:var(--card);border:1px solid var(--line);padding:18px 16px;display:flex;flex-direction:column;gap:6px}
+.st .num{font-size:clamp(40px,5vw,56px);line-height:1;color:var(--red);font-variant-numeric:tabular-nums}
+.st p{font-size:18px;line-height:1.35;color:var(--ink)}
+.st .src{font-size:14px;color:var(--mut);margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
+.st.dk{background:var(--band);border-color:var(--band)}.st.dk p{color:#fff}.st.dk .src{color:#B4B4BC;border-color:#333}.st.dk .num{color:#FF3B3B}
+.insight{margin-top:22px;background:var(--panel);border-left:6px solid var(--red);padding:18px 20px;font-size:20px}
+/* Frameworks */
+.fw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.fwc{background:var(--card);border:1px solid var(--line);padding:20px}
+.fwc .lbl{display:inline-block;font:700 13px var(--display);letter-spacing:2px;background:var(--ink);color:var(--bg);padding:4px 10px;margin-bottom:10px}
+.fwc ul{margin:8px 0 0 20px}.fwc li{margin-top:4px}
+.fwc .use{margin-top:12px;font-size:18px;color:var(--ink2)}
+.fwc .use b{color:var(--red)}
+.nist{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:10px}
+.nist span{background:var(--panel);border:1px solid var(--line);text-align:center;padding:8px 4px;font:700 15px var(--display)}
+.nist span:first-child{background:var(--red);border-color:var(--red);color:#fff}
+/* Timeline */
+.tl{margin-top:26px;background:var(--panel);border:1px solid var(--line);padding:20px}
+.tlrow{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:14px}
+.tlrow::before{content:"";position:absolute;left:0;right:0;top:11px;height:4px;background:var(--line)}
+.tlrow .ev{position:relative;padding-top:30px}
+.tlrow .ev::before{content:"";position:absolute;top:2px;left:0;width:22px;height:22px;border-radius:50%;background:var(--ink);border:4px solid var(--panel)}
+.tlrow .ev.mv::before{background:var(--red)}
+.tlrow .ev b{display:block;font:700 17px var(--display)}
+.tlrow .ev span{font-size:16px;line-height:1.35;display:block;color:var(--ink2)}
+.tlrow .ev em{display:inline-block;margin-top:6px;font:700 12px var(--display);letter-spacing:1px;color:var(--red);font-style:normal}
+/* Practices */
+.pr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.pr div{background:var(--card);border:1px solid var(--line);padding:18px;position:relative}
+.pr .n{font:700 15px var(--display);color:var(--red);letter-spacing:2px}
+.pr b{display:block;font:700 20px var(--display);margin:4px 0 6px}
+.pr p{font-size:18px;color:var(--ink2)}
+.agt{margin-top:18px;background:var(--band);color:#fff;padding:22px}
+.agt h3{color:#fff}
+.agt .g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:12px}
+.agt .g div{border:1px solid #333;padding:14px}
+.agt .g b{display:block;font:700 18px var(--display);color:#FF3B3B;margin-bottom:4px}
+.agt .g span{font-size:17px;color:#E4E4E7;line-height:1.4;display:block}
+/* Layered model */
+.model{display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr);gap:26px;margin-top:26px;align-items:start}
+.stack{position:relative;perspective:900px;padding:10px 0 0}
+.lay{position:relative;margin:0 auto 10px;padding:16px 18px;color:#fff;cursor:pointer;border:0;width:100%;text-align:left;display:flex;align-items:center;gap:14px;font:inherit;
+  transform-origin:center bottom;transition:transform .7s cubic-bezier(.2,.7,.2,1),opacity .7s ease,box-shadow .3s;box-shadow:0 10px 22px rgba(0,0,0,.18)}
+.lay .c{font:700 15px var(--display);letter-spacing:2px;opacity:.85;white-space:nowrap}
+.lay .t{font:700 20px var(--display);line-height:1.2}
+.lay .w{margin-left:auto;font:700 13px var(--display);letter-spacing:1px;border:1px solid rgba(255,255,255,.45);padding:4px 8px;white-space:nowrap}
+.lay[aria-pressed="true"]{outline:4px solid var(--red);outline-offset:3px}
+.lay:focus-visible{outline:4px solid #FFC93A;outline-offset:3px}
+.l4{background:#4A4A52;width:76%}.l3{background:#2A2A2E;width:83%}.l2{background:#0A0A0A;width:90%}.l1{background:#8B0000;width:95%}.l0{background:#C00000;width:100%}
+.stack.pre .lay{opacity:0;transform:translateY(40px) rotateX(35deg)}
+.stack .base{font:700 14px var(--display);letter-spacing:2px;color:var(--mut);text-align:center;margin-top:4px}
+.det{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--red);padding:22px;min-height:440px}
+.det .when{font:700 14px var(--display);letter-spacing:2px;color:var(--red)}
+.det h3{font-size:28px;margin:6px 0 8px}
+.det dl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:10px 14px;margin-top:14px}
+.det dt{font:700 15px var(--display);letter-spacing:1px;color:var(--mut);padding-top:3px}
+.det dd{font-size:18px}
+.det .map{display:flex;flex-wrap:wrap;gap:6px}
+.det .map span{background:var(--panel);border:1px solid var(--line);padding:3px 9px;font:700 14px var(--display)}
+.hint{font-size:15px;color:var(--mut);margin-top:8px}
+/* Autonomy */
+.auto{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:26px;border:1px solid var(--line)}
+.auto div{padding:20px;border-right:1px solid var(--line);position:relative}
+.auto div:last-child{border-right:0}
+.auto .lv{font:700 46px var(--display);line-height:1;color:var(--red)}
+.auto b{display:block;font:700 22px var(--display);margin:6px 0}
+.auto .bar{height:8px;background:var(--line);margin-top:14px;overflow:hidden}
+.auto .bar i{display:block;height:100%;background:var(--red);width:var(--w);transition:width 1.2s ease}
+.auto.pre .bar i{width:0}
+.auto small{display:block;font-size:15px;color:var(--mut);margin-top:6px}
+/* Roles & KPIs */
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.tbl{width:100%;border-collapse:collapse;font-size:18px}
+.tbl th{font:700 14px var(--display);letter-spacing:1.5px;text-align:left;color:var(--mut);padding:8px 10px;border-bottom:2px solid var(--ink)}
+.tbl td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl td:first-child{font:700 17px var(--display);white-space:nowrap}
+/* Slide mockup */
+.slide{background:#0A0A0A;color:#fff;padding:26px;aspect-ratio:16/9;display:flex;flex-direction:column;gap:14px;margin-top:22px;max-width:900px;box-shadow:0 20px 40px rgba(0,0,0,.25)}
+.slide .sh{display:flex;align-items:center;gap:10px;font:700 13px var(--display);letter-spacing:2px;color:#B4B4BC}
+.slide .sh img{width:22px;height:22px}
+.slide h4{font:700 clamp(20px,3vw,32px) var(--display);line-height:1.15}
+.slide h4 span{color:#FF3B3B}
+.slide .ls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:auto}
+.slide .ls div{border-top:4px solid #C00000;background:#161616;padding:10px}
+.slide .ls b{display:block;font:700 clamp(13px,1.6vw,17px) var(--display)}
+.slide .ls span{display:block;font-size:clamp(12px,1.4vw,15px);color:#CFCFCF;line-height:1.3;margin-top:2px}
+.slide .ft{font-size:clamp(11px,1.3vw,14px);color:#9A9AA2}
+.script{margin-top:22px;background:var(--panel);border-left:6px solid var(--ink);padding:20px 22px;font-size:20px;max-width:900px}
+.script .tm{font:700 14px var(--display);letter-spacing:2px;color:var(--red);display:block;margin-bottom:6px}
+.obj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.obj div{border:1px solid var(--line);padding:18px;background:var(--card)}
+.obj q{display:block;font:700 19px var(--display);quotes:"«" "»";margin-bottom:8px}
+.obj p{font-size:18px;color:var(--ink2)}
+.adapt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.adapt div{background:var(--panel);padding:18px}
+.adapt b{display:block;font:700 19px var(--display);margin-bottom:6px}
+.adapt p{font-size:18px}
+/* No prometer */
+.no{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.no div{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);padding:16px;background:var(--card)}
+.no i{flex:0 0 28px;height:28px;border-radius:50%;background:var(--ink);color:var(--bg);font:700 18px/28px var(--display);text-align:center;font-style:normal}
+.no p{font-size:18px}
+/* Sources */
+.src-l{margin:14px 0 0 22px;font-size:16px;line-height:1.5}
+.src-l li{margin-top:6px;overflow-wrap:anywhere}
+.ver{display:inline-block;font:700 11px var(--display);letter-spacing:1px;background:#FFC93A;color:#0A0A0A;padding:2px 6px;margin-left:6px;vertical-align:2px}
+footer{background:var(--band);color:#D4D4D8;padding:28px 0;font-size:16px}
+footer .fr{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+footer .brand{color:#fff}
+footer a{color:#FF8A8A}
+/* Responsive */
+@media (max-width:980px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pr,.obj,.adapt{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .agt .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .model{grid-template-columns:minmax(0,1fr)}
+  .det{min-height:0}
+}
+@media (max-width:680px){
+  body{font-size:18px}
+  .sum,.fw,.pr,.obj,.adapt,.two,.no,.auto{grid-template-columns:minmax(0,1fr)}
+  .auto div{border-right:0;border-bottom:1px solid var(--line)}
+  .stats{grid-template-columns:minmax(0,1fr)}
+  .tlrow{grid-template-columns:minmax(0,1fr);gap:16px}
+  .tlrow::before{left:9px;right:auto;top:0;bottom:0;width:4px;height:auto}
+  .tlrow .ev{padding:0 0 0 36px}
+  .tlrow .ev::before{top:2px}
+  .det dl{grid-template-columns:minmax(0,1fr)}
+  .det dt{padding-top:6px}
+  .slide{aspect-ratio:auto}
+  .slide .ls{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .lay .w{display:none}
+  .tbl td:first-child{white-space:normal}
+  .top .tag{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .lay,.auto .bar i{transition:none}
+  .stack.pre .lay{opacity:1;transform:none}
+  .auto.pre .bar i{width:var(--w)}
+}
+@media print{.hero,footer,.agt,.slide{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+
+<div class="wrap top">
+  <a class="brand" href="https://iamlatam.co" target="_blank" rel="noopener"><img src="{{GLOBITO}}" alt="IAM™"><span class="wm">IAM<sup>™</sup></span></a>
+  <span class="tag">DOCUMENTO DE REFERENCIA · DICIEMBRE 2026</span>
+</div>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="kick" style="color:#FF3B3B">IAM™ Intelligence · Capítulo estándar de propuestas</span>
+    <h1>Gobernanza de IA<br><span class="r">por capas</span>
+      <small>Qué está haciendo el mundo, qué marcos importan en Colombia y cómo lo instala IAM™ desde la semana 1, sin frenar la ventaja competitiva.</small></h1>
+    <div class="meta"><span>ISO/IEC 42001</span><span>NIST AI RMF</span><span>EU AI Act</span><span>Singapur · IA agéntica</span><span>Colombia · Ley 1581 · CONPES 4144</span></div>
+  </div>
+</section>
+
+<!-- 1 Resumen -->
+<section>
+  <div class="wrap">
+    <span class="kick">01 · Resumen ejecutivo</span>
+    <h2>La gente ya usa IA. La pregunta es si la empresa lo sabe y lo dirige.</h2>
+    <p class="lead">En el mundo, la adopción va por delante del gobierno: los equipos usan herramientas propias, crean agentes y suben datos sin reglas claras. Las empresas que sacan más retorno no son las que prohíben, son las que <b>ponen reglas simples desde el inicio y las hacen crecer con la adopción</b>.</p>
+    <div class="sum">
+      <div><b>El problema</b>Uso de IA no visible (shadow AI), datos sensibles sin clasificar y agentes sin dueño.</div>
+      <div><b>La tendencia</b>Marcos por capas y por nivel de riesgo: ISO 42001, NIST, EU AI Act y el marco de Singapur para agentes.</div>
+      <div><b>La propuesta IAM™</b>5 capas que arrancan la semana 1, con dueño, nivel de autonomía, medición IAE™ y comité.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 Mundo -->
+<section>
+  <div class="wrap">
+    <span class="kick">02 · Qué está pasando en el mundo</span>
+    <h2>La adopción va más rápido que el gobierno</h2>
+    <p class="lead">Ocho cifras de estudios publicados. Cada una con su fuente al pie; las marcadas con <span class="ver">VERIFICAR</span> conviene revisarlas antes de citarlas en una propuesta.</p>
+    <div class="stats" id="stats">
+      <div class="st"><span class="num"><span data-to="75">75</span>%</span><p>de los trabajadores del conocimiento ya usa IA generativa en el trabajo</p><span class="src">Microsoft y LinkedIn, Work Trend Index 2024</span></div>
+      <div class="st"><span class="num"><span data-to="78">78</span>%</span><p>de quienes la usan trae sus propias herramientas (BYOAI)</p><span class="src">Microsoft y LinkedIn, Work Trend Index 2024</span></div>
+      <div class="st dk"><span class="num"><span data-to="57">57</span>%</span><p>de los empleados oculta a su empleador que usa IA</p><span class="src">KPMG y Universidad de Melbourne, 2025</span></div>
+      <div class="st"><span class="num"><span data-to="69">69</span>%</span><p>de las organizaciones sospecha o confirma uso de IA generativa prohibida</p><span class="src">Gartner, encuesta 2025 <span class="ver">VERIFICAR</span></span></div>
+      <div class="st dk"><span class="num"><span data-to="82">82</span>%</span><p>de los CIO dice que los empleados crean agentes más rápido de lo que TI puede gobernarlos</p><span class="src">Cloud Security Alliance, mayo 2026</span></div>
+      <div class="st"><span class="num"><span data-to="48">48</span>%</span><p>de las juntas directivas no ha fijado expectativas de gobernanza de IA</p><span class="src">Grant Thornton, AI Impact Survey 2026</span></div>
+      <div class="st"><span class="num"><span data-to="63">63</span>% <small style="font-size:.45em;color:var(--mut)">vs 13%</small></span><p>de las juntas con alto retorno en IA la tiene en todas sus agendas, frente a las de bajo retorno</p><span class="src">Protiviti, Global Board Governance Survey 2026</span></div>
+      <div class="st"><span class="num"><span data-to="28">28</span>%</span><p>de las empresas tiene al CEO supervisando la gobernanza de IA; solo 17% la junta</p><span class="src">McKinsey, The State of AI 2025</span></div>
+    </div>
+    <p class="insight"><b>Lectura de negocio:</b> la diferencia entre el retorno alto y el bajo no está en la herramienta, está en que la dirección <b>pone el tema en la agenda</b> y define reglas. Protiviti lo muestra con una brecha de 5 a 1 (63% frente a 13%).</p>
+  </div>
+</section>
+
+<!-- 3 Marcos -->
+<section>
+  <div class="wrap">
+    <span class="kick">03 · Los marcos de referencia</span>
+    <h2>Cinco referencias que vale la pena nombrar</h2>
+    <p class="lead">No hay que adoptarlas todas. IAM™ las usa como <b>brújula</b>: toma de cada una lo que una empresa colombiana mediana puede instalar en 60 días.</p>
+    <div class="fw">
+      <div class="fwc">
+        <span class="lbl">CERTIFICABLE</span>
+        <h3>ISO/IEC 42001:2023</h3>
+        <p>Primera norma internacional de <b>sistema de gestión de IA</b>: política, roles, evaluación de riesgos e impacto, ciclo de vida y mejora continua.</p>
+        <ul><li>BSI emitió su certificado número 50 en octubre de 2026; AWS, Google, Microsoft y Oracle certificaron partes de su operación de IA.</li><li>Según BSI, 26% de las organizaciones se está alineando.</li></ul>
+        <p class="use"><b>Uso IAM™:</b> la estructura de las capas sigue su lógica, para que la empresa llegue preparada si en fase 2 decide certificarse.</p>
+      </div>
+      <div class="fwc">
+        <span class="lbl">VOLUNTARIO · EE. UU.</span>
+        <h3>NIST AI Risk Management Framework 1.0</h3>
+        <p>Marco de gestión de riesgos de IA, voluntario y sin certificación, organizado en 4 funciones:</p>
+        <div class="nist"><span>Gobernar</span><span>Mapear</span><span>Medir</span><span>Gestionar</span></div>
+        <p class="use"><b>Uso IAM™:</b> cada capa del modelo se mapea a estas 4 funciones, como lenguaje común con el área de tecnología.</p>
+      </div>
+      <div class="fwc">
+        <span class="lbl">AGENTES · SINGAPUR</span>
+        <h3>Model AI Governance Framework for Agentic AI</h3>
+        <p>Lanzado por IMDA en enero de 2026 en el Foro Económico Mundial; uno de los primeros marcos específicos para <b>agentes de IA</b>. Cuatro dimensiones:</p>
+        <ul><li>Evaluar y acotar los riesgos desde el inicio.</li><li>Personas con responsabilidad real sobre lo que hace el agente.</li><li>Controles técnicos y procesos: puntos de revisión, intervención y anulación humana.</li><li>Responsabilidad del usuario final.</li></ul>
+        <p class="use"><b>Uso IAM™:</b> los niveles de autonomía N1, N2 y N3 y las aprobaciones humanas en el circuito de cada agente.</p>
+      </div>
+      <div class="fwc">
+        <span class="lbl">COLOMBIA</span>
+        <h3>Lo que aplica hoy en Colombia</h3>
+        <ul>
+          <li><b>No hay ley de IA aprobada.</b> Hay proyectos en el Congreso; su estado debe revisarse al momento de presentar. <span class="ver">VERIFICAR</span></li>
+          <li><b>CONPES 4144</b> (febrero 2025): política nacional de IA con horizonte 2030. Es política pública, no ley.</li>
+          <li><b>Ley 1581 de 2012</b>: protección de datos personales; la SIC puede sancionar hasta con 2.000 SMMLV.</li>
+          <li><b>SIC, Circular Externa 002 de 2024</b>: tratamiento de datos personales en sistemas de IA; pide estudio de impacto de privacidad y principios de necesidad, proporcionalidad y anonimización.</li>
+        </ul>
+        <p class="use"><b>Uso IAM™:</b> la Capa 0 (semáforo de datos) responde directamente a la Ley 1581 y a la Circular 002.</p>
+      </div>
+    </div>
+
+    <div class="tl">
+      <h3>EU AI Act: calendario después del Digital Omnibus</h3>
+      <p class="note" style="font-size:16px">Aplica a empresas colombianas que vendan, operen o procesen datos en la Unión Europea, y sirve de referencia de buenas prácticas para todas. Fechas según Orrick y artificialintelligenceact.eu; confirmar en el Diario Oficial de la UE. <span class="ver">VERIFICAR</span></p>
+      <div class="tlrow">
+        <div class="ev"><b>Feb 2025</b><span>Prácticas prohibidas y obligación de alfabetización en IA (art. 4)</span></div>
+        <div class="ev"><b>Ago 2025</b><span>Modelos de IA de propósito general</span></div>
+        <div class="ev"><b>2 ago 2026</b><span>Transparencia (art. 50): avisar cuando se interactúa con IA o el contenido es generado</span></div>
+        <div class="ev mv"><b>2 dic 2027</b><span>Alto riesgo, anexo III</span><em>APLAZADO POR EL OMNIBUS</em></div>
+        <div class="ev mv"><b>2 ago 2028</b><span>Alto riesgo, anexo I (productos regulados)</span><em>APLAZADO POR EL OMNIBUS</em></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 Practicas -->
+<section>
+  <div class="wrap">
+    <span class="kick">04 · Lo que hacen las empresas que lo hacen bien</span>
+    <h2>Seis prácticas que se repiten en todos los marcos</h2>
+    <div class="pr">
+      <div><span class="n">01</span><b>Un dueño con nombre</b><p>Un sponsor ejecutivo y un comité pequeño. La gobernanza sin dueño se vuelve un documento.</p></div>
+      <div><span class="n">02</span><b>Política de uso y datos</b><p>Qué datos pueden entrar a la IA y cuáles no, en lenguaje que el equipo entienda en 5 minutos.</p></div>
+      <div><span class="n">03</span><b>Inventario visible</b><p>Qué herramientas y agentes se usan, quién los usa y para qué. Lo que no se ve no se gobierna.</p></div>
+      <div><span class="n">04</span><b>Autonomía por niveles</b><p>Cuánto puede hacer la IA sola y en qué punto decide una persona. Más riesgo, más revisión.</p></div>
+      <div><span class="n">05</span><b>Alfabetización en IA</b><p>Formación práctica en uso responsable. En Europa ya es obligación legal (art. 4 del EU AI Act).</p></div>
+      <div><span class="n">06</span><b>Medición y revisión</b><p>Indicadores de adopción, valor y riesgo revisados por la dirección con una frecuencia fija.</p></div>
+    </div>
+    <div class="agt">
+      <h3>Lo nuevo de 2026: controles específicos para agentes</h3>
+      <p style="color:#D4D4D8;font-size:18px">Un agente no solo responde: actúa. Por eso los marcos recientes, empezando por el de Singapur, agregan cuatro controles.</p>
+      <div class="g">
+        <div><b>Mínimo privilegio</b><span>El agente accede solo a los sistemas y datos que su tarea necesita.</span></div>
+        <div><b>Puntos de aprobación</b><span>Una persona aprueba antes de enviar, pagar, firmar o publicar.</span></div>
+        <div><b>Registro de acciones</b><span>Queda trazado qué hizo el agente, cuándo y con qué datos.</span></div>
+        <div><b>Botón de apagado</b><span>Alguien con nombre puede detenerlo o anular una acción.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 Modelo -->
+<section>
+  <div class="wrap">
+    <span class="kick">05 · Modelo IAM™ de gobernanza por capas</span>
+    <h2>La gobernanza arranca la semana 1 y crece con la adopción</h2>
+    <p class="lead">No es una fase que llega después. Cada capa se instala cuando el equipo la necesita, y cada una deja un entregable concreto. Toque cada capa para ver el detalle.</p>
+    <div class="model">
+      <div>
+        <div class="stack pre" id="stack" role="group" aria-label="Capas del modelo de gobernanza">
+          <button type="button" class="lay l4" data-k="4" aria-pressed="false"><span class="c">CAPA 4</span><span class="t">Madurez y alineación ISO 42001</span><span class="w">FASE 2</span></button>
+          <button type="button" class="lay l3" data-k="3" aria-pressed="false"><span class="c">CAPA 3</span><span class="t">Medición IAE™ y comité</span><span class="w">MES 2</span></button>
+          <button type="button" class="lay l2" data-k="2" aria-pressed="false"><span class="c">CAPA 2</span><span class="t">Registro de agentes</span><span class="w">SEM 2 A 6</span></button>
+          <button type="button" class="lay l1" data-k="1" aria-pressed="false"><span class="c">CAPA 1</span><span class="t">Inventario de herramientas</span><span class="w">SEM 1 A 2</span></button>
+          <button type="button" class="lay l0" data-k="0" aria-pressed="true"><span class="c">CAPA 0</span><span class="t">Semáforo de datos</span><span class="w">SEMANA 1</span></button>
+          <p class="base">BASE · SPONSOR EJECUTIVO CON NOMBRE</p>
+        </div>
+      </div>
+      <div class="det" id="det" aria-live="polite"></div>
+    </div>
+
+    <h3 style="margin-top:40px">Niveles de autonomía de cada agente</h3>
+    <p style="font-size:18px;color:var(--ink2)">Todo agente se registra con un nivel. Se sube de nivel solo con evidencia y con aprobación del comité.</p>
+    <div class="auto pre" id="auto">
+      <div><span class="lv">N1</span><b>Asiste</b><p style="font-size:18px">Sugiere, resume y redacta. La persona hace todo lo demás.</p><div class="bar"><i style="--w:33%"></i></div><small>Revisión humana: en cada uso</small></div>
+      <div><span class="lv">N2</span><b>Propone</b><p style="font-size:18px">Prepara la acción completa y espera aprobación antes de ejecutar.</p><div class="bar"><i style="--w:66%"></i></div><small>Revisión humana: antes de ejecutar</small></div>
+      <div><span class="lv">N3</span><b>Ejecuta</b><p style="font-size:18px">Actúa dentro de límites definidos, con registro y botón de apagado.</p><div class="bar"><i style="--w:100%"></i></div><small>Revisión humana: por muestreo y excepciones</small></div>
+    </div>
+
+    <div class="two">
+      <div>
+        <h3>Quién hace qué</h3>
+        <table class="tbl">
+          <thead><tr><th>ROL</th><th>RESPONSABILIDAD</th></tr></thead>
+          <tbody>
+            <tr><td>Sponsor</td><td>Preside el comité, aprueba niveles N3 y firma las actas de avance.</td></tr>
+            <tr><td>Comité</td><td>3 a 5 personas (dirección, tecnología, jurídica o datos, un líder de área). Se reúne cada mes.</td></tr>
+            <tr><td>Dueño de agente</td><td>Responde por un agente: su propósito, sus datos, su nivel y sus resultados.</td></tr>
+            <tr><td>Equipo</td><td>Usa la IA dentro del semáforo y reporta herramientas nuevas.</td></tr>
+            <tr><td>IAM™</td><td>Diseña e instala las capas, acompaña al comité y mide con el IAE™.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <h3>Indicadores de gobernanza</h3>
+        <table class="tbl">
+          <thead><tr><th>INDICADOR</th><th>META SUGERIDA</th></tr></thead>
+          <tbody>
+            <tr><td>Herramientas inventariadas</td><td>100% de las que usa el equipo</td></tr>
+            <tr><td>Agentes con dueño y nivel</td><td>100% antes de entrar a producción</td></tr>
+            <tr><td>Personas formadas en el semáforo</td><td>100% en la semana 1</td></tr>
+            <tr><td>Incidentes de datos rojos</td><td>0, y los que ocurran, registrados</td></tr>
+            <tr><td>Decisiones del comité ejecutadas</td><td>Seguimiento mensual en el acta</td></tr>
+          </tbody>
+        </table>
+        <p class="note" style="margin-top:8px">Metas propuestas por IAM™ como punto de partida; se ajustan con cada cliente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 Como presentarlo -->
+<section>
+  <div class="wrap">
+    <span class="kick">06 · El espacio pequeño en la propuesta</span>
+    <h2>Una diapositiva y un minuto</h2>
+    <p class="lead">Versión lista para insertar en cualquier propuesta. El detalle de este documento queda como respaldo si el cliente pregunta.</p>
+
+    <div class="slide" role="img" aria-label="Diapositiva modelo de gobernanza por capas">
+      <div class="sh"><img src="{{GLOBITO}}" alt="">PLAN DE GOBERNANZA</div>
+      <h4>Gobernanza que <span>acelera</span>, no que frena: arranca la semana 1 y crece con la adopción</h4>
+      <div class="ls">
+        <div><b>Semana 1 · Datos</b><span>Semáforo: qué entra y qué no entra a la IA</span></div>
+        <div><b>Semana 2 · Visibilidad</b><span>Inventario de herramientas en uso</span></div>
+        <div><b>Semanas 2 a 6 · Agentes</b><span>Cada agente con dueño y nivel N1, N2 o N3</span></div>
+        <div><b>Mes 2 · Dirección</b><span>Comité con la sponsor y medición IAE™</span></div>
+      </div>
+      <div class="ft">Alineado con ISO/IEC 42001, NIST AI RMF, Ley 1581 y Circular 002 de 2024 de la SIC</div>
+    </div>
+
+    <div class="script">
+      <span class="tm">GUION · 1 MINUTO</span>
+      «Hoy en el mundo, tres de cada cuatro personas ya usan IA en su trabajo y más de la mitad no se lo cuenta a su empresa. Ese es el riesgo real: no la IA, sino la IA que nadie ve. Por eso nuestra gobernanza no espera a que termine el proyecto: arranca la semana 1 con un semáforo de datos que todo el equipo entiende, sigue con un inventario de lo que ya se usa, y cada agente que construimos nace con dueño y con un nivel de autonomía. En el segundo mes, la dirección toma el control con un comité y con la medición IAE™. Las juntas que obtienen más retorno de la IA son las que la tienen en su agenda. Esto es lo que les permite acelerar sin perder el control.»
+    </div>
+
+    <h3 style="margin-top:32px">Tres preguntas que van a hacer</h3>
+    <div class="obj">
+      <div><q>¿Esto no nos va a frenar?</q><p>No. El semáforo dice qué sí se puede hacer, no solo qué no. Lo verde se usa desde el día 1 y el control crece solo donde hay riesgo.</p></div>
+      <div><q>¿Tenemos que certificarnos?</q><p>No en esta fase. Las capas siguen la lógica de ISO/IEC 42001, así que si más adelante deciden certificarse, ya tienen la base.</p></div>
+      <div><q>¿Quién responde si un agente se equivoca?</q><p>Su dueño, con nombre. Por eso ningún agente pasa de N1 sin aprobación del comité y todo N3 tiene registro y botón de apagado.</p></div>
+    </div>
+
+    <h3 style="margin-top:32px">Cómo ajustarlo por tipo de cliente</h3>
+    <div class="adapt">
+      <div><b>Servicios con datos de personas</b><p>Cajas, salud, educación, financiero: Capa 0 más estricta y estudio de impacto de privacidad según la Circular 002 de la SIC.</p></div>
+      <div><b>Industria y producción</b><p>Énfasis en el proceso productivo: agentes N2 con aprobación en compras, calidad y mantenimiento; datos técnicos como activo protegido.</p></div>
+      <div><b>Ingeniería y servicios profesionales</b><p>Énfasis en propiedad intelectual de diseños y contratos, y aprobación humana en todo lo que sale al cliente.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 No prometer -->
+<section>
+  <div class="wrap">
+    <span class="kick">07 · Qué no prometer</span>
+    <h2>Lo que este capítulo no es</h2>
+    <div class="no">
+      <div><i>1</i><p><b>No es una certificación.</b> IAM™ prepara la base; la certificación ISO/IEC 42001 la otorga un organismo acreditado.</p></div>
+      <div><i>2</i><p><b>No es asesoría jurídica.</b> Para contratos, datos sensibles o sectores regulados se recomienda revisión legal del cliente.</p></div>
+      <div><i>3</i><p><b>No exige comprar licencias en la fase 1.</b> El modelo funciona con las herramientas que el equipo ya usa.</p></div>
+      <div><i>4</i><p><b>No garantiza cero incidentes.</b> Garantiza que se vean, se registren y se corrijan rápido.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 Fuentes -->
+<section>
+  <div class="wrap">
+    <span class="kick">08 · Fuentes</span>
+    <h2>De dónde sale cada dato</h2>
+    <p style="font-size:18px">Consultadas entre noviembre y diciembre de 2026. Las cifras de encuestas son de sus autores; las regulaciones pueden cambiar, por eso conviene revisarlas antes de cada presentación.</p>
+    <ol class="src-l">
+      <li>Microsoft y LinkedIn, <i>2024 Work Trend Index</i>: <a href="https://www.microsoft.com/en-us/worklab/work-trend-index/ai-at-work-is-here-now-comes-the-hard-part" target="_blank" rel="noopener">microsoft.com/worklab</a></li>
+      <li>KPMG y Universidad de Melbourne, <i>Trust, attitudes and use of AI: a global study 2025</i>: <a href="https://kpmg.com/xx/en/our-insights/ai-and-technology/trust-attitudes-and-use-of-ai.html" target="_blank" rel="noopener">kpmg.com</a></li>
+      <li>Gartner, encuesta 2025 sobre uso de IA generativa no autorizada. Sin enlace directo confirmado <span class="ver">VERIFICAR</span></li>
+      <li>Cloud Security Alliance, nota de investigación, mayo de 2026: <a href="https://labs.cloudsecurityalliance.org" target="_blank" rel="noopener">labs.cloudsecurityalliance.org</a></li>
+      <li>Grant Thornton, <i>2026 AI Impact Survey</i>: <a href="https://www.grantthornton.com/services/advisory-services/artificial-intelligence/2026-ai-impact-survey" target="_blank" rel="noopener">grantthornton.com</a></li>
+      <li>Protiviti, <i>Global Board Governance Survey</i> 2026: <a href="https://www.protiviti.com/us-en/survey/global-board-governance-survey" target="_blank" rel="noopener">protiviti.com</a></li>
+      <li>McKinsey, <i>The State of AI</i> 2025: <a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" target="_blank" rel="noopener">mckinsey.com</a></li>
+      <li>Morgan Stanley, <i>AI Governance Adoption Report</i> 2026: <a href="https://www.morganstanley.com/insights/articles/ai-governance-adoption-report-2026" target="_blank" rel="noopener">morganstanley.com</a></li>
+      <li>Deloitte UK, encuesta 2026 sobre shadow AI: <a href="https://www.deloitte.com/uk/en/issues/generative-ai/genai-workforce-survey-shadow-ai.html" target="_blank" rel="noopener">deloitte.com</a></li>
+      <li>Orrick, <i>EU AI Act Update: Digital Omnibus</i>, julio de 2026: <a href="https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes" target="_blank" rel="noopener">orrick.com</a></li>
+      <li>AI Act Explorer, Digital Omnibus: <a href="https://artificialintelligenceact.eu/ai-act-explorer/digital-omnibus/" target="_blank" rel="noopener">artificialintelligenceact.eu</a></li>
+      <li>Baker McKenzie, marco de Singapur para IA agéntica, enero de 2026: <a href="https://www.bakermckenzie.com/en/insight/publications/2026/01/singapore-governance-framework-for-agentic-ai-launched" target="_blank" rel="noopener">bakermckenzie.com</a></li>
+      <li>BSI, comunicado sobre el certificado ISO/IEC 42001 número 50, 2026: <a href="https://www.bsigroup.com" target="_blank" rel="noopener">bsigroup.com</a></li>
+      <li>NIST, <i>AI Risk Management Framework 1.0</i>: <a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">nist.gov</a></li>
+      <li>Colombia, CONPES 4144 y estado de la regulación de IA: <a href="https://porcontar.com/blog/ley-inteligencia-artificial-colombia/" target="_blank" rel="noopener">porcontar.com</a></li>
+      <li>SIC, Circular Externa 002 de 2024 sobre datos personales en IA: <a href="https://theleveragedyears.com/ai-regulation-news/colombia-sic-circular-002-ai-personal-data-2026" target="_blank" rel="noopener">theleveragedyears.com</a>; texto oficial en sic.gov.co <span class="ver">VERIFICAR</span></li>
+    </ol>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap fr">
+    <a class="brand" href="https://iamlatam.co" target="_blank" rel="noopener"><img src="{{GLOBITO}}" alt="IAM™" style="width:30px;height:30px"><span class="wm">IAM<sup>™</sup></span></a>
+    <span>Sandra Curvelo · Founder &amp; CSO · <a href="https://iamlatam.co" target="_blank" rel="noopener">iamlatam.co</a></span>
+    <span>Documento de referencia interno · Diciembre 2026</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var L = {
+    0:{w:'SEMANA 1',t:'Semáforo de datos',q:'Qué información puede entrar a la IA y cuál no, explicado en una sola página.',d:'Verde: información pública o interna sin datos personales. Amarillo: información interna sensible, solo en herramientas aprobadas. Rojo: datos personales, financieros o de clientes que nunca entran a herramientas abiertas.',r:'Sponsor e IAM™; todo el equipo',e:'Política de una página y sesión de 30 minutos',k:'100% del equipo formado en la semana 1',m:['NIST · Gobernar','NIST · Mapear','Ley 1581','SIC Circular 002']},
+    1:{w:'SEMANAS 1 A 2',t:'Inventario de herramientas',q:'Hacer visible la IA que el equipo ya usa, sin castigo.',d:'Encuesta corta y conversación 1 a 1 en el diagnóstico. Cada herramienta queda como aprobada, aprobada con condiciones o reemplazada. Se cierra la puerta al uso oculto.',r:'IAM™ en el diagnóstico; líderes de área',e:'Mapa de herramientas en uso por área',k:'100% de las herramientas en uso inventariadas',m:['NIST · Mapear','ISO 42001 · inventario']},
+    2:{w:'SEMANAS 2 A 6',t:'Registro de agentes',q:'Ningún agente nace sin dueño, propósito y nivel de autonomía.',d:'Cada agente tiene una ficha: qué hace, qué datos usa, quién responde, nivel N1, N2 o N3, puntos de aprobación humana y cómo se apaga.',r:'Dueño de cada agente; comité aprueba N3',e:'Ficha por agente y registro central',k:'100% de agentes con ficha antes de producción',m:['NIST · Gestionar','Singapur · agentes','ISO 42001 · ciclo de vida']},
+    3:{w:'MES 2',t:'Medición IAE™ y comité',q:'La dirección toma el control con datos, no con percepciones.',d:'Comité mensual de 3 a 5 personas liderado por la sponsor. Revisa el IAE™ (adopción, valor y riesgo), aprueba cambios de nivel y decide qué se escala.',r:'Sponsor y comité; IAM™ prepara el tablero',e:'Tablero IAE™ y acta mensual del comité',k:'Decisiones del comité con seguimiento',m:['NIST · Medir','NIST · Gobernar','ISO 42001 · mejora continua']},
+    4:{w:'FASE 2 · OPCIONAL',t:'Madurez y alineación ISO 42001',q:'Cuando la IA ya es parte de la operación, se formaliza el sistema.',d:'Evaluaciones de impacto por caso de uso, auditoría interna y brechas frente a ISO/IEC 42001. Base para una certificación futura si la empresa lo decide.',r:'Comité; organismo certificador si aplica',e:'Análisis de brechas y hoja de ruta',k:'Brechas cerradas frente al plan',m:['ISO 42001','NIST · las 4 funciones']}
+  };
+  var det = document.getElementById('det'), btns = document.querySelectorAll('.lay');
+  function show(k){
+    var x = L[k];
+    det.innerHTML = '<span class="when">CAPA '+k+' · '+x.w+'</span><h3>'+x.t+'</h3><p style="font-size:20px">'+x.q+'</p>'+
+      '<dl><dt>CÓMO</dt><dd>'+x.d+'</dd><dt>QUIÉN</dt><dd>'+x.r+'</dd><dt>ENTREGABLE</dt><dd>'+x.e+'</dd><dt>INDICADOR</dt><dd>'+x.k+'</dd>'+
+      '<dt>SE ALINEA CON</dt><dd class="map">'+x.m.map(function(s){return '<span>'+s+'</span>';}).join('')+'</dd></dl>';
+    btns.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-k')==String(k) ? 'true':'false'); });
+  }
+  btns.forEach(function(b){ b.addEventListener('click', function(){ show(+b.getAttribute('data-k')); stop(); }); });
+  show(0);
+
+  /* Recorrido automático de capas, se detiene al tocar */
+  var cyc = null, cur = 0;
+  function stop(){ if(cyc){ clearInterval(cyc); cyc=null; } }
+
+  var stack = document.getElementById('stack'), auto = document.getElementById('auto');
+  function riseStack(){
+    if(reduce){ stack.classList.remove('pre'); return; }
+    var ls = [].slice.call(stack.querySelectorAll('.lay')).reverse();
+    ls.forEach(function(l,i){ l.style.transitionDelay = (i*0.18)+'s'; });
+    stack.classList.remove('pre');
+    setTimeout(function(){ ls.forEach(function(l){ l.style.transitionDelay=''; }); }, 2000);
+    cyc = setInterval(function(){ cur = (cur+1)%5; show(cur); }, 6000);
+  }
+  function count(){
+    document.querySelectorAll('#stats [data-to]').forEach(function(el){
+      var to = +el.getAttribute('data-to'); if(reduce){ el.textContent = to; return; }
+      var t0 = null; el.textContent = '0';
+      function st(t){ if(!t0) t0=t; var p=Math.min(1,(t-t0)/1300); el.textContent = Math.round(to*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(st); }
+      requestAnimationFrame(st);
+    });
+  }
+  function watch(el, fn){
+    if(!('IntersectionObserver' in window)){ fn(); return; }
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ fn(); io.disconnect(); } }); }, {threshold:.25});
+    io.observe(el);
+  }
+  watch(document.getElementById('stats'), count);
+  watch(stack, riseStack);
+  watch(auto, function(){ auto.classList.remove('pre'); });
+})();
+</script>
+</body>
+</html>
