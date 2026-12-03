@@ -197,9 +197,10 @@ extra_css = """
 @media (max-width:900px){.flow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pains{grid-template-columns:minmax(0,1fr)}.sim{grid-template-columns:minmax(0,1fr)}.casc .row2{grid-template-columns:minmax(0,1fr)}.casc .row2 span.v{text-align:left}}
 @media (prefers-reduced-motion:reduce){.flow .st2,.casc .row2{opacity:1;transform:none;transition:none}}
 """
-head = head.replace('</style>', extra_css + '</style>', 1)
+import sys; sys.path.insert(0, root + 'gobernanza'); import slide_gobernanza as GOB
+head = head.replace('</style>', extra_css + GOB.CSS + '</style>', 1)
 head = re.sub(r'<title>.*?</title>', '<title>Propuesta EESE × IAM™ Intelligence</title>', head)
-head = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Propuesta IAM™ Intelligence para EESE Ingeniería S.A.S.: 11 participantes, 3 áreas, 4 pruebas de concepto en vivo, gobernanza por capas e inversión.">', head)
+head = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Propuesta IAM™ Intelligence para EESE Ingeniería S.A.S.: 11 participantes, 3 áreas, 4 pruebas de concepto en vivo, bases de gobernanza e inversión.">', head)
 
 def section(cls, inner, extra=''):
     return '<section class="slide %s"%s>\n%s\n  <span class="pageno"></span>\n</section>\n' % (cls, extra, inner)
@@ -250,7 +251,7 @@ S.append(section('reveal', '  ' + bar('IAM Intelligence™: qué es y qué insta
     <p class="callout">No es un curso: <b>es un sistema de trabajo con agentes, gobierno y medición</b>, construido 1 a 1.</p>
     <div class="cards c4">
       <div class="card"><h3>Agentes por área</h3><p>Cada área construye sus agentes sobre sus propios correos, planos, documentos y formatos.</p></div>
-      <div class="card" style="border-top-color:#0A0A0A"><h3>Gobernanza desde el día 1</h3><p>Semáforo de datos, herramientas aprobadas y aprobación humana en cada agente.</p></div>
+      <div class="card" style="border-top-color:#0A0A0A"><h3>Bases de gobernanza</h3><p>Buenas prácticas, semáforo de datos y agentes con dueño. El sistema completo, en la fase 2.</p></div>
       <div class="card" style="border-top-color:#8B0000"><h3>Conocimiento capturado</h3><p>El criterio del director queda documentado en una base de conocimiento de la firma.</p></div>
       <div class="card" style="border-top-color:#6B6B6B"><h3>Medición continua</h3><p>Índice IAE™ semanal: adopción, horas recuperadas y calidad por área.</p></div>
     </div>
@@ -353,24 +354,8 @@ S.append(section('reveal', '  ' + bar('4 pruebas de concepto en vivo · agentes 
     <p class="alert">⭕ Los agentes trabajan solo con las normas, los informes y los criterios de EESE, citan la fuente de cada dato y no se salen de esos parámetros. El ingeniero firma.</p>
   </div>'''))
 
-# 9 Gobernanza
-S.append(section('reveal', '  ' + bar('Plan de gobernanza de la IA: desde el día 1, por capas') + '''
-  <div class="body">
-    <p class="callout">La gobernanza <b>arranca la semana 1</b> y crece con la adopción.</p>
-    <div class="levels">
-      <div class="l1"><b>N1</b><h3>Asiste</h3><p>Prepara borradores, resúmenes y actas. La persona revisa todo antes de usarlo.</p></div>
-      <div class="l2"><b>N2</b><h3>Propone</h3><p>Ejecuta el flujo completo y deja la propuesta lista. Una persona aprueba antes de que salga.</p></div>
-      <div class="l3"><b>N3</b><h3>Ejecuta</h3><p>Actúa solo en tareas de bajo riesgo con revisión por muestreo. Solo después del piloto.</p></div>
-    </div>
-    <div class="cards c4">
-      <div class="card"><h3>Capa 0 · Semana 1</h3><p><b>Semáforo de datos</b>: qué información se usa libre, cuál solo en la herramienta empresarial y cuál nunca.</p></div>
-      <div class="card"><h3>Capa 1 · Semanas 1 y 2</h3><p><b>Herramientas en uso</b>: inventario de las IA que usa cada persona y reglas de uso por herramienta.</p></div>
-      <div class="card"><h3>Capa 2 · Semanas 2 a 6</h3><p><b>Registro de agentes</b>: dueño, datos, nivel de autonomía y punto de aprobación humana.</p></div>
-      <div class="card"><h3>Capa 3 · Semanas 4 a 9</h3><p><b>Medición y comité</b>: tablero IAE™, alertas de uso y comité mensual liderado por la sponsor.</p></div>
-    </div>
-    <p class="alert">⭕ Toda decisión técnica, financiera o legal la firma una persona. Los agentes trabajan con fuentes de EESE y citan cada dato: así se evita que la IA invente.</p>
-    <p class="src">Marcos de referencia: ISO/IEC 42001:2023, NIST AI RMF 1.0 (2023), CONPES 4144 de 2025 y Ley 1581 de 2012. IAM™ adapta su lógica a EESE; no es una certificación.</p>
-  </div>'''))
+# 9 Gobernanza (diapositiva estándar IAM™, propuestas/gobernanza/slide_gobernanza.py)
+S.append(section('reveal', '  ' + bar('Plan de gobernanza de la IA: primero adopción, después gobernanza') + '\n' + GOB.body('⭕ Toda decisión técnica, financiera o legal la firma una persona. Los agentes trabajan con fuentes de EESE y citan cada dato.')))
 
 # 10 Cronograma
 S.append(section('reveal anim', '  ' + bar('Cronograma 2 meses · Mapa de calor por actividad') + '''
@@ -391,7 +376,7 @@ S.append(section('dark reveal', '  ' + bar('¿Qué pasa después del cierre? Fas
     <div class="cards c3">
       <div class="card"><h3 style="color:#C00000">Conectar</h3><p>Los agentes y tableros de cada persona se conectan con el software, el correo y la contabilidad de la firma.</p></div>
       <div class="card"><h3 style="color:#C00000">Escalar</h3><p>Más procesos con IA, nuevos agentes y mayor autonomía donde el riesgo lo permite.</p></div>
-      <div class="card"><h3 style="color:#C00000">Consolidar</h3><p>La gobernanza de la IA pasa de plan a política formal de la firma.</p></div>
+      <div class="card"><h3 style="color:#C00000">Consolidar</h3><p>El fuerte de la gobernanza: registro de agentes, niveles, comité e IAE™.</p></div>
     </div>
     <p class="roi" style="margin:0"><b>Duración estimada:</b> de 6 a 12 meses. Alcance e inversión se definen al cierre de la fase 1.</p>
   </div>"""))
@@ -435,7 +420,7 @@ S.append(section('dark reveal', '''  <div style="padding:26px 28px 6px"><h2 styl
       <div class="vt" style="transition-delay:.2s"><b data-count="4">4</b><span>pruebas de concepto en vivo</span></div>
       <div class="vt" style="transition-delay:.3s"><b data-count="6">6</b><span>agentes con dueño y reglas</span></div>
       <div class="vt" style="transition-delay:.4s"><b data-count="1">1</b><span>base de conocimiento del director</span></div>
-      <div class="vt" style="transition-delay:.5s"><b data-count="1">1</b><span>plan de gobernanza por capas</span></div>
+      <div class="vt" style="transition-delay:.5s"><b data-count="1">1</b><span>bases de gobernanza por capas</span></div>
       <div class="vt hot" style="transition-delay:.6s"><b><span data-count="6240">6.240</span> h</b><span>al año de capacidad liberada</span></div>
     </div>
   </div>
@@ -573,7 +558,7 @@ extra_js = r"""
       ['Sesión por área','3 sesiones',[0,0,0,[3,'3 ses.'],0,0,0,0,0,0,0,0]],
       ['Mentoría individual','Ilimitada · ≈96 estimadas',[0,0,0,[2,'8 ses.'],[4,'14 ses.'],[4,'14 ses.'],[4,'14 ses.'],[4,'14 ses.'],[3,'12 ses.'],[3,'12 ses.'],[2,'8 ses.'],'g']],
       ['Dirección y comité','Hitos del programa',[0,0,[3,'Acta de inicio'],0,0,[2,'Comité 1'],[3,'Acta de avance 16 feb'],0,0,0,[4,'Cierre 16 mar'],[3,'Cierre fase 1']]],
-      ['Gobernanza','Por capas',[0,0,[3,'Semáforo'],[2,'Acceso'],[2,'Registro'],0,0,[2,'Comité'],0,0,[3,'Plan'],0]],
+      ['Gobernanza','Bases de la fase 1',[0,0,[3,'Buenas prácticas'],[2,'Semáforo'],0,[2,'Proyectos'],[3,'Hito mes 1'],[2,'Agentes con dueño'],0,0,[3,'Ruta fase 2'],0]],
       ['Medición IAE™','Semanal',[0,0,[1,'Línea base'],[1,'IAE'],[1,'IAE'],[2,'IAE'],[2,'IAE'],[2,'IAE'],[2,'IAE'],[2,'IAE'],[4,'IAE final'],'g']]
     ];
     var th=document.querySelector('#crono thead tr'); if(!th) return;
