@@ -363,3 +363,6 @@ Los tableros de las POC (PQRSDF, radar de pliegos, Plan de Desarrollo) son el si
 
 ## 62. Variar el cierre de los comentarios de visibilidad (3 dic 2026)
 - Máximo 1 comentario por ronda con "una persona revisa y decide" o variantes. Los demás cierran la idea con medición de horas, un ejemplo o el resultado. Al menos 1 cámara binacional por ronda.
+
+## 63. Mensajes aprobados que Chrome envía cuando aceptan (3 dic 2026, Sandra)
+- Cuando Sandra aprueba un mensaje para alguien que aún no acepta la invitación, se deja en la Cola (regla 63). Chrome revisa en cada corrida; si aceptó y no hay conversación previa, envía el texto exacto una vez como Sandra y lo reporta. Si responde, no contesta: se lo muestra a Sandra. Primer caso: Elias Torres Ramos.
