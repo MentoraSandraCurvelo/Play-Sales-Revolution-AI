@@ -356,4 +356,4 @@ Los tableros de las POC (PQRSDF, radar de pliegos, Plan de Desarrollo) son el si
 - Sandra la pega a Claude enseguida; Claude prepara la respuesta pública (valor, sin vender, sin pedir reunión) y el mensaje interno con 2 horas concretas, y Sandra aprueba.
 
 ## 60. Perfiles que parecen agentes de IA (3 dic 2026, Sandra)
-- Tiago Diaz (LeadLinked AI) y perfiles con comentarios genéricos que solo parafrasean el post, a los pocos minutos y en varios posts seguidos: solo "Recomendar". No se responden, no se invitan, no se escriben, no son oportunidad. No se borran sus comentarios. Si algún día escriben algo concreto, se le muestra a Sandra antes de actuar.
+- (Nota: el 3 dic ya se le respondió una vez a Tiago en "Las horas recuperadas"; se deja así.) Tiago Diaz (LeadLinked AI) y perfiles con comentarios genéricos que solo parafrasean el post, a los pocos minutos y en varios posts seguidos: solo "Recomendar". No se responden, no se invitan, no se escriben, no son oportunidad. No se borran sus comentarios. Si algún día escriben algo concreto, se le muestra a Sandra antes de actuar.
