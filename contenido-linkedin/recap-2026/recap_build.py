@@ -15,8 +15,22 @@ cache={}
 def cover(p):
     if p in cache: return cache[p]
     im=ImageOps.exif_transpose(Image.open(p)).convert('RGB')
-    s=max(W*1.08/im.width,H*1.08/im.height); im=im.resize((int(im.width*s)+1,int(im.height*s)+1),Image.LANCZOS)
-    cache[p]=im; return im
+    if im.width>im.height*0.8:
+        # horizontal: blurred background + full photo fitted
+        s=max(W*1.1/im.width,H*1.1/im.height); bg=im.resize((int(im.width*s)+1,int(im.height*s)+1),Image.BILINEAR)
+        x=(bg.width-int(W*1.1))//2; y=(bg.height-int(H*1.1))//2
+        bg=bg.crop((x,y,x+int(W*1.1),y+int(H*1.1))).filter(ImageFilter.GaussianBlur(40))
+        from PIL import ImageEnhance; bg=ImageEnhance.Brightness(bg).enhance(0.55)
+        fw=int(W*1.1); fh=int(im.height*fw/im.width)
+        if fh>int(H*1.1)*0.62: fh=int(H*1.1*0.62); fw=int(im.width*fh/im.height)
+        fg=im.resize((fw,fh),Image.LANCZOS)
+        bg.paste(fg,((bg.width-fw)//2,(bg.height-fh)//2-60))
+        out=bg
+    else:
+        s=max(W*1.1/im.width,H*1.1/im.height); out=im.resize((int(im.width*s)+1,int(im.height*s)+1),Image.LANCZOS)
+        x=(out.width-int(W*1.1))//2; y=(out.height-int(H*1.1))//2
+        out=out.crop((x,y,x+int(W*1.1),y+int(H*1.1)))
+    cache[p]=out; return out
 def label_layer(t1,t2):
     lay=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(lay)
     for y in range(H-620,H):
