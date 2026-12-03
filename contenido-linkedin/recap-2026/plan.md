@@ -26,3 +26,9 @@ Archivos en recap-2026/musica/.
 
 ## Etiqueta
 - Gelca Gutiérrez Barranco, 1.er grado: https://www.linkedin.com/in/gelca-guti%C3%A9rrez-barranco-/ (titular: Rectora, Valledupar).
+
+## Fotos de Google Fotos (3 dic): Photos-1-001.zip en Descargas/Dropbox, 55 archivos (53 fotos + 2 videos)
+- Hojas de contacto numeradas 0 a 52 enviadas a Sandra.
+- Descartar: 0 (flyer), 1, 5 y 47 (pantallazos de historias), 24 (no sale Sandra).
+- Faltan fotos de: Grupo Logis, Grupo Abstract, Klaren's, Novasoft (virtuales). Comfacesar: usar fotos de Giovanni (Dropbox Descargas, DSC087xx) y cuadros del video recap.
+- Propuesta: pantallazo grupal (con permiso) en Klaren's sesión 15 (jue 3 dic 3 p. m.) y Grupo Abstract (vie 4 dic 10 a. m.).
