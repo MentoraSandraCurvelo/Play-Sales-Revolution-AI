@@ -360,3 +360,6 @@ Los tableros de las POC (PQRSDF, radar de pliegos, Plan de Desarrollo) son el si
 
 ## 61. Lo que Claude no alcanza, lo hace Chrome (3 dic 2026, Sandra)
 - Cuando algo esté en Google Fotos, en una web o en cualquier servicio sin conexión directa, Claude NO dice "no puedo": entrega de una vez el prompt 🟢 PEGA EN CHROME para que Chrome lo haga (por ejemplo, descargar a la carpeta Descargas del Mac, que se sincroniza con Dropbox) y sigue el trabajo cuando llegue.
+
+## 62. Variar el cierre de los comentarios de visibilidad (3 dic 2026)
+- Máximo 1 comentario por ronda con "una persona revisa y decide" o variantes. Los demás cierran la idea con medición de horas, un ejemplo o el resultado. Al menos 1 cámara binacional por ronda.
