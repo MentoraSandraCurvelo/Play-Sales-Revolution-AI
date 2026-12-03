@@ -1,5 +1,5 @@
 # Recap 2026 (video de fin de año)
-Pedido por Sandra el 3 dic 2026. Publicación: semana del 7 dic (Sandra dijo "como el 10 de diciembre"; ojo, ese día sale la newsletter ed. 3).
+Pedido por Sandra el 3 dic 2026. Publicación: VIERNES 11 DIC 2026, 7:30 a. m. (decisión de Sandra, 3 dic). La newsletter ed. 3 sale el jue 10.
 Formato: vertical 1080x1920, 60 a 90 s, música instrumental emocionante libre de derechos (sin ElevenLabs: no hay créditos).
 
 ## Clientes y proyectos 2026 (fuente: Sandra + hoja "Ingresos IAM™", filas 2026, solo nombres)
