@@ -102,3 +102,5 @@ Archivo: portada_tiktok.jpg en cada carpeta. Pendiente sí de Sandra.
 - 4 formas: foto real de Google Drive "Sandra Curvelo (3).png" (camiseta roja Social Selling, mano en el mentón).
 - PROSPECTA: foto real de Google Drive "Imagen Sandra Curvelo Portada.png" (misma camiseta, de pie). Antes era el montaje del carro rojo (IA), descartado por la misma regla.
 - Descartadas de Drive: "Foto Colombia" (ya está en el feed), "Foto Red Conference" y "Foto 1 sentada Social Selling" (se ven generadas con IA).
+
+## Aviso de Isaía (3 dic): Meta bloqueó la API de Instagram de Sandra desde el 2 dic. Instagram en pausa total por orden de Sandra (publicaciones, respuestas y radar). TikTok NO está pausado; queda pendiente si se sigue sin esperar a IG.
