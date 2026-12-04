@@ -104,3 +104,12 @@ Archivo: portada_tiktok.jpg en cada carpeta. Pendiente sí de Sandra.
 - Descartadas de Drive: "Foto Colombia" (ya está en el feed), "Foto Red Conference" y "Foto 1 sentada Social Selling" (se ven generadas con IA).
 
 ## Aviso de Isaía (3 dic): Meta bloqueó la API de Instagram de Sandra desde el 2 dic. Instagram en pausa total por orden de Sandra (publicaciones, respuestas y radar). TikTok NO está pausado; queda pendiente si se sigue sin esperar a IG.
+
+## Material del cierre con el cliente (aviso de Isaía, 4 dic)
+- Drive de Giovanni, carpeta 1tncjzi9Zo8u80Z1BJV3k27nQL-9mjb0B: 88 fotos en alta calidad y 12 videos (uno "RECAP FINAL"). Programas IAM™ Intelligence e IAM™ Ambassadors.
+- Posibles favoritas de Sandra: DSC08711, DSC08715, DSC08729, DSC08768, DSC08806, DSC08813, DSC08900, DSC08929, DSC08967, DSC08984, DSC08990, DSC09061, CDS_3583, CDS_3589.
+- Fotos de 12 a 36 MB: el conector de Drive no baja más de 10 MB. Isaía propuso copiarlas a Dropbox.
+- TikTok: regla vigente = no nombrar al cliente. Pendiente que Sandra confirme si en TikTok sí se puede (en IG lo autorizó).
+- Nada de tableros ni cifras internas del cliente, ni personas en primer plano sin permiso.
+- Cifra pública de cierre según Isaía: 255 horas/semana (casi 1.100/mes). Regla de TikTok: ninguna cifra de horas sin el sí de Sandra. La cifra en dinero NO está confirmada.
+- Uso posible: fotos reales para portadas (regla de Sandra: solo fotos reales).
