@@ -369,3 +369,4 @@ Los tableros de las POC (PQRSDF, radar de pliegos, Plan de Desarrollo) son el si
 
 ## Regla 64 (4 dic 2026, Sandra): todo pendiente de Chrome va con su link y su prompt
 Cada vez que en el 📌 ACUMULADO SANDRA quede algo por pegar en Chrome, se escribe ahí mismo el bloque 🟢 PEGA EN CHROME completo y los links directos (post, comentario, perfil o carpeta), para que no se pierda en la conversación. Nunca decir solo "pegar el prompt de X".
+65. (4 dic) Agentes de Sandra: Tikia = TikTok, Isaía = Instagram, Brandia = marca. Los recursos de fotos y videos se documentan en un índice compartido en Dropbox para que los usen todos.
