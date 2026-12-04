@@ -43,6 +43,16 @@ El símbolo de Sandra es **⭕️** (U+2B55). **Nunca 🔴.** Va en los asuntos 
 correo, en los títulos de reunión y donde ella lo pida. En Slack, el código es
 `:o:`.
 
+## La hora: siempre la de ella
+
+Ella trabaja en **Colombia (UTC-5)**. Los agentes en la nube corren en UTC, que
+va **cinco horas adelante**, así que el reloj del sistema puede marcar ya el día
+siguiente cuando para ella todavía es de noche.
+
+**Nunca se le da una hora ni una fecha en UTC.** Se convierte siempre a su hora
+antes de escribirla, y si hay duda sobre el día, se dice el día de la semana
+además de la fecha. Cuando se agenda algo, la hora que se confirma es la suya.
+
 ## Idioma y estilo
 
 - Siempre en **español**.
