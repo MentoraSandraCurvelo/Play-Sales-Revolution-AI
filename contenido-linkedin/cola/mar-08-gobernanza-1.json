@@ -1,0 +1,25 @@
+{
+ "id": "mar-08-gobernanza-1",
+ "estado": "aprobado",
+ "aprobado_por": "Sandra",
+ "aprobado_el": "2026-12-04",
+ "programado_bogota": "2026-12-08 07:30",
+ "urn": null,
+ "payload": {
+  "author": "urn:li:person:tsJbwdb3B2",
+  "commentary": "⭕ Colombia discute cómo gobernar la inteligencia artificial. Pero hay una pregunta que va primero: ¿alguien midió cómo se está usando hoy?\n\nLa adopción va más rápido que el gobierno:\n\n⭕ 75 % de los trabajadores del conocimiento ya usa IA generativa en su trabajo.\n⭕ 78 % de ellos trae sus propias herramientas.\n⭕ 57 % de los empleados oculta a su empleador que la usa.\n⭕ 69 % de las organizaciones sospecha o confirma uso de IA generativa prohibida.\n⭕ 84 % de los CIO dice que los empleados crean agentes de IA más rápido de lo que TI puede gobernarlos.\n⭕ 48 % de las juntas directivas no ha fijado expectativas de gobernanza de IA.\n⭕ 28 % de las empresas tiene al CEO supervisando la gobernanza de IA; solo 17 % la junta.\n\nY el dato que lo explica todo: 63 % de las juntas con alto retorno en IA la tiene en todas sus agendas, frente a 13 % de las de bajo retorno.\n\nLa diferencia no está en la herramienta. Está en que la dirección pone el tema en la agenda.\n\nPero no se puede gobernar lo que no se mide.\n\nAntes de una política o de una ley hace falta una línea base. En IAM™ la medimos con el IAE™, el Índice de IA Empresarial, en dos frentes:\n1. En qué nivel está cada área: de 70 en adelante, la IA está instalada; de 60 a 69, en adopción; menos de 60, en aprendizaje.\n2. Cuántas horas se recuperan en cada microproceso, área por área.\n\nCon ese tablero, una junta directiva puede decidir con datos y no con intuición.\n\n¿Tu organización sabe hoy en qué nivel está cada una de sus áreas?\n\nFuentes: Microsoft y LinkedIn, Work Trend Index 2024 · KPMG y Universidad de Melbourne 2025 · Gartner 2025 · Dataiku y The Harris Poll 2026 · Grant Thornton, AI Impact Survey 2026 · Protiviti, Global Board Governance Survey 2026 · McKinsey, The State of AI 2025.\n\n{hashtag|\\#|InteligenciaArtificial} {hashtag|\\#|GobernanzaIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Colombia} {hashtag|\\#|JuntasDirectivas} {hashtag|\\#|IAM}",
+  "visibility": "PUBLIC",
+  "distribution": {
+   "feedDistribution": "MAIN_FEED",
+   "targetEntities": [],
+   "thirdPartyDistributionChannels": []
+  },
+  "lifecycleState": "PUBLISHED",
+  "isReshareDisabledByAuthor": false
+ },
+ "primer_comentario": "Una aclaración sobre el tablero: las áreas y los puntajes son un ejemplo ilustrativo, para proteger la información de nuestros clientes. La estructura sí es la real: nivel de adopción por área y horas recuperadas por microproceso.",
+ "primer_comentario_estado": "aprobado",
+ "nota": "Gobernanza 1. Texto, imagen y primer comentario aprobados por Sandra el 4 dic. Cifras verificadas el 4 dic; la de CSA (82%) se corrigió a Dataiku y The Harris Poll 2026 (84%).",
+ "imagen": "contenido-linkedin/imagenes/gobernanza/tablero-iae.jpg",
+ "alt": "Tablero IAE™ de ejemplo: 8 cifras sobre adopción y gobernanza de IA y niveles de adopción por área"
+}

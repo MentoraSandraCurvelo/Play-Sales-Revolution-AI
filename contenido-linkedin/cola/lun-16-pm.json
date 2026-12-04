@@ -1,7 +1,7 @@
 {
  "id": "lun-16-pm",
- "estado": "texto_aprobado_falta_carrusel",
- "programado_bogota": "por_reprogramar (prueba 1 post al día, 17 al 30 nov)",
+ "estado": "aprobado",
+ "programado_bogota": "2026-12-07 07:30",
  "urn": null,
  "payload": {
   "author": "urn:li:person:tsJbwdb3B2",
@@ -15,9 +15,9 @@
   "lifecycleState": "PUBLISHED",
   "isReshareDisabledByAuthor": false
  },
- "nota": "Texto aprobado el 11 nov. No publicar hasta tener el carrusel PDF aprobado por Sandra (entonces pasa a 'aprobado'). Sin primer comentario aún. | 27 nov: Sandra pidió finanzas; la tarea 4 pasa a conciliación y legalizaciones (texto y lámina). Pendiente su visto bueno.",
+ "nota": "Texto aprobado el 11 nov. No publicar hasta tener el carrusel PDF aprobado por Sandra (entonces pasa a 'aprobado'). Sin primer comentario aún. | 27 nov: Sandra pidió finanzas; la tarea 4 pasa a conciliación y legalizaciones (texto y lámina). Pendiente su visto bueno. | 4 dic: Sandra aprobó el carrusel para el lun 7 a las 7:30. PDF rehecho con portada t0c y cierre t6c (7 láminas, tarea 4 conciliación y legalizaciones). Primer comentario pendiente.",
  "aprobado_por": "Sandra",
- "aprobado_el": "2026-11-11",
+ "aprobado_el": "2026-12-04",
  "programado_anterior": "2026-11-16 15:00",
  "documento": "contenido-linkedin/imagenes/semana-6/carrusel-5-tareas.pdf",
  "titulo_documento": "5 tareas que la IA puede preparar",

@@ -1,0 +1,25 @@
+{
+ "id": "mie-09-gobernanza-2",
+ "estado": "aprobado",
+ "aprobado_por": "Sandra",
+ "aprobado_el": "2026-12-04",
+ "programado_bogota": "2026-12-09 07:30",
+ "urn": null,
+ "payload": {
+  "author": "urn:li:person:tsJbwdb3B2",
+  "commentary": "⭕ La gobernanza de la IA no se decreta el día 1. Se construye sobre lo que mediste.\n\nHoy, 3 de cada 4 personas ya usan IA en su trabajo, y más de la mitad no se lo cuenta a su empresa. El riesgo real no es la IA: es la IA que nadie ve.\n\nPero la respuesta no es sacar reglas a ciegas. Una política escrita sin datos regula lo que uno imagina, no lo que pasa.\n\nPor eso en IAM™ el orden importa:\n\n⭕ Fase 1, meses 1 y 2: adopción y recuperación. Cada área trabaja con IA y medimos las horas que recupera en sus microprocesos.\n⭕ Mes 2: nacen los primeros agentes, cada uno con dueño y con un nivel de autonomía.\n⭕ Al cierre de la fase 1: la medición IAE™ muestra qué áreas tienen la IA instalada, cuáles están en adopción y cuáles en aprendizaje.\n⭕ Fase 2: con esos datos, la dirección toma el control con un comité, un inventario y reglas claras.\n\nLas juntas que obtienen más retorno de la IA son las que la tienen en su agenda. Y no se puede tener en la agenda lo que no se ha medido.\n\n¿Tu organización está escribiendo reglas de IA antes o después de medir?\n\n{hashtag|\\#|GobernanzaIA} {hashtag|\\#|InteligenciaArtificial} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|JuntasDirectivas} {hashtag|\\#|IAM}",
+  "visibility": "PUBLIC",
+  "distribution": {
+   "feedDistribution": "MAIN_FEED",
+   "targetEntities": [],
+   "thirdPartyDistributionChannels": []
+  },
+  "lifecycleState": "PUBLISHED",
+  "isReshareDisabledByAuthor": false
+ },
+ "primer_comentario": "Una pregunta que hago en la primera reunión con cualquier dirección: ¿cuántas herramientas de IA usa hoy su equipo? La respuesta casi siempre sorprende. Por eso medir va primero.",
+ "primer_comentario_estado": "aprobado",
+ "nota": "Gobernanza 2. Texto, imagen y primer comentario aprobados por Sandra el 4 dic.",
+ "imagen": "contenido-linkedin/imagenes/gobernanza/piramide.jpg",
+ "alt": "Pirámide IAM™: primero adopción y medición, después gobernanza"
+}

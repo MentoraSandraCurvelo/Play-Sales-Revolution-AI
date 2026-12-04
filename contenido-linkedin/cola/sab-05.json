@@ -1,6 +1,6 @@
 {
  "id": "sab-05",
- "estado": "texto_aprobado_verificar_viernes",
+ "estado": "aprobado",
  "aprobado_por": "Sandra",
  "aprobado_el": "2026-11-27",
  "programado_bogota": "2026-12-05 09:00",
@@ -17,7 +17,7 @@
   "lifecycleState": "PUBLISHED",
   "isReshareDisabledByAuthor": false
  },
- "primer_comentario": null,
- "primer_comentario_estado": null,
- "nota": "Aprobado 27 nov, PERO el texto describe lo que pasará en Barranquilla: el vie 4 Claude le pregunta a Sandra si fue así y lo ajusta; solo entonces pasa a 'aprobado'. No se inventa lo que dijeron."
+ "primer_comentario": "Un truco para encontrarla: pídele a cada persona del equipo que anote durante una semana qué tarea repitió más veces. La que más se repite casi nunca es la que uno imagina.",
+ "primer_comentario_estado": "aprobado",
+ "nota": "Aprobado 27 nov, PERO el texto describe lo que pasará en Barranquilla: el vie 4 Claude le pregunta a Sandra si fue así y lo ajusta; solo entonces pasa a 'aprobado'. No se inventa lo que dijeron. | 4 dic: Sandra confirmó el texto (\"perfecto\") y aprobó el primer comentario."
 }

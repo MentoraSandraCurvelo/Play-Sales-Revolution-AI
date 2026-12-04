@@ -1,4 +1,4 @@
-# Plan semana 7 · 7 al 13 dic 2026 (PROPUESTA, nada aprobado ni programado)
+# Plan semana 7 · 7 al 13 dic 2026 (APROBADO por Sandra el 4 dic 2026)
 Preparado el jue 3 dic. Semana de piezas grandes: gobernanza, newsletter ed. 3 y recap 2026. Propuesta: 1 post fuerte al día; 3:00 p. m. solo si Sandra quiere.
 
 | Día | Hora | Pieza | Estado | Falta |
@@ -11,5 +11,5 @@ Preparado el jue 3 dic. Semana de piezas grandes: gobernanza, newsletter ed. 3 y
 | Sáb 12 | 9:00 | Reflexión de cierre de año, texto corto | idea | texto |
 | Dom 13 | 17:00 | Encuesta: "¿Por qué área arrancarías la IA en 2027?" | idea | texto y opciones |
 
-Esta semana (pendientes): vie 4 7:30 Gobernanza 1 (tablero IAE) por aprobar; vie-04-pm aprobado con foto DSC08768, movido al lun 7 a las 3:00 p. m.; sab-05 texto por verificar; dom-06 primer comentario por aprobar.
+Esta semana: sab-05 y dom-06 aprobados con primer comentario (4 dic). Plan aprobado por Sandra el 4 dic: lun 7 carrusel 7:30 + Comfacesar 3 a las 3:00 p. m.; mar 8 Gobernanza 1; mié 9 Gobernanza 2.
 Moderación Comfacesar: la semana ya lleva newsletter y recap con Comfacesar; el resto sin cliente.

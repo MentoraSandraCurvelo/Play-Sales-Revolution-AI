@@ -18,8 +18,8 @@
   "isReshareDisabledByAuthor": false
  },
  "primer_comentario": "Una idea para enero: haz la misma pregunta de clima en la primera semana del año y repítela cada trimestre. La tendencia te dice más que cualquier foto.",
- "primer_comentario_estado": "pendiente_aprobacion",
- "nota": "Serie 'Lo que no se mide' 2. Aprobado 27 nov. Primer comentario: Sandra lo dio por aprobado pero no se había escrito; propuesto el 27 nov, pendiente de su sí.",
+ "primer_comentario_estado": "aprobado",
+ "nota": "Serie 'Lo que no se mide' 2. Aprobado 27 nov. Primer comentario: Sandra lo dio por aprobado pero no se había escrito; propuesto el 27 nov, pendiente de su sí. | 4 dic: Sandra aprobó el primer comentario.",
  "encuesta": {
   "pregunta": "¿La fiesta de fin de año de tu empresa refleja el clima del resto del año?",
   "opciones": [
