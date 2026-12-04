@@ -1,12 +1,12 @@
-# Edición 3 · jue 10 dic 2026 · Lo que nadie te dice de la IA
+# Edición 3 · jue 10 dic 2026 · Lo que nadie te dice de la IA (APROBADA por Sandra el 4 dic 2026)
 Estado: BORRADOR para aprobación de Sandra (preparado el lun 30 nov 2026).
-Tema: el caso Comfacesar completo (pieza 4 del plan "Caso Comfacesar", aprobado por Sandra el 27 nov). Reemplaza el tema de métricas de LinkedIn e Instagram, que pasa a una edición siguiente si Sandra está de acuerdo.
+Tema: el caso Comfacesar completo (cita de Fran Montero CONFIRMADA textual por Sandra el 4 dic) (pieza 4 del plan "Caso Comfacesar", aprobado por Sandra el 27 nov). Reemplaza el tema de métricas de LinkedIn e Instagram, que pasa a una edición siguiente si Sandra está de acuerdo.
 Público: directores, gerentes y líderes que deciden por su organización (regla 31).
 Reglas del caso: se nombra a Comfacesar y a su director (aprobado en el post del 30 nov). Cifras oficiales de cierre: 255 h/semana, casi 1.100 h/mes. Sin cifras en dinero. Sin nombres de otras personas del equipo cliente en el texto.
 Portada: newsletter/edicion-03-banner.jpg (foto real de Sandra en el cierre, DSC08724, traje rojo IAM™ Ambassadors)
 Imágenes dentro del artículo (regla 15): ed03-img1-areas.jpg (fondo blanco), ed03-img2-regla.jpg (fondo rojo), ed03-img3-horas.jpg (fondo negro)
 Video en la mitad: ed03-video-caso.mp4 (la ruta del caso en un tablero, solo con cifras reales de cierre)
-Guía (palabra clave CASO): página web https://iamlatam.co/guias/medir-ia-por-area/ (regla 41: guía en HTML). Archivo listo: newsletter/guia-medir-ia-por-area.html. Falta publicarla en Netlify con el sí de Sandra.
+Guía (DESCARTADA el 4 dic por Sandra: sin llamado CASO, cierre con pregunta): página web https://iamlatam.co/guias/medir-ia-por-area/ (regla 41: guía en HTML). Archivo listo: newsletter/guia-medir-ia-por-area.html. Falta publicarla en Netlify con el sí de Sandra.
 Respuesta propuesta: "Hola [nombre], aquí está tu guía: https://iamlatam.co/guias/medir-ia-por-area/ ¿Cuántas áreas tiene tu organización y por cuál empezarías?"
 Fuentes y verificación: no se citan funciones ni planes de herramientas (los prompts sirven en cualquier IA). Las cifras son las de la medición de cierre del proyecto (plan del caso, 27 nov) y la de confianza (4,7 a 8,6) ya publicada el 28 nov.
 ---
@@ -95,9 +95,7 @@ Cambia lo que está entre [corchetes] y pégalo en cualquier IA.
 Gracias a Comfacesar por demostrar que se puede hacerlo distinto.
 
 ---
-**¿Quieres hacerlo en tu organización?** Armé la guía **"Cómo medir la IA área por área"**: la plantilla de línea base, la pregunta de confianza, la medición de cierre y los prompts, listos para copiar.
-
-**Escribe CASO en los comentarios** y te la envío.
+**¿Qué área de tu organización medirías primero?** Te leo en los comentarios.
 
 Si quieres seguir viendo **lo que nadie te dice de la IA**, sígueme a mí y a la página de **IAM™**. Cada 15 días, una verdad nueva.
 

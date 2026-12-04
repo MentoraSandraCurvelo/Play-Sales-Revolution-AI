@@ -1,0 +1,23 @@
+{
+  "id": "dom-13",
+  "estado": "aprobado",
+  "aprobado_por": "Sandra",
+  "aprobado_el": "2026-12-04",
+  "programado_bogota": "2026-12-13 17:00",
+  "urn": null,
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "Enero llega con la misma lista de siempre: vender más, crecer más, ser más productivos.\n\nPero hay una pregunta que casi nadie se hace antes de fijar la meta:\n\n¿Cuánto tiempo se le va hoy a tu equipo en lo que no vende, no atiende y no decide?\n\nSi no sabes ese número, la meta de productividad de 2027 es un deseo, no un plan.\n\nAntes de escribir tus metas, mide 3 cosas en la primera semana de enero:\n\n⭕ Las 5 tareas que más se repiten en cada área.\n⭕ Cuántas horas a la semana le toma cada una.\n⭕ Cuáles podría preparar la IA para que tu gente revise y decida.\n\nCon ese dato, la meta deja de ser \"ser más productivos\" y pasa a ser \"recuperar X horas al mes\".\n\nUna meta que no se puede medir no se puede cumplir.\n\n{hashtag|\\#|Productividad} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Liderazgo} {hashtag|\\#|IAM} {hashtag|\\#|IAMIntelligent} {hashtag|\\#|IAMInfluence} {hashtag|\\#|IAMCommercial} {hashtag|\\#|IAMSocial} {hashtag|\\#|IAMAmbassadors}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
+  },
+  "primer_comentario": "Un consejo práctico: haz la medición de la primera semana con una hoja de 4 columnas: tarea, veces por semana, minutos por vez y quién la hace. No necesitas más para empezar.",
+  "primer_comentario_estado": "aprobado",
+  "nota": "Serie Lo que no se mide 3. Aprobado por Sandra el 4 dic con su primer comentario. Solo texto."
+}

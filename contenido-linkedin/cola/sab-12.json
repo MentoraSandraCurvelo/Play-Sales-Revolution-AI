@@ -1,0 +1,23 @@
+{
+  "id": "sab-12",
+  "estado": "aprobado",
+  "aprobado_por": "Sandra",
+  "aprobado_el": "2026-12-04",
+  "programado_bogota": "2026-12-12 09:00",
+  "urn": null,
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "Este año entré a muchas empresas con la misma pregunta: ¿qué tarea le quita más tiempo a tu equipo?\n\nY aprendí 3 cosas que no estaban en ningún libro:\n\n⭕ La gente no le tiene miedo a la IA. Le tiene miedo a equivocarse delante de su jefe.\n⭕ El área que más se resiste al principio suele ser la que más horas recupera al final.\n⭕ Ningún equipo cambió por una capacitación. Cambiaron cuando vieron su propio tiempo recuperado en un número.\n\n2027 no va a ser el año de usar IA. Va a ser el año de demostrar qué cambió con ella.\n\n¿Qué aprendiste tú este año sobre la IA en tu equipo?\n\n{hashtag|\\#|IAEmpresarial} {hashtag|\\#|Liderazgo} {hashtag|\\#|IAM} {hashtag|\\#|IAMIntelligent} {hashtag|\\#|IAMInfluence} {hashtag|\\#|IAMCommercial} {hashtag|\\#|IAMSocial} {hashtag|\\#|IAMAmbassadors}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
+  },
+  "primer_comentario": "Si tuviera que quedarme con una sola: medir antes de automatizar. Todo lo demás se construye sobre ese dato.",
+  "primer_comentario_estado": "aprobado",
+  "nota": "Reflexión de cierre de año. Aprobado por Sandra el 4 dic con su primer comentario. Solo texto."
+}
