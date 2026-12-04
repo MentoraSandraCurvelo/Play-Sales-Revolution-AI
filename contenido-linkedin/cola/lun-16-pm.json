@@ -15,11 +15,13 @@
   "lifecycleState": "PUBLISHED",
   "isReshareDisabledByAuthor": false
  },
- "nota": "Texto aprobado el 11 nov. No publicar hasta tener el carrusel PDF aprobado por Sandra (entonces pasa a 'aprobado'). Sin primer comentario aún. | 27 nov: Sandra pidió finanzas; la tarea 4 pasa a conciliación y legalizaciones (texto y lámina). Pendiente su visto bueno. | 4 dic: Sandra aprobó el carrusel para el lun 7 a las 7:30. PDF rehecho con portada t0c y cierre t6c (7 láminas, tarea 4 conciliación y legalizaciones). Primer comentario pendiente.",
+ "nota": "Texto aprobado el 11 nov. No publicar hasta tener el carrusel PDF aprobado por Sandra (entonces pasa a 'aprobado'). Sin primer comentario aún. | 27 nov: Sandra pidió finanzas; la tarea 4 pasa a conciliación y legalizaciones (texto y lámina). Pendiente su visto bueno. | 4 dic: Sandra aprobó el carrusel para el lun 7 a las 7:30. PDF rehecho con portada t0c y cierre t6c (7 láminas, tarea 4 conciliación y legalizaciones). Primer comentario pendiente. | 4 dic: Sandra aprobó el primer comentario.",
  "aprobado_por": "Sandra",
  "aprobado_el": "2026-12-04",
  "programado_anterior": "2026-11-16 15:00",
  "documento": "contenido-linkedin/imagenes/semana-6/carrusel-5-tareas.pdf",
  "titulo_documento": "5 tareas que la IA puede preparar",
- "nota_visual": "27 nov: carrusel propuesto, pendiente visto bueno de Sandra"
+ "nota_visual": "27 nov: carrusel propuesto, pendiente visto bueno de Sandra",
+ "primer_comentario": "¿Cuál de las 5 le pasarías primero a la IA en tu equipo? Yo siempre recomiendo empezar por el acta: se nota desde la primera reunión.",
+ "primer_comentario_estado": "aprobado"
 }
