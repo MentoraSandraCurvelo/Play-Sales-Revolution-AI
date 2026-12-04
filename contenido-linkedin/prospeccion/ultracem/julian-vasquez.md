@@ -14,3 +14,4 @@ Fuente: VTT "⭕️Ultracem _ Julián Vásquez _ Reunión Presencial _ Barranqui
 - 2 dic, 5:00 p. m.: Sandra le pidió por WhatsApp el contacto de Iveth y de tecnología. Visto, sin respuesta al 4 dic.
 - Propuesta: no escribir el fin de semana; mensaje el lun 7 que le quite trabajo (borrador pendiente de aprobación).
 - 4 dic: propuesta de 1 página lista (propuesta-1-pagina-ultracem.pdf). VTT movido en Dropbox a 3-Clientes/3. Pipeline/Ultracem. Recordatorio mié 9 dic 8:00 a. m. (puente festivo).
+- 4 dic: Sandra APROBÓ la propuesta de 1 página.
