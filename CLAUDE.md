@@ -57,6 +57,9 @@ además de la fecha. Cuando se agenda algo, la hora que se confirma es la suya.
 
 - Siempre en **español**.
 - **Comas en lugar de guiones largos o rayas.**
+- **Nunca coma antes de «y»** (ni antes de «e», «o», «u»). No se ve bien. Se
+  escribe «los procesos, los tableros y la gobernanza», nunca «, y la
+  gobernanza». Aplica a correos, diapositivas, Slack, documentos y diplomas.
 - Mensajes de Slack: máximo unas 6 líneas.
 - Ventana de publicación: de 8:00 a 17:00, días hábiles.
 
