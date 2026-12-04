@@ -1,0 +1,52 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Guion demo Elias</title><style>
+body{font-family:Inter,'Helvetica Neue',Arial,sans-serif;color:#141414;max-width:780px;margin:40px auto;padding:0 24px;line-height:1.5;font-size:15px}
+h1{font-size:28px;margin-bottom:4px}h1 span{color:#d4141c}h2{color:#d4141c;font-size:18px;margin-top:28px;border-bottom:2px solid #141414;padding-bottom:4px}
+.p{background:#141414;color:#fff;padding:14px 16px;border-radius:6px;font-family:Menlo,monospace;font-size:13px;white-space:pre-wrap}
+.n{color:#666;font-size:13px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:6px 8px;font-size:13px;text-align:left}th{background:#141414;color:#fff}
+</style></head><body>
+<h1>Demo para Elias Torres Ramos <span>· 20 minutos</span></h1>
+<div class="n">CFO de Aeroestudios SAS y Batimetría SAS, Medellín. Ya usa IA en tesorería, compras, contabilidad y gestión humana, y tiene un análisis financiero 360°. Lo que le falta: medir las horas que la IA le devuelve a su equipo. Todos los datos de la demo son de una empresa ficticia, "Ingeniería Andina SAS".</div>
+
+<h2>Antes de la reunión (10 minutos)</h2>
+<ol>
+<li>Abre Claude (o la IA que vayas a usar en pantalla) y ten a mano los 2 archivos de DATOS.</li>
+<li>Abre los 2 archivos de RESPUESTA en otra ventana, solo para ti: así sabes qué debe encontrar la IA.</li>
+<li>Ten lista la lámina <b>3-lamina-horas.png</b>.</li>
+<li>Haz la demo 1 vez completa tú sola, para medir el tiempo.</li>
+</ol>
+
+<h2>Minuto 0 a 3 · Escuchar primero</h2>
+<p>Pregúntale, y anota las respuestas, porque son su línea base:</p>
+<ul><li>¿Cuántas cuentas bancarias concilia tu equipo cada mes y cuánto tiempo les toma?</li>
+<li>¿Cada cuánto actualizan el flujo de caja y quién lo hace?</li>
+<li>De lo que ya hacen con IA, ¿qué medición tienen hoy del tiempo que ahorran?</li></ul>
+
+<h2>Minuto 3 a 8 · Demo 1: conciliación bancaria</h2>
+<p>Sube <b>1-conciliacion-noviembre-DATOS.xlsx</b> y pega:</p>
+<div class="p">Eres analista de tesorería. En este archivo están el extracto bancario y el auxiliar contable de noviembre de la cuenta 0457. Concilia: cruza movimiento por movimiento, dime qué partidas no cuadran, clasifícalas (partida en tránsito, gasto bancario no registrado, ingreso sin identificar, duplicado o error de digitación) y arma la conciliación con el saldo bancario ajustado y el saldo en libros ajustado. Al final, dame la lista de ajustes que debe registrar contabilidad. No inventes datos: si algo no se puede identificar, dilo.</div>
+<p><b>Lo que debe encontrar (8 diferencias):</b> consignación en tránsito RC-0912 por $42.300.000, transferencia en tránsito CE-4421 por $18.750.000, comisiones por $385.000, GMF por $1.284.600, rendimientos por $214.300, transferencia sin identificar del 21 nov por $7.850.000, arriendo CE-4411 registrado dos veces por $9.800.000 y error de digitación en CE-4418 ($12.450.000 en libros contra $12.540.000 en el banco). Diferencia final: $0.</p>
+<p><b>Frase para Elias:</b> "Esto le toma a un analista entre 3 y 4 horas por cuenta. Aquí fueron 2 minutos, y la persona revisa y firma. Ese tiempo es el que medimos."</p>
+
+<h2>Minuto 8 a 13 · Demo 2: flujo de caja a 13 semanas</h2>
+<p>Sube <b>2-flujo-caja-13-semanas-DATOS.xlsx</b> y pega:</p>
+<div class="p">Eres el director financiero de una empresa de ingeniería por proyectos. Con la cartera por cobrar, las cuentas por pagar y los parámetros de este archivo, arma el flujo de caja de las próximas 13 semanas, semana por semana: saldo inicial, entradas, salidas y saldo final. Ten en cuenta el comportamiento de pago de cada cliente (si suele pagar 2 semanas tarde, proyéctalo así). Marca las semanas en que el saldo queda por debajo de la caja mínima, explica qué lo causa y dame 3 opciones concretas para cubrir ese hueco.</div>
+<p><b>Lo que debe encontrar:</b> el saldo baja de la caja mínima de $150.000.000 en las semanas 10 y 11 (8 al 21 de febrero de 2027), con $146.850.000 y $129.250.000, porque coinciden las cesantías, 2 nóminas, la retención en la fuente y la seguridad social, mientras Subestación Caribe paga tarde. Opciones típicas: adelantar el cobro del hito FE-2262, negociar fechas con proveedores o una línea de crédito puente.</p>
+<p><b>Frase para Elias:</b> "La IA no decide por ti. Te muestra en 2 minutos dónde se aprieta la caja, y tu equipo dedica el tiempo a decidir qué hacer."</p>
+
+<h2>Minuto 13 a 17 · La lámina de horas</h2>
+<p>Muestra <b>3-lamina-horas.png</b>. Di claro que es un ejemplo. El mensaje: "Tu 360° ya mide la operación. Lo que le sumamos es la línea base de horas por tarea, para que la eficiencia de la IA sea un dato que le muestras a la junta." Ejemplo: 64 horas al mes antes, 21 con IA, 43 recuperadas.</p>
+
+<h2>Minuto 17 a 20 · Cierre</h2>
+<ul><li>"Si quieres, hacemos la línea base de tu área en 2 semanas, con tus tareas reales."</li>
+<li>Pregúntale quién más debe estar en la siguiente conversación (gerencia general o gestión humana).</li>
+<li>Agenda el siguiente paso antes de colgar.</li></ul>
+
+<h2>Archivos</h2>
+<table><tr><th>Archivo</th><th>Para qué</th></tr>
+<tr><td>1-conciliacion-noviembre-DATOS.xlsx</td><td>Se sube en la demo</td></tr>
+<tr><td>1-conciliacion-noviembre-RESPUESTA.xlsx</td><td>Solo para ti</td></tr>
+<tr><td>2-flujo-caja-13-semanas-DATOS.xlsx</td><td>Se sube en la demo</td></tr>
+<tr><td>2-flujo-caja-13-semanas-RESPUESTA.xlsx</td><td>Solo para ti</td></tr>
+<tr><td>3-lamina-horas.png</td><td>Se muestra en pantalla</td></tr></table>
+<p class="n">Todos los nombres, cifras y horas son ficticios y están marcados como ejemplo. Ningún dato es de un cliente de IAM™.</p>
+</body></html>
