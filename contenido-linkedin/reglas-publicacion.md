@@ -366,3 +366,6 @@ Los tableros de las POC (PQRSDF, radar de pliegos, Plan de Desarrollo) son el si
 
 ## 63. Mensajes aprobados que Chrome envía cuando aceptan (3 dic 2026, Sandra)
 - Cuando Sandra aprueba un mensaje para alguien que aún no acepta la invitación, se deja en la Cola (regla 63). Chrome revisa en cada corrida; si aceptó y no hay conversación previa, envía el texto exacto una vez como Sandra y lo reporta. Si responde, no contesta: se lo muestra a Sandra. Primer caso: Elias Torres Ramos.
+
+## Regla 64 (4 dic 2026, Sandra): todo pendiente de Chrome va con su link y su prompt
+Cada vez que en el 📌 ACUMULADO SANDRA quede algo por pegar en Chrome, se escribe ahí mismo el bloque 🟢 PEGA EN CHROME completo y los links directos (post, comentario, perfil o carpeta), para que no se pierda en la conversación. Nunca decir solo "pegar el prompt de X".
