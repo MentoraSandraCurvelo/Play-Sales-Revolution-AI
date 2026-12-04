@@ -11,5 +11,5 @@ Preparado el jue 3 dic. Semana de piezas grandes: gobernanza, newsletter ed. 3 y
 | Sáb 12 | 9:00 | Reflexión de cierre de año, texto corto | idea | texto |
 | Dom 13 | 17:00 | Encuesta: "¿Por qué área arrancarías la IA en 2027?" | idea | texto y opciones |
 
-Esta semana (pendientes): vie 4 7:30 Gobernanza 1 (tablero IAE) por aprobar; vie-04-pm falta foto; sab-05 texto por verificar; dom-06 primer comentario por aprobar.
+Esta semana (pendientes): vie 4 7:30 Gobernanza 1 (tablero IAE) por aprobar; vie-04-pm aprobado con foto DSC08768, movido al lun 7 a las 3:00 p. m.; sab-05 texto por verificar; dom-06 primer comentario por aprobar.
 Moderación Comfacesar: la semana ya lleva newsletter y recap con Comfacesar; el resto sin cliente.

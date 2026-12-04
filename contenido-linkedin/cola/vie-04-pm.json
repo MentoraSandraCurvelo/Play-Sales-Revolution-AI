@@ -1,9 +1,9 @@
 {
  "id": "vie-04-pm",
- "estado": "texto_aprobado_falta_foto",
+ "estado": "aprobado",
  "aprobado_por": "Sandra",
  "aprobado_el": "2026-11-27",
- "programado_bogota": "2026-12-04 15:00",
+ "programado_bogota": "2026-12-07 15:00",
  "urn": null,
  "payload": {
   "author": "urn:li:person:tsJbwdb3B2",
@@ -19,5 +19,7 @@
  },
  "primer_comentario": "La que más resistencia genera al principio es la 1: medir. Nadie quiere ver cuánto tiempo se le va en tareas repetitivas. Pero es la que después más se agradece.",
  "primer_comentario_estado": "aprobado",
- "nota": "Caso Comfacesar 3. Texto y comentario aprobados 27 nov. Falta elegir foto (gente trabajando) de la carpeta de Giovanni; pasa a 'aprobado' cuando Sandra vea la foto."
+ "nota": "Caso Comfacesar 3. Texto y comentario aprobados 27 nov. Falta elegir foto (gente trabajando) de la carpeta de Giovanni; pasa a 'aprobado' cuando Sandra vea la foto. | 4 dic: Sandra aprobó la foto DSC08768 (cierre, pirámide de herramientas), el texto y el primer comentario. Se movió al lunes 7 dic a las 3:00 p. m. por decisión de Sandra.",
+ "imagen": "contenido-linkedin/fotos/comfacesar-cierre-DSC08768.jpg",
+ "alt": "Sandra Curvelo presenta en el cierre del programa IAM™ Ambassadors: una herramienta de IA para cada pilar"
 }
