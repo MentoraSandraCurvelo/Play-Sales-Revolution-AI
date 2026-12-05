@@ -1,23 +1,24 @@
 {
- "id": "sab-05",
- "estado": "aprobado",
- "aprobado_por": "Sandra",
- "aprobado_el": "2026-11-27",
- "programado_bogota": "2026-12-05 09:00",
- "urn": null,
- "payload": {
-  "author": "urn:li:person:tsJbwdb3B2",
-  "commentary": "Esta semana estuve en Barranquilla tomándome cafés con empresarios.\n\nNinguno me preguntó qué herramienta de IA usar.\n\nTodos me preguntaron lo mismo: \"¿por dónde empiezo?\"\n\nMi respuesta siempre es igual: por la tarea que más se repite y más tiempo le quita a tu equipo. Ahí está tu primer resultado.\n\n¿Cuál es esa tarea en tu empresa?\n\n{hashtag|\\#|IAEmpresarial} {hashtag|\\#|Productividad} {hashtag|\\#|IAM} {hashtag|\\#|IAMIntelligent} {hashtag|\\#|IAMInfluence} {hashtag|\\#|IAMCommercial} {hashtag|\\#|IAMSocial} {hashtag|\\#|IAMAmbassadors}",
-  "visibility": "PUBLIC",
-  "distribution": {
-   "feedDistribution": "MAIN_FEED",
-   "targetEntities": [],
-   "thirdPartyDistributionChannels": []
+  "id": "sab-05",
+  "estado": "publicado",
+  "aprobado_por": "Sandra",
+  "aprobado_el": "2026-11-27",
+  "programado_bogota": "2026-12-05 09:00",
+  "urn": "urn:li:share:7534981163720036352",
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "Esta semana estuve en Barranquilla tomándome cafés con empresarios.\n\nNinguno me preguntó qué herramienta de IA usar.\n\nTodos me preguntaron lo mismo: \"¿por dónde empiezo?\"\n\nMi respuesta siempre es igual: por la tarea que más se repite y más tiempo le quita a tu equipo. Ahí está tu primer resultado.\n\n¿Cuál es esa tarea en tu empresa?\n\n{hashtag|\\#|IAEmpresarial} {hashtag|\\#|Productividad} {hashtag|\\#|IAM} {hashtag|\\#|IAMIntelligent} {hashtag|\\#|IAMInfluence} {hashtag|\\#|IAMCommercial} {hashtag|\\#|IAMSocial} {hashtag|\\#|IAMAmbassadors}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
   },
-  "lifecycleState": "PUBLISHED",
-  "isReshareDisabledByAuthor": false
- },
- "primer_comentario": "Un truco para encontrarla: pídele a cada persona del equipo que anote durante una semana qué tarea repitió más veces. La que más se repite casi nunca es la que uno imagina.",
- "primer_comentario_estado": "aprobado",
- "nota": "Aprobado 27 nov, PERO el texto describe lo que pasará en Barranquilla: el vie 4 Claude le pregunta a Sandra si fue así y lo ajusta; solo entonces pasa a 'aprobado'. No se inventa lo que dijeron. | 4 dic: Sandra confirmó el texto (\"perfecto\") y aprobó el primer comentario."
+  "primer_comentario": "Un truco para encontrarla: pídele a cada persona del equipo que anote durante una semana qué tarea repitió más veces. La que más se repite casi nunca es la que uno imagina.",
+  "primer_comentario_estado": "aprobado",
+  "nota": "Aprobado 27 nov, PERO el texto describe lo que pasará en Barranquilla: el vie 4 Claude le pregunta a Sandra si fue así y lo ajusta; solo entonces pasa a 'aprobado'. No se inventa lo que dijeron. | 4 dic: Sandra confirmó el texto (\"perfecto\") y aprobó el primer comentario.",
+  "publicado_utc": "2026-12-05T14:05:03+00:00"
 }
