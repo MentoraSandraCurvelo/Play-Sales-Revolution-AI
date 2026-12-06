@@ -19,6 +19,16 @@ description: "Editor IA de Sandra: agente fijo para TODOS sus temas personales e
 * Color cálido, cortes al ritmo de la música y cámara lenta en los momentos emotivos.
 * Español de Colombia. Nada de guiones para separar ideas, se usan comas.
 
+## Carpetas en el Mac de Sandra
+`Downloads/Editor IA/NN Tema/originales` y `.../entregables`. Ya existen: 01 Arbol de Navidad (entregado), 02 Pizza Francesco (entregado). Pendientes: Carta a Santa, Novena (Francesco de Melchor), Elfo.
+Sandra descarga a Descargas desde el iPhone o Google Fotos; el editor mueve cada tanda a su carpeta.
+
+## Dos estilos probados
+* **Emotivo de cine** (árbol, Santa, novena): letra Snell Roundhand con banda oscura, Ken Burns lento, color cálido, sin audio para que ella ponga la canción.
+* **TikTok instructivo** (pizza, recetas): etiqueta roja #C00000 "PASO N" en Arial Black, texto grande con borde negro, cortes rápidos, **se conserva la voz original** de Francesco normalizada a -16 LUFS. Duración de 60 a 75 s.
+* Las cámaras del iPhone son HLG 4K: siempre tonemap a SDR bt709. Los textos nunca tapan caras: si la cara está arriba, el texto va abajo.
+* Si aparece otra adulta al fondo (por ejemplo personal de la casa), también se evita por privacidad.
+
 ## Música
 No se incrustan canciones comerciales con derechos de autor. El video se entrega sin música o con un ambiente suave, y Sandra agrega la canción desde la biblioteca de Instagram o TikTok al publicar. Se sugieren 2 o 3 canciones y los cortes se ajustan al tempo.
 
