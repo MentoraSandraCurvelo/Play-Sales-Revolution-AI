@@ -174,3 +174,8 @@ Formato 3 párrafos. Comparación A vs B el lun 30 nov.
 - (7 dic) LinkedIn: quedan 3 invitaciones personalizadas (con nota) este mes. Usarlas solo para prospectos prioritarios.
 - (6 dic) Oscar Zuluaga (Satena) respondió: "Claro que sí, me parece interesante. Déjame me contacto con Mateo y le comento". Pendiente respuesta de Sandra.
 - (7 dic) Sandra APROBÓ el mensaje personalizado a Gina (VP Global) para el mié 9, 7:45 a. m. Satena: tablero de 1 hoja https://claude.ai/artifact/NkzCLGnvchfyiLhMyWsPHk (prospeccion/satena/), para que Oscar Zuluaga lo pase a Mateo Arjona (CEO). Pendiente: revisión de Sandra y link público.
+
+### 7 dic, prioridad Andrés Téllez (CCB)
+- Andrés está en caliente: la reunión tiene que ser ESTA semana. Opciones de 1 hora por Teams: mié 9, 2:00 p. m., o jue 10, 10:00 a. m.
+- "Nada para el 15" aplica solo a Andrés. Los demás conservan sus 2 opciones (una de esta semana y otra de la próxima).
+- Si Andrés no puede en ninguna de las 2, el único hueco libre que queda esta semana es el mié 9 a las 5:00 p. m.
