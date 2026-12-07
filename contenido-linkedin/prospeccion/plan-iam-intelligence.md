@@ -179,3 +179,4 @@ Formato 3 párrafos. Comparación A vs B el lun 30 nov.
 - Andrés está en caliente: la reunión tiene que ser ESTA semana. Opciones de 1 hora por Teams: mié 9, 2:00 p. m., o jue 10, 10:00 a. m.
 - "Nada para el 15" aplica solo a Andrés. Los demás conservan sus 2 opciones (una de esta semana y otra de la próxima).
 - Si Andrés no puede en ninguna de las 2, el único hueco libre que queda esta semana es el mié 9 a las 5:00 p. m.
+- 7 dic: mensaje a Andrés ENVIADO por Sandra (mié 9, 2:00 p. m. o jue 10, 10:00 a. m., 1 hora por Teams). Esperando su respuesta con hora y correo para crear el evento en Outlook.
