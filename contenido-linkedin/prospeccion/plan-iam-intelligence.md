@@ -166,3 +166,5 @@ Formato 3 párrafos. Comparación A vs B el lun 30 nov.
 
 - 3 dic 2026: Elias Torres Ramos, Director Financiero (CFO) de Aeroestudios SAS y Batimetría SAS (ingeniería para el sector energético), Medellín. 2º grado, 20 conexiones en común. Comentamos su post de EXPL{AI}N Medellín (IA como sistema integrado). Propuesta: invitación sin nota hoy (regla 53, comentado el mismo día). Mensaje de agradecimiento listo para cuando acepte (en el chat del 3 dic).
 - (6 dic) Zuleima Radi DESCARTADA por Sandra. No se le escribe más ni se reactiva.
+- (7 dic) Reactivación aprobada por Sandra: Gina Marcela, Yamil Egel, Fernando Barraza, Fabián Rincón, Octavio Socarrás (envío mié 9). Jaime Gómez y Víctor Fajardo: Sandra decide responder aunque la apertura sea de Bruno (borradores por aprobar). Gustavo Méndez (Nebo): NO se le escribe. Johan Serrano (referido de Juan Fernando Sierra): invitación aprobada + toque por WhatsApp.
+- (7 dic) Horarios ajustados contra Outlook: jue 10 ocupado 9-10 (Klaren's), 2:20-3:45 (oftalmología), 4-7 (cumpleaños); vie 11 9-10 (Escandón); mié 9 11-12 cruce Coquecol y Drummond.
