@@ -1,0 +1,142 @@
+<title>IAM™ para SATENA</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: propuesta comercial de una hoja para la presidencia de una aerolínea
+   IDEA un tablero de vuelo: la ruta del proyecto como plan de vuelo y el IAE™ como instrumento
+   PICTURE ruta de vuelo animada (línea base, piloto, tablero) + barras antes y después por área
+   COLOUR negro #141414 de fondo en la banda, blanco abajo, rojo IAM™ #d4141c, rojo oscuro #7a0a0f
+   TYPE Archivo 800 + Inter
+   LAYOUT laptop: banda negra con título y KPI, ruta debajo a lo ancho; luego barras | IAE™; móvil apilado */
+:root{color-scheme:light;--bg:#fff;--ink:#141414;--mut:#5c5c5c;--line:#e4e4e4;--red:#d4141c;--dred:#7a0a0f;--blk:#141414;--soft:#f6f6f6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,Arial,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:var(--blk);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(28px,4vw,52px))}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:14px;color:#cfcfcf}
+.brand{font:800 22px Archivo,Arial,sans-serif;color:#fff}
+.brand b{color:var(--red)}
+h1{font:800 clamp(32px,4.6vw,52px)/1.05 Archivo,Arial,sans-serif;letter-spacing:-.02em;margin:22px 0 10px;max-width:900px}
+.lead{font-size:17px;color:#d9d9d9;max-width:760px;margin:0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:12px;margin-top:28px}
+.kpi{border-top:3px solid var(--red);padding-top:10px}
+.kpi .n{font:800 clamp(34px,4vw,46px)/1 Archivo,Arial,sans-serif;white-space:nowrap}
+.kpi .l{font-size:14px;color:#cfcfcf;margin-top:6px}
+.route{position:relative;height:190px;margin-top:30px}
+.route svg{position:absolute;inset:0;width:100%;height:100%}
+.stops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:4px}
+.stop b{display:block;font:700 17px Archivo,Arial,sans-serif;color:#fff}
+.stop span{font-size:14px;color:#cfcfcf}
+.stop:nth-child(2){text-align:center}.stop:nth-child(3){text-align:right}
+h2{font:800 clamp(22px,2.4vw,28px)/1.15 Archivo,Arial,sans-serif;letter-spacing:-.01em;margin:0 0 6px}
+.sub{color:var(--mut);font-size:15px;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.row{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 4.5em;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.row .a{font-size:15px;font-weight:600;line-height:1.25}
+.bars{position:relative;height:26px}
+.bar{position:absolute;left:0;height:12px;border-radius:2px;width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.bar.b{top:0;background:#c9c9c9}.bar.d{top:14px;background:var(--red)}
+.row .v{font:700 15px Archivo,Arial,sans-serif;color:var(--red);text-align:right;white-space:nowrap}
+.legend{display:flex;gap:18px;font-size:13px;color:var(--mut);margin-top:10px;flex-wrap:wrap}
+.legend i{display:inline-block;width:14px;height:10px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.fig{position:relative;height:260px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.case{background:var(--soft)}
+.cg{display:grid;grid-template-columns:minmax(0,1.1fr) repeat(3,minmax(0,1fr));gap:20px;align-items:end}
+.cn{font:800 clamp(30px,3.4vw,40px)/1 Archivo,Arial,sans-serif;color:var(--dred);white-space:nowrap}
+.cl{font-size:14px;color:var(--mut);margin-top:6px}
+.rule{background:var(--red);color:#fff}
+.rg{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.rule p{font:800 clamp(22px,2.6vw,30px)/1.15 Archivo,Arial,sans-serif;margin:0;letter-spacing:-.01em}
+.cta{background:#fff;color:var(--ink);border-radius:6px;padding:16px 20px;max-width:460px;font-size:15px}
+.cta b{display:block;font:800 18px Archivo,Arial,sans-serif;margin-bottom:4px}
+footer .fg{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:14px;color:var(--mut)}
+footer img{height:56px;width:auto}
+.note{font-size:13px;color:var(--mut);margin-top:14px}
+@media(max-width:820px){.grid{grid-template-columns:minmax(0,1fr)}.cg{grid-template-columns:repeat(3,minmax(0,1fr))}.cg>div:first-child{grid-column:1/-1}}
+@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr) 4em}.row .bars{grid-column:1/-1;grid-row:2}.stops{grid-template-columns:minmax(0,1fr)}.stop:nth-child(n){text-align:left}.route{height:120px}.cg{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.bar{transition:none}}
+</style>
+
+<header class="band hero"><div class="wrap">
+  <div class="top"><div class="brand">IAM<b>™</b> Intelligence</div><div>Propuesta para SATENA · diciembre 2026</div></div>
+  <h1>Conectar regiones es la misión. Recuperar horas para cumplirla es el método.</h1>
+  <p class="lead">El IAE™, Índice de IA Empresarial, funciona como un índice bursátil de la IA: mide cada área con una línea base, cuánto tarda hoy cada proceso, cuánto tarda con IA y si los procesos están al día, semana a semana.</p>
+  <p style="font-size:13px;color:#9a9a9a;margin:24px 0 0">Tablero IAE™ con datos de ejemplo para SATENA</p>
+  <div class="kpis" style="margin-top:10px">
+    <div class="kpi"><div class="n" data-c="212" data-s=" h">0</div><div class="l">horas a la semana que se podrían recuperar</div></div>
+    <div class="kpi"><div class="n" data-c="5">0</div><div class="l">áreas medidas en el piloto</div></div>
+    <div class="kpi"><div class="n" data-c="74" data-s="/100">0</div><div class="l">Índice IAE™ en la semana 8</div></div>
+    <div class="kpi"><div class="n" data-c="92" data-s=" %">0</div><div class="l">procesos al día</div></div>
+  </div>
+  <div class="route" id="route"></div>
+  <div class="stops">
+    <div class="stop"><b>Semanas 1 y 2 · Línea base</b><span>Cuánto tarda hoy cada proceso</span></div>
+    <div class="stop"><b>Semanas 3 a 6 · Piloto por área</b><span>La IA prepara, la persona decide</span></div>
+    <div class="stop"><b>Semanas 7 y 8 · Tablero IAE™</b><span>Horas recuperadas y uso real</span></div>
+  </div>
+</div></header>
+
+<section class="band"><div class="wrap grid">
+  <div>
+    <h2>Dónde se van las horas, y cuántas vuelven</h2>
+    <p class="sub">Horas a la semana por área, antes y después de la IA (datos de ejemplo)</p>
+    <div id="rows"></div>
+    <div class="legend"><span><i style="background:#c9c9c9"></i>Hoy (línea base)</span><span><i style="background:var(--red)"></i>Con IA, semana 8</span><span>En rojo: horas recuperadas</span></div>
+  </div>
+  <div>
+    <h2>El IAE™ sube cada semana</h2>
+    <p class="sub">Uso de la IA por área, de 0 a 100 (datos de ejemplo)</p>
+    <div class="fig" id="iae"></div>
+  </div>
+</div></section>
+
+<section class="band case"><div class="wrap cg">
+  <div><h2>Esto ya pasó</h2><p class="sub" style="margin:0">Caso real: una caja de compensación en Colombia, medición de cierre</p></div>
+  <div><div class="cn">18</div><div class="cl">áreas trabajando con IA</div></div>
+  <div><div class="cn">255 h</div><div class="cl">recuperadas cada semana</div></div>
+  <div><div class="cn">4,7 → 8,6</div><div class="cl">confianza del equipo con la IA</div></div>
+</div></section>
+
+<section class="band rule"><div class="wrap rg">
+  <p>La IA prepara.<br>La persona revisa y decide.</p>
+  <div class="cta"><b>Siguiente paso: 30 minutos</b>Escogemos juntos el área piloto de SATENA y definimos la línea base. En 8 semanas, el tablero muestra las horas recuperadas.</div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <div class="fg"><img src="logo.png" alt="Sandra Curvelo"><div><b style="color:var(--ink)">Sandra Curvelo</b>, Founder y CSO de IAM™<br>sandracurvelo@iamlatam.co · iamlatam.co</div></div>
+  <p class="note">Las cifras de SATENA en este tablero son datos de ejemplo para mostrar cómo se ve el IAE™. Las cifras reales salen de la línea base de cada área.</p>
+</div></footer>
+
+<script>{
+const areas=[["Atención al pasajero y PQRS",120,64],["Mantenimiento y documentación técnica",140,82],["Contratación y gestión administrativa",96,58],["Programación y operaciones",86,52],["Ventas corporativas y agencias",64,38]];
+const mx=Math.max(...areas.map(a=>a[1]));
+document.getElementById('rows').innerHTML=areas.map(a=>`<div class="row"><div class="a">${a[0]}</div><div class="bars"><div class="bar b" data-w="${a[1]/mx*100}"></div><div class="bar d" data-w="${a[2]/mx*100}"></div></div><div class="v">−${a[1]-a[2]} h</div></div>`).join('');
+const red=getComputedStyle(document.documentElement).getPropertyValue('--red').trim();
+const iae=[22,31,38,47,55,63,69,74];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function counters(){document.querySelectorAll('[data-c]').forEach(el=>{const t=+el.dataset.c,s=el.dataset.s||'';if(reduce){el.textContent=t+s;return}const t0=performance.now();const f=n=>{const p=Math.min(1,(n-t0)/1600);el.textContent=Math.round(t*(1-(1-p)**3))+s;if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}
+function bars(){document.querySelectorAll('.bar').forEach(b=>b.style.width=b.dataset.w+'%')}
+const r=document.getElementById('route');
+function drawRoute(){const W=r.clientWidth,H=r.clientHeight,y=H-26,x0=14,x1=W-14,xm=W/2;
+ const d=`M${x0},${y} Q${(x0+xm)/2},${H*.08} ${xm},${y-H*.35} T${x1},${y-H*.55}`;
+ r.innerHTML=`<svg viewBox="0 0 ${W} ${H}"><path id="rp" d="${d}" fill="none" stroke="#3a3a3a" stroke-width="2" stroke-dasharray="6 7"/><path id="rd" d="${d}" fill="none" stroke="${red}" stroke-width="3"/>${[[x0,y],[xm,y-H*.35],[x1,y-H*.55]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="8" fill="#141414" stroke="${red}" stroke-width="3"/>`).join('')}<g id="pl"><path d="M-12,-3 L6,-3 L14,0 L6,3 L-12,3 Z M-2,-3 L-8,-13 L-3,-13 L6,-3 Z M-2,3 L-8,13 L-3,13 L6,3 Z M-12,-3 L-15,-9 L-11,-9 L-8,-3 Z M-12,3 L-15,9 L-11,9 L-8,3 Z" fill="#fff"/></g></svg>`;
+ const p=document.getElementById('rd'),L=p.getTotalLength(),pl=document.getElementById('pl');
+ p.style.strokeDasharray=L;p.style.strokeDashoffset=L;
+ const place=t=>{const a=p.getPointAtLength(t*L),b=p.getPointAtLength(Math.min(L,t*L+1));pl.setAttribute('transform',`translate(${a.x},${a.y}) rotate(${Math.atan2(b.y-a.y,b.x-a.x)*180/Math.PI})`);p.style.strokeDashoffset=L*(1-t)};
+ if(reduce){place(1);return}
+ const t0=performance.now();const f=n=>{const q=Math.min(1,(n-t0)/3600);place(1-(1-q)**2);if(q<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+const g=document.getElementById('iae');
+function drawIae(){const W=g.clientWidth,H=g.clientHeight,ml=34,mr=48,mt=16,mb=30,iw=W-ml-mr,ih=H-mt-mb;
+ const X=i=>ml+i*iw/(iae.length-1),Y=v=>mt+ih*(1-v/100);
+ const pts=iae.map((v,i)=>`${X(i)},${Y(v)}`).join(' ');
+ const grid=[0,25,50,75,100].map(v=>`<line x1="${ml}" x2="${W-mr}" y1="${Y(v)}" y2="${Y(v)}" stroke="#ececec"/><text x="${ml-8}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="#5c5c5c">${v}</text>`).join('');
+ const xl=iae.map((v,i)=>(W<420&&i%2)?'':`<text x="${X(i)}" y="${H-8}" text-anchor="middle" font-size="12" fill="#5c5c5c">S${i+1}</text>`).join('');
+ g.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${grid}${xl}<polygon points="${ml},${Y(0)} ${pts} ${X(iae.length-1)},${Y(0)}" fill="${red}" opacity=".1"/><polyline id="il" points="${pts}" fill="none" stroke="${red}" stroke-width="3.5" stroke-linejoin="round"/><circle cx="${X(iae.length-1)}" cy="${Y(74)}" r="6" fill="${red}"/><text x="${X(iae.length-1)+10}" y="${Y(74)+5}" font-size="16" font-weight="800" fill="#141414" font-family="Archivo,Arial">74</text></svg>`;
+ const l=document.getElementById('il'),L=l.getTotalLength();if(!reduce){l.style.strokeDasharray=L;l.style.strokeDashoffset=L;l.getBoundingClientRect();l.style.transition='stroke-dashoffset 2.2s ease-out';l.style.strokeDashoffset=0}}
+const ro1=new ResizeObserver(drawRoute);ro1.observe(r);
+const ro2=new ResizeObserver(drawIae);ro2.observe(g);
+counters();requestAnimationFrame(()=>requestAnimationFrame(bars));
+}</script>
