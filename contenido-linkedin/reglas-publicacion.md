@@ -370,3 +370,8 @@ Los tableros de las POC (PQRSDF, radar de pliegos, Plan de Desarrollo) son el si
 ## Regla 64 (4 dic 2026, Sandra): todo pendiente de Chrome va con su link y su prompt
 Cada vez que en el 📌 ACUMULADO SANDRA quede algo por pegar en Chrome, se escribe ahí mismo el bloque 🟢 PEGA EN CHROME completo y los links directos (post, comentario, perfil o carpeta), para que no se pierda en la conversación. Nunca decir solo "pegar el prompt de X".
 65. (4 dic) Agentes de Sandra: Tikia = TikTok, Isaía = Instagram, Brandia = marca. Los recursos de fotos y videos se documentan en un índice compartido en Dropbox para que los usen todos.
+
+## 66. Reuniones con prospectos (7 dic 2026, Sandra)
+- Toda reunión que se propone dura 1 HORA. Nunca "20 minutos" ni "30 minutos".
+- Nunca proponer reuniones entre 12:00 m. y 2:00 p. m. (almuerzo). Sandra no quiere reuniones a la 1:00 ni a la 1:30 p. m.
+- Antes de proponer horarios: revisar Outlook (sandracurvelo@iamlatam.co) y los horarios ya ofrecidos a otros prospectos, para que no se crucen.
