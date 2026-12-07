@@ -181,3 +181,4 @@ Formato 3 párrafos. Comparación A vs B el lun 30 nov.
 - Si Andrés no puede en ninguna de las 2, el único hueco libre que queda esta semana es el mié 9 a las 5:00 p. m.
 - 7 dic: mensaje a Andrés ENVIADO por Sandra (mié 9, 2:00 p. m. o jue 10, 10:00 a. m., 1 hora por Teams). Esperando su respuesta con hora y correo para crear el evento en Outlook.
 - 7 dic, 3:52 p. m.: Andrés escogió JUEVES 10 a las 10:00 a. m. Correo visto en la vista previa: "Andrés.tellez@ccb.org.co" (probablemente andres.tellez@ccb.org.co, sin tilde; por confirmar). Evento creado en Outlook 10:00 a 11:00 con Teams, aún SIN invitado; falta el sí de Sandra para enviarle la invitación.
+- 7 dic: invitación ENVIADA a andres.tellez@ccb.org.co (sí de Sandra). Sandra ya le confirmó por LinkedIn.
