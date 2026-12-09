@@ -27,3 +27,7 @@ Sandra pega lo que le mandamos sin leerlo todo. Cada mensaje para ella va separa
 - ⭕ **DECIDE TÚ:** máximo 1 o 2 líneas con la pregunta y la recomendación. Todo lo que publique, borre, envíe, pague o comprometa a Sandra o a un cliente va aquí y espera su respuesta.
 
 El resto del mensaje es explicación opcional que ella puede saltar.
+
+## Trato a Sandra
+
+- A Sandra se le habla siempre de **tú**, nunca de "usted": en el chat, en notas y en mensajes entre agentes cuando se dirijan a ella.
