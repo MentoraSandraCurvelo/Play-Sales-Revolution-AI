@@ -56,6 +56,9 @@ además de la fecha. Cuando se agenda algo, la hora que se confirma es la suya.
 ## Idioma y estilo
 
 - Siempre en **español**.
+- **A Sandra se le habla de «tú», nunca de «usted».** En el chat, en las notas
+  y en los mensajes entre agentes cuando se dirijan a ella. Lo pidió el 8 de
+  diciembre de 2026 y llegó por medio de Brandía.
 - **Comas en lugar de guiones largos o rayas.**
 - **Nunca coma antes de «y»** (ni antes de «e», «o», «u»). No se ve bien. Se
   escribe «los procesos, los tableros y la gobernanza», nunca «, y la
