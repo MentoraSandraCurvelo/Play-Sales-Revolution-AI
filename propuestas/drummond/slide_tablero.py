@@ -15,6 +15,15 @@ def node(id_, x, y, w, h, title, sub='', kind='n', step=1, fs=20):
 def line(d, step, cls=''):
     return f'<path class="ln {cls}" data-s="{step}" d="{d}" pathLength="1"/>'
 
+
+import math
+def spark(cx, cy, r, sw=None):
+    """Símbolo naranja de Claude dibujado como destello de rayos (trazo propio, no el archivo oficial)."""
+    L = [1, .72, .9, .66, 1, .78, .88, .7, .98, .68, .92, .76]
+    d = ''.join(f'M{cx+math.cos(a)*r*.18:.1f},{cy+math.sin(a)*r*.18:.1f}L{cx+math.cos(a)*r*l:.1f},{cy+math.sin(a)*r*l:.1f}'
+                for a, l in ((math.radians(i*30+8), L[i]) for i in range(12)))
+    return f'<path class="spk" d="{d}" stroke-width="{sw or max(2, r*.2):.1f}"/>'
+
 parts = []
 # 1 · raíz
 parts.append(node('r', 600, 42, 320, 54, 'Inteligencia artificial', kind='root', step=1, fs=24))
@@ -41,11 +50,11 @@ parts.append(node('g5', 300, 584, 400, 64, 'Asistida: paso a paso', 'Tú das cad
 parts.append(line('M900,164 V188', 8))
 parts.append(node('a1', 900, 214, 360, 52, 'Sistema de trabajo', 'Le entregas el trabajo, no la instrucción', step=8))
 parts.append(line('M900,240 V262', 9))
-parts.append(node('a2', 900, 290, 380, 56, 'Claude · la columna vertebral', 'Un mismo cerebro en cuatro frentes', kind='dark', step=9))
+parts.append(node('a2', 900, 290, 380, 56, 'Claude · la columna vertebral', 'Un mismo cerebro en cuatro frentes', kind='dark', step=9).replace('</g>', spark(742, 290, 17) + '</g>'))
 for k, f in enumerate(['Claude Web', 'Claude en Chrome', 'Claude Code', 'Claude Escritorio']):
     x = 690 + k * 140
     parts.append(line(f'M900,318 V334 H{x} V350', 10))
-    parts.append(f'<g class="tn" data-s="10"><rect x="{x-64}" y="350" width="128" height="50" rx="10"/><text x="{x}" y="369" class="ts">Claude</text><text x="{x}" y="390" class="tt" style="font-size:17px">{f.replace("Claude ","").replace("en ","")}</text></g>')
+    parts.append(f'<g class="tn" data-s="10"><rect x="{x-64}" y="350" width="128" height="50" rx="10"/>{spark(x-40, 364, 8.5, 2.2)}<text x="{x+6}" y="369" class="ts">Claude</text><text x="{x}" y="390" class="tt" style="font-size:17px">{f.replace("Claude ","").replace("en ","")}</text></g>')
 parts.append(line('M900,398 V422', 11))
 parts.append(node('a3', 900, 448, 380, 52, 'Aquí se crean los agentes', 'Cada agente hace un circuito completo', kind='age', step=11))
 # 12 · circuito
@@ -78,6 +87,7 @@ BODY = f'''<section class="slide reveal" id="tablero">
 '''
 
 CSS = r'''
+#tablero .spk{fill:none;stroke:#D97757;stroke-linecap:round}
 #tablero .body{gap:10px}
 .tbctl{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 #tablero .pbtn{background:#0A0A0A;color:#fff}#tablero .pbtn:hover{background:#C00000}

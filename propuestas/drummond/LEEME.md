@@ -34,3 +34,4 @@
 - Las 6 PoC ahora son escenas en vivo (`poc-live.js` + `data-drummond.js`): avatar, correos, documentos, respuestas que se escriben, flota de carbón en Operaciones. Botón Pausa/Seguir (tecla P) y Repetir. Todo rotulado SIMULADO.
 - Pirámide de fases: se probaron colores y Sandra los descartó; queda en colores corporativos (rojo, negro, gris), sin descripciones y sin la frase "Como en la mina...". No volver a proponer colores en la pirámide.
 - Agenda del menú: primer punto ahora es el tablero.
+- Tablero: símbolo naranja de Claude (#D97757) en "Claude · la columna vertebral" y en los 4 frentes. Es un trazo propio en SVG que imita el destello, no el archivo oficial del logo.
