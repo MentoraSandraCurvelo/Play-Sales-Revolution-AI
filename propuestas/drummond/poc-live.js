@@ -21,6 +21,10 @@
     '<path class="coal" d="M840,112 q12,-10 24,0 z" fill="#27272A"/><line x1="776" y1="60" x2="776" y2="112" stroke="#52525B" stroke-width="4"/><line x1="776" y1="62" x2="842" y2="86" stroke="#52525B" stroke-width="4"/>'+
     '<text x="135" y="20" text-anchor="middle" class="fl">Mina · frentes 1 y 2</text><text x="535" y="132" text-anchor="middle" class="fl">Línea férrea hacia el puerto</text><text x="835" y="50" text-anchor="middle" class="fl">Puerto</text>'+
     '<text x="890" y="20" text-anchor="end" class="fc">Carbón movido en el turno: <tspan class="ft">61.240</tspan> t</text></svg>';
+  // Indicadores de EJEMPLO por prueba de concepto (no son cifras del programa de embajadores).
+  // Plata = horas a la semana × 4,33 semanas × $38.500 la hora (salario con carga de ~$6,5 M / 168 h). Totales: 420 h, 32 procesos, ≈ $70 M al mes.
+  var KPI=[[80,6,'13,3'],[90,7,'15,0'],[60,5,'10,0'],[70,5,'11,7'],[60,5,'10,0'],[60,4,'10,0']];
+  function kpiHtml(k,cls,lab){ return '<div class="kpi'+(cls?' '+cls:'')+'"><span class="kx">'+(lab||'DATOS DE EJEMPLO')+'</span><span><b>'+k[0]+' h</b> a la semana</span><span><b>'+k[1]+'</b> procesos</span><span><b>$'+k[2]+' millones</b> al mes</span></div>'; }
   POC.forEach(function(p,i){
     var b=document.createElement('button'); b.type='button'; b.setAttribute('role','tab'); b.id='pt'+i; b.setAttribute('aria-controls','pp'+i); b.setAttribute('aria-selected',i===0?'true':'false'); b.textContent=(i+1)+'. '+p.t; tabs.appendChild(b);
     var d=document.createElement('div'); d.className='ppanel'; d.id='pp'+i; d.setAttribute('role','tabpanel'); d.setAttribute('aria-labelledby','pt'+i); if(i) d.hidden=true;
@@ -31,7 +35,7 @@
     h+='</div><div class="stage"><div class="agent"><div class="orbw">'+AV(i)+'</div><b class="an">'+p.agent+'</b><span class="ast">En espera</span><p class="say" aria-live="polite"></p></div>'+
       '<div class="ws">'+(p.fleet?FLEET:'')+'<div class="win"><div class="wbar"><i></i><i></i><i></i><span class="wapp"></span></div><div class="wbody"></div></div></div>'+
       '<div class="cons"><div class="ch">REGISTRO DEL AGENTE</div><ol></ol></div></div>'+
-      '<div class="exec"><span class="lab">RESUMEN EJECUTIVO DEL AGENTE</span><ul>'+p.ex.map(function(x){ return '<li>'+x+'</li>'; }).join('')+'</ul></div><p class="ba">'+p.ba+' (simulado)</p>';
+      '<div class="exec"><span class="lab">RESUMEN EJECUTIVO DEL AGENTE</span><ul>'+p.ex.map(function(x){ return '<li>'+x+'</li>'; }).join('')+'</ul></div><p class="ba">'+p.ba+' (simulado)</p>'+(KPI[i]?kpiHtml(KPI[i]):'');
     d.innerHTML=h; pans.appendChild(d);
     RUN.push(makeRun(p,d));
     b.addEventListener('click',function(){ tabs.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-selected','false')}); pans.querySelectorAll('.ppanel').forEach(function(x){x.hidden=true}); b.setAttribute('aria-selected','true'); d.hidden=false;

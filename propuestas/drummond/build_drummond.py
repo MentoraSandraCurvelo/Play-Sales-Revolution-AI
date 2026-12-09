@@ -149,6 +149,11 @@ LIVECSS = '''
 @media (max-width:1100px){.stage{grid-template-columns:180px minmax(0,1fr)}.stage .cons{grid-column:1/-1;max-height:180px}}
 @media (max-width:760px){.stage{grid-template-columns:minmax(0,1fr)}.cards2{grid-template-columns:minmax(0,1fr)}.feed li{grid-template-columns:minmax(0,1fr)}.cmt li{grid-template-columns:16px minmax(0,1fr)}.cmt li em,.cmt li b{grid-column:2;text-align:left}.say{min-height:0}}
 @media (max-width:900px){.lgrid{grid-template-columns:minmax(0,1fr)}.cons{min-height:0;max-height:220px}.lprog{grid-template-columns:minmax(0,1fr) 90px auto}}
+.kpi{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:8px;padding:8px 14px;background:#F7F7F8;border:1px dashed #A1A1AA;border-radius:8px}
+.kpi .kx{font:700 13px/1 Arial,'Arimo',Helvetica,sans-serif;letter-spacing:.08em;color:#fff;background:#52525B;padding:5px 8px;border-radius:4px}
+.kpi span{font-size:16px;color:#3F3F46}.kpi b{font:700 20px/1 Arial,'Arimo',Helvetica,sans-serif;color:var(--ink)}
+.kpi.tot{border-style:solid;border-color:#0A0A0A;background:#fff}.kpi.tot b{color:var(--red)}
+.kpi .kn{flex-basis:100%;font-size:14px;color:#52525B;font-style:italic}
 @media (prefers-reduced-motion:reduce){.lv,.dots::after,.cons li,.fn.on,.orb .ring,.orb .eyes,.agent.talk .orb .mouth rect,.say.in,.wbody.in,.chip,.feed li{animation:none}.b2 i,.tl,.cmt li{transition:none}.exec li,.tbl.live td,.lbar i{transition:none}}
 '''
 head = head.replace('</style>', LIVECSS + '</style>', 1)

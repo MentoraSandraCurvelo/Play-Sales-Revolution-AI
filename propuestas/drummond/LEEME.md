@@ -36,3 +36,9 @@
 - Agenda del menú: primer punto ahora es el tablero.
 - Tablero: símbolo naranja de Claude (#D97757) en "Claude · la columna vertebral" y en los 4 frentes. Es un trazo propio en SVG que imita el destello, no el archivo oficial del logo.
 - Nueva diapositiva `#ecosistema` (generada por `slide_ecosistema.py`, va después del tablero): 9 herramientas flotan sueltas (Perplexity, NotebookLM, Gemini, ChatGPT, Copilot, Gamma, Canva, Lovable, Apollo) y en 3 pasos Claude como columna vertebral las ordena por función (investigar, trabajo diario, crear, vender). Esquema ilustrativo: no son logos oficiales, solo nombres. "Lucía" = Lovable y las 9 herramientas, confirmadas por Sandra el 9 de diciembre.
+
+## v14 (9 dic): indicadores de ejemplo por POC
+- Debajo de cada una de las 6 POC va una franja "DATOS DE EJEMPLO" (horas a la semana, procesos, millones al mes) y abajo el TOTAL: 420 h, 32 procesos, $70 millones al mes.
+- Reparto (Sandra pidió mantener totales): Comunicaciones 80 h/6/$13,3 M · Operaciones 90 h/7/$15,0 M · Asuntos públicos 60 h/5/$10,0 M · Sostenibilidad 70 h/5/$11,7 M · Seguridad 60 h/5/$10,0 M · Comunidades 60 h/4/$10,0 M.
+- Fórmula: h/semana × 4,33 × $38.500 la hora (salario con carga ~$6,5 M / 168 h, aproximado). Se muestra al mes, nunca al año.
+- Texto obligatorio: "Datos de ejemplo. Las cifras reales salen de la línea base del IAE™ en las primeras 2 semanas."
