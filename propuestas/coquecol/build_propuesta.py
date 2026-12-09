@@ -13,6 +13,17 @@ new = ('<section class="slide reveal">\n  <div class="bar"><h2>Plan de gobernanz
        + '\n  <span class="pageno"></span>\n</section>')
 s = s[:a] + new + s[b:]
 s = s.replace('</style>', GOB.CSS + '</style>', 1)
+# Apertura estilo Drummond (9-dic-2026): tablero generativa/agéntica, columna vertebral, gobernanza de la información y puente al menú por áreas
+sys.path.insert(0, root + 'propuestas/drummond'); import slide_tablero as TB, slide_ecosistema as EC
+tagD = 'IAM Intelligence™ · Drummond 2026'
+assert TB.BODY.count(tagD) == 1 and EC.BODY.count(tagD) == 1
+tb = TB.BODY.replace(tagD, 'IAM Intelligence™ · Coquecol 2026'); ec = EC.BODY.replace(tagD, 'IAM Intelligence™ · Coquecol 2026')
+gobinfo = open(root + 'propuestas/coquecol/slides-apertura.html', encoding='utf-8').read()
+cov = s.index('<section class="slide dark" aria-label="Portada">'); cov = s.index('</section>', cov) + len('</section>')
+s = s[:cov] + '\n\n' + tb + '\n' + ec + '\n' + gobinfo + s[cov:]
+s = s.replace('</style>', TB.CSS + EC.CSS + '</style>', 1)
+k = s.rindex('</script>'); s = s[:k] + TB.JS + EC.JS + s[k:]
+s = s.replace('<b id="count">1 / 20</b>', '<b id="count">1 / 24</b>')
 g = 'data:image/png;base64,' + base64.b64encode(open(root + 'marca/iam-globito.png', 'rb').read()).decode()
 c = 'data:image/png;base64,' + base64.b64encode(open(root + 'propuestas/coquecol/logo-coquecol.png', 'rb').read()).decode()
 s = s.replace('{{GLOBITO}}', g).replace('{{COQ}}', c)

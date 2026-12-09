@@ -12,3 +12,4 @@
 - Productos: 11 tableros, 7 agentes piloto, 2 apps prototipo. Prototipo navegable: app-proveedores.html (fuente src-app-proveedores.html), colores Coquecol #243854 y #71A971, datos simulados.
 - Comfacesar en la propuesta: ≈256 h/sem recuperadas (255,5), 51 colaboradores, ≈5 h por persona. Vigencia: 31-dic-2026. Valor más IVA confirmado.
 - Falta: nombres de los participantes; confirmar vacaciones colectivas de Coquecol.
+- 9-dic-2026 (reunión de las 3:00 p. m.): apertura estilo Drummond, 4 diapositivas después de la portada. (1) Tablero generativa frente a agéntica (`propuestas/drummond/slide_tablero.py`). (2) Columna vertebral con Claude (`slide_ecosistema.py`). (3) "¿Quién la está gobernando y a dónde va la información?" con cifras globales. (4) "Recordemos el menú": implementación por áreas, por procesos y con medición. Fuente de (3) y (4): `slides-apertura.html`. Total: 24 diapositivas.
