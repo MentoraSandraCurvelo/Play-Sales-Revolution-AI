@@ -706,7 +706,7 @@ table{border-collapse:collapse;width:100%}
       <div class="ctl">
         <span class="lab">ÁREAS DEL PROGRAMA</span>
         <div class="row"><button type="button" data-k="a" data-d="-1" aria-label="Quitar un área">−</button><output id="sA">24</output><button type="button" data-k="a" data-d="1" aria-label="Sumar un área">+</button></div>
-        <p>Cada área suma o resta $2.000.000. Base: las 24 áreas inscritas. Rango de 12 a 30.</p>
+        <p>Cada área suma o resta $2.000.000. Base: las 24 áreas inscritas. Piso de 20 y tope de 26.</p>
       </div>
       <div class="ctl">
         <span class="lab">PERSONAS</span>
@@ -939,14 +939,14 @@ table{border-collapse:collapse;width:100%}
       $('vPer').textContent=pe(tot/st.p); $('lSes').textContent='Por sesión individual · ≈'+ses.toLocaleString('es-CO')+' sesiones'; $('vSes').textContent=pe(tot/ses);
       $('bF').style.width=(FIJO/tot*100)+'%'; $('bV').style.width=(v/tot*100)+'%';
       var av=''; if(st.p>=st.a*3) av='⭕ Tope de personas para '+st.a+' áreas. Para sumar más personas, se abre otra área.';
-      else if(st.a>24) av='⭕ Por encima de las 24 áreas inscritas por Grupo Coquecol.';
+      else if(st.a===26) av='⭕ Tope del programa: 26 áreas.'; else if(st.a===20) av='⭕ Piso del programa: 20 áreas.'; else if(st.a>24) av='⭕ Por encima de las 24 áreas inscritas por Grupo Coquecol.';
       else if(st.a<24) av='⭕ Con menos áreas baja solo el variable: el componente fijo se mantiene en $24.600.000.';
       $('sAv').textContent=av;
     }
     function cl(v,lo,hi){ return Math.min(hi,Math.max(lo,v)); }
     document.querySelectorAll('#simulador .ctl button').forEach(function(b){ b.addEventListener('click',function(){
       var k=b.getAttribute('data-k'), d=+b.getAttribute('data-d');
-      if(k==='a'){ st.a=cl(st.a+d,12,30); st.p=cl(st.p,st.a,st.a*3); }
+      if(k==='a'){ st.a=cl(st.a+d,20,26); st.p=cl(st.p,st.a,st.a*3); }
       if(k==='p'){ st.p=cl(st.p+d,st.a,st.a*3); }
       if(k==='t'){ st.t=cl(st.t+d,30,60); }
       draw(); }); });
