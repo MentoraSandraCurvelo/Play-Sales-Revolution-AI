@@ -278,12 +278,33 @@ table{border-collapse:collapse;width:100%}
   .anim td.cl{opacity:1}.anim .hb .t i{width:var(--w)}
 }
 @media print{.progress,.nav{display:none}.slide{break-after:page;box-shadow:none}.reveal{opacity:1;transform:none}.anim td.cl{opacity:1}.anim .hb .t i{width:var(--w)}}
+
+/* Simulador de inversión: se mueven áreas, personas y anticipo; el fijo no baja */
+.sim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px;padding:8px 28px 6px}
+.ctl{background:#141414;border:1px solid #2A2A2A;border-top:5px solid var(--red);padding:16px 18px;display:grid;gap:8px}
+.ctl .row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.ctl button{width:48px;height:48px;border:1px solid #555;background:#1F1F1F;color:#fff;font:700 26px var(--display);cursor:pointer}
+.ctl button:hover{background:var(--red);border-color:var(--red)}
+.ctl output{font:700 clamp(40px,4.6vw,56px)/1 var(--display);color:#fff;min-width:96px;text-align:center;font-variant-numeric:tabular-nums}
+.ctl p{color:#CFCFCF;font-size:16px}
+.ctl .lab{color:#FF5A5A}
+.res{display:grid;gap:0;background:#141414;border:1px solid #2A2A2A}
+.res div{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:11px 18px;border-bottom:1px solid #262626;font-size:17px;color:#DADADA}
+.res div b{font:700 22px var(--display);color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap}
+.res .tot{background:var(--red);color:#fff}
+.res .tot b{font-size:clamp(28px,3.2vw,38px)}
+.res .fx b{color:#BDBDBD}
+.aviso{margin:10px 28px 0;min-height:24px;color:#FFB4B4;font-weight:700;font-size:17px}
+.simbar{display:flex;height:16px;margin-top:6px;background:#262626}
+.simbar i{display:block;height:100%;transition:width .5s ease}
+@media (max-width:900px){.sim{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.sim{padding:8px 18px 6px}.aviso{margin:10px 18px 0}.res div{padding:10px 12px}}
 </style>
 
 <div class="progress" aria-hidden="true"><i id="prog"></i></div>
 <nav class="nav" aria-label="Navegación de la presentación">
   <button type="button" id="prev" aria-label="Diapositiva anterior">‹</button>
-  <b id="count">1 / 19</b>
+  <b id="count">1 / 20</b>
   <button type="button" id="next" aria-label="Diapositiva siguiente">›</button>
 </nav>
 
@@ -641,6 +662,45 @@ table{border-collapse:collapse;width:100%}
   <span class="pageno"></span>
 </section>
 
+<section class="slide dark reveal" id="simulador">
+  <div class="bar" style="background:#000"><h2>Juguemos con las cifras · simulador de la inversión</h2><span class="tag"><img src="{{GLOBITO}}" alt="">Sin salir de la presentación</span></div>
+  <div class="sim">
+    <div style="display:grid;gap:12px;align-content:start">
+      <div class="ctl">
+        <span class="lab">ÁREAS DEL PROGRAMA</span>
+        <div class="row"><button type="button" data-k="a" data-d="-1" aria-label="Quitar un área">−</button><output id="sA">24</output><button type="button" data-k="a" data-d="1" aria-label="Sumar un área">+</button></div>
+        <p>Cada área suma o resta $2.000.000. Base: las 24 áreas inscritas. Rango de 12 a 30.</p>
+      </div>
+      <div class="ctl">
+        <span class="lab">PERSONAS</span>
+        <div class="row"><button type="button" data-k="p" data-d="-1" aria-label="Quitar una persona">−</button><output id="sP">48</output><button type="button" data-k="p" data-d="1" aria-label="Sumar una persona">+</button></div>
+        <p>No mueven el precio. Tope: 3 personas por área en promedio; más personas abren otra área.</p>
+      </div>
+      <div class="ctl">
+        <span class="lab">ANTICIPO</span>
+        <div class="row"><button type="button" data-k="t" data-d="-10" aria-label="Bajar anticipo">−</button><output id="sT">50%</output><button type="button" data-k="t" data-d="10" aria-label="Subir anticipo">+</button></div>
+        <p>Mueve la caja del primer pago, no el precio. De 30% a 60%.</p>
+      </div>
+    </div>
+    <div style="display:grid;gap:12px;align-content:start">
+      <div class="res" aria-live="polite">
+        <div class="fx"><span>Componente fijo IAM™ · no baja</span><b>$24.600.000</b></div>
+        <div><span id="lV">Variable · 24 áreas × $2.000.000</span><b id="vV">$48.000.000</b></div>
+        <div class="tot"><span>Total del programa + IVA</span><b id="vT">$72.600.000</b></div>
+        <div><span id="lAnt">Anticipo a la firma · 50%</span><b id="vAnt">$36.300.000</b></div>
+        <div><span id="lSal">Saldo a los 45 días · 50%</span><b id="vSal">$36.300.000</b></div>
+        <div><span>Por persona, todo el programa</span><b id="vPer">$1.512.500</b></div>
+        <div><span id="lSes">Por sesión individual · ≈336 sesiones</span><b id="vSes">$216.071</b></div>
+      </div>
+      <div class="simbar" aria-hidden="true"><i id="bF" style="background:#5A5A5A;width:34%"></i><i id="bV" style="background:var(--red);width:66%"></i></div>
+      <button type="button" id="sR" style="justify-self:start;background:transparent;border:1px solid #555;color:#CFCFCF;font:700 15px var(--body);padding:8px 14px;cursor:pointer">VOLVER A LA PROPUESTA · 24 ÁREAS, 48 PERSONAS, 50%</button>
+    </div>
+  </div>
+  <p class="aviso" id="sAv"></p>
+  <p class="src" style="padding:6px 28px 20px">Todos los valores + IVA. Sesiones estimadas con 7 por persona en promedio; las individuales siguen siendo ilimitadas. El precio solo cambia con el número de áreas.</p>
+  <span class="pageno"></span>
+</section>
+
 <section class="slide reveal">
   <div class="bar"><h2>Forma de pago</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · Coquecol 2026</span></div>
   <div class="body" style="background:#F4F4F5;justify-content:center">
@@ -828,6 +888,34 @@ table{border-collapse:collapse;width:100%}
     mh+='<tr><td><b>'+m[0].replace('&','&amp;')+'</b><br><span class="src">'+m[1].replace('&','&amp;')+'</span></td><td>'+m[2]+'</td><td><div class="mpbar"><i style="--w:'+pct+'%"></i></div><span class="src">'+m[3]+' de '+m[2]+' · '+pct+'%</span></td><td>'+m[4]+' h</td><td><b>'+m[5]+'</b></td><td class="'+(m[6]>=0?'tr-up':'tr-dn')+'">'+(m[6]>=0?'▲ +':'▼ ')+m[6]+'</td><td>'+st+'</td></tr>'; });
   mpb.innerHTML=mh;
 
+
+  (function(){
+    var FIJO=24600000, AREA=2000000, st={a:24,p:48,t:50};
+    function pe(n){ return '$'+Math.round(n).toLocaleString('es-CO'); }
+    function $(i){ return document.getElementById(i); }
+    function draw(){
+      var v=st.a*AREA, tot=FIJO+v, ant=tot*st.t/100, ses=st.p*7;
+      $('sA').textContent=st.a; $('sP').textContent=st.p; $('sT').textContent=st.t+'%';
+      $('lV').textContent='Variable · '+st.a+' áreas × $2.000.000'; $('vV').textContent=pe(v); $('vT').textContent=pe(tot);
+      $('lAnt').textContent='Anticipo a la firma · '+st.t+'%'; $('vAnt').textContent=pe(ant);
+      $('lSal').textContent='Saldo a los 45 días · '+(100-st.t)+'%'; $('vSal').textContent=pe(tot-ant);
+      $('vPer').textContent=pe(tot/st.p); $('lSes').textContent='Por sesión individual · ≈'+ses.toLocaleString('es-CO')+' sesiones'; $('vSes').textContent=pe(tot/ses);
+      $('bF').style.width=(FIJO/tot*100)+'%'; $('bV').style.width=(v/tot*100)+'%';
+      var av=''; if(st.p>=st.a*3) av='⭕ Tope de personas para '+st.a+' áreas. Para sumar más personas, se abre otra área.';
+      else if(st.a>24) av='⭕ Por encima de las 24 áreas inscritas por Grupo Coquecol.';
+      else if(st.a<24) av='⭕ Con menos áreas baja solo el variable: el componente fijo se mantiene en $24.600.000.';
+      $('sAv').textContent=av;
+    }
+    function cl(v,lo,hi){ return Math.min(hi,Math.max(lo,v)); }
+    document.querySelectorAll('#simulador .ctl button').forEach(function(b){ b.addEventListener('click',function(){
+      var k=b.getAttribute('data-k'), d=+b.getAttribute('data-d');
+      if(k==='a'){ st.a=cl(st.a+d,12,30); st.p=cl(st.p,st.a,st.a*3); }
+      if(k==='p'){ st.p=cl(st.p+d,st.a,st.a*3); }
+      if(k==='t'){ st.t=cl(st.t+d,30,60); }
+      draw(); }); });
+    $('sR').addEventListener('click',function(){ st={a:24,p:48,t:50}; draw(); });
+    draw();
+  })();
   var slides=[].slice.call(document.querySelectorAll('.slide')), cnt=document.getElementById('count'), prog=document.getElementById('prog');
   function cur(){ var y=innerHeight*.35, i=0; slides.forEach(function(s,j){ if(s.getBoundingClientRect().top<=y) i=j; }); return i; }
   function upd(){ cnt.textContent=(cur()+1)+' / '+slides.length; var h=document.documentElement.scrollHeight-innerHeight; prog.style.width=(h>0?scrollY/h*100:0)+'%'; }
