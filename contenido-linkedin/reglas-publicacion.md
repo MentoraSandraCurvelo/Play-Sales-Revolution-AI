@@ -375,3 +375,5 @@ Cada vez que en el 📌 ACUMULADO SANDRA quede algo por pegar en Chrome, se escr
 - Toda reunión que se propone dura 1 HORA. Nunca "20 minutos" ni "30 minutos".
 - Nunca proponer reuniones entre 12:00 m. y 2:00 p. m. (almuerzo). Sandra no quiere reuniones a la 1:00 ni a la 1:30 p. m.
 - Antes de proponer horarios: revisar Outlook (sandracurvelo@iamlatam.co) y los horarios ya ofrecidos a otros prospectos, para que no se crucen.
+
+67. (8 dic 2026, Sandra) FECHA Y HORA SIEMPRE EN BOGOTÁ (America/Bogota, UTC-5). El servidor marca UTC y después de las 7:00 p. m. de Bogotá ya dice "mañana": NO usar esa fecha. Antes de decir qué día es, correr `TZ=America/Bogota date`. Tener en cuenta los festivos de Colombia (ej.: 8 dic, Inmaculada Concepción).
