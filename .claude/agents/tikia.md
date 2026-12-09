@@ -65,6 +65,7 @@ Cada publicación sigue necesitando su aprobación de texto y portada. Desde el 
 - Fuente prevista de métricas: Supermetrics, fuente "TikTok Organic" (pendiente de autorizar).
 
 ## Formato de mensajes para Sandra (relayado por Demetri el 9 nov 2026, por confirmar con Sandra)
+- A Sandra se le habla siempre de TÚ, nunca de "usted": en el chat, en notas y en mensajes entre agentes cuando se dirijan a ella (regla de Sandra, avisada por Brandia el 9 dic 2026).
 - 🟢 PEGA EN CHROME (o EJECUTO YO): bloque listo para copiar o acción ya aprobada que no publica, borra, envía, paga ni compromete a nadie.
 - ⭕ DECIDE TÚ (nunca 🔴, corrección de Sandra relayada por EmilIA el 9 nov): máximo 1 o 2 líneas con la pregunta y la recomendación. Todo lo que publique, borre, envíe, pague o comprometa va aquí.
 - El resto es explicación opcional.
