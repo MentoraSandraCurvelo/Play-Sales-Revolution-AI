@@ -28,3 +28,9 @@
 - La charla de cierre en Canva ("Drummond Charla Embajadores de marca", página 9) presentó la red en **contactos**: de 25.000 a 37.000, +48% en 5 meses, SSI de 49 a 57. Habla de 10 líderes, pero los totales 25.072 y 37.157 del dashboard suman 11 personas (Carlos Olivo entró el 8 de marzo).
 - Los 45.888 de hoy son **seguidores**. Para no mezclar métricas, la diapositiva 6 muestra +48% (contactos, cierre 2025) y 45.888 seguidores hoy por separado. Se retiró el +83%.
 - La charla de cierre no trae la cifra de la página de compañía. El 5.103 del dashboard sigue sin fuente; no se usa.
+
+## Ajuste del 9 de diciembre (noche, v10)
+- Nueva diapositiva inicial `#tablero` (generada por `slide_tablero.py`): IA generativa frente a IA agéntica, 12 pasos con clic o flecha. Generativa: crea por instrucción, proyecto, Método CREA™ (Contexto, Rol, Entrega, Acción), configuración, asistida. Agéntica: sistema de trabajo, Claude como columna vertebral con 4 frentes (Claude Web, Chrome, Code, Escritorio), creación de agentes y circuito correo → documento → plantilla → comparación → Drive.
+- Las 6 PoC ahora son escenas en vivo (`poc-live.js` + `data-drummond.js`): avatar, correos, documentos, respuestas que se escriben, flota de carbón en Operaciones. Botón Pausa/Seguir (tecla P) y Repetir. Todo rotulado SIMULADO.
+- Pirámide de fases con colores (verde, amarillo, naranja, azul, morado) y sin descripciones. Se quitó la frase "Como en la mina...".
+- Agenda del menú: primer punto ahora es el tablero.
