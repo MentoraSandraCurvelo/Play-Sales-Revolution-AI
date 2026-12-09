@@ -18,7 +18,7 @@ head = head.replace('<title>Grupo Recordar × IAM™ Intelligence</title>', '<ti
 head = re.sub(r'<meta name="description" content="[^"]*">',
               '<meta name="description" content="IAM™ Intelligence para Drummond: lo que construimos en Embajadores de Marca 2025, 6 pruebas de concepto, índice de actividad de IA en vivo y gobernanza.">', head)
 head = head.replace('</style>', GOB.CSS + '</style>', 1)
-head = head.replace('<b id="count">1 / 9</b>', '<b id="count">1 / 14</b>')
+head = head.replace('<b id="count">1 / 9</b>', '<b id="count">1 / 15</b>')
 
 # Reemplaza los datos de las pruebas de concepto, el índice por área y los macroprocesos
 script = re.sub(r'  var POC=\[.*?\n  \];\n', lambda m: '', script, count=1, flags=re.S)
@@ -162,6 +162,12 @@ main = main.replace('{{TABLERO}}', TB.BODY)
 head = head.replace('</style>', TB.CSS + '</style>', 1)
 k = script.rindex('</script>')
 script = script[:k] + TB.JS + script[k:]
+import slide_ecosistema as EC
+assert main.count('{{ECOSISTEMA}}')==1
+main = main.replace('{{ECOSISTEMA}}', EC.BODY)
+head = head.replace('</style>', EC.CSS + '</style>', 1)
+k = script.rindex('</script>')
+script = script[:k] + EC.JS + script[k:]
 
 out = head + main + script
 glob = 'data:image/png;base64,' + base64.b64encode(open(os.path.join(os.path.dirname(root), 'marca', 'iam-globito.png'), 'rb').read()).decode()
