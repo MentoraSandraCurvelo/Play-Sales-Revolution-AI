@@ -22,3 +22,9 @@
 - Embajadores (diapositiva 6): línea base real del dashboard "Dashboard Drummond (Recuperado automáticamente).xlsx": 11 líderes, 25.072 (feb 2025) → 37.157 (cierre) → 45.888 seguidores hoy (revisión de perfiles del 9-dic-2026). Página de compañía: el dashboard 2025 dice 5.103 seguidores (columna CO PAGE · SEGUIDORES, objetivo 7.000), pero Drummond Ltd. tiene hoy 235.723 (revisión de LinkedIn del 9-dic-2026; Drummond Company, Inc. 25.866; Drummond Energy 22.882). La comparación no es creíble, así que se retiró el "9×" de la diapositiva 6 y se reemplazó por +20.816 seguidores nuevos de los líderes. Pendiente: confirmar de dónde salió el 5.103.
   Supuesto: la medición de 2025 contó seguidores (LinkedIn solo muestra "500+" en conexiones). Si fueron conexiones, el +83% no es comparable.
 - Pruebas de concepto en vivo (poc-live.js): el agente se conecta a fuentes, procesa fila por fila, registro con hora y resumen al final; se repite mientras se ve. Nueva PoC de Operaciones: informe de turno y relevo.
+
+
+## Ajuste del 9 de diciembre (noche): contactos frente a seguidores
+- La charla de cierre en Canva ("Drummond Charla Embajadores de marca", página 9) presentó la red en **contactos**: de 25.000 a 37.000, +48% en 5 meses, SSI de 49 a 57. Habla de 10 líderes, pero los totales 25.072 y 37.157 del dashboard suman 11 personas (Carlos Olivo entró el 8 de marzo).
+- Los 45.888 de hoy son **seguidores**. Para no mezclar métricas, la diapositiva 6 muestra +48% (contactos, cierre 2025) y 45.888 seguidores hoy por separado. Se retiró el +83%.
+- La charla de cierre no trae la cifra de la página de compañía. El 5.103 del dashboard sigue sin fuente; no se usa.
