@@ -32,5 +32,5 @@
 ## Ajuste del 9 de diciembre (noche, v10)
 - Nueva diapositiva inicial `#tablero` (generada por `slide_tablero.py`): IA generativa frente a IA agéntica, 12 pasos con clic o flecha. Generativa: crea por instrucción, proyecto, Método CREA™ (Contexto, Rol, Entrega, Acción), configuración, asistida. Agéntica: sistema de trabajo, Claude como columna vertebral con 4 frentes (Claude Web, Chrome, Code, Escritorio), creación de agentes y circuito correo → documento → plantilla → comparación → Drive.
 - Las 6 PoC ahora son escenas en vivo (`poc-live.js` + `data-drummond.js`): avatar, correos, documentos, respuestas que se escriben, flota de carbón en Operaciones. Botón Pausa/Seguir (tecla P) y Repetir. Todo rotulado SIMULADO.
-- Pirámide de fases con colores (verde, amarillo, naranja, azul, morado) y sin descripciones. Se quitó la frase "Como en la mina...".
+- Pirámide de fases: se probaron colores y Sandra los descartó; queda en colores corporativos (rojo, negro, gris), sin descripciones y sin la frase "Como en la mina...". No volver a proponer colores en la pirámide.
 - Agenda del menú: primer punto ahora es el tablero.

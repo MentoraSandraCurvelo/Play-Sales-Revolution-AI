@@ -156,23 +156,6 @@ assert script.count('var POC=') == 1 and script.count('var FR=') == 1 and script
 
 gob = GOB.body('⭕ En una operación minera, toda decisión de seguridad, ambiental, legal o con comunidades la firma una persona. Los agentes trabajan con fuentes de Drummond y citan cada dato.')
 main = main.replace('{{GOBERNANZA}}', gob)
-head = head.replace('</style>', '''
-#fases .gvp{gap:9px}
-#fases .gvp .gl{padding-top:14px;padding-bottom:14px;border-radius:6px;box-shadow:0 6px 14px rgba(0,0,0,.12)}
-#fases .gvp .gl .t{font-size:22px}
-#fases .gvp .g0{background:#15803D}
-#fases .gvp .g1{background:#FACC15;color:#0A0A0A}
-#fases .gvp .g1 .w{background:#0A0A0A;color:#FACC15;border-color:#0A0A0A}
-#fases .gvp .g2{background:#EA580C}
-#fases .gvp .g3{background:#2563EB;outline:0}
-#fases .gvp .g4{background:#7C3AED;outline:0}
-#fases .gvp .gl .w{border-color:rgba(255,255,255,.8)}
-#fases .gvp .gsep{color:#EA580C}#fases .gvp .gsep::before,#fases .gvp .gsep::after{border-top-color:#EA580C}
-#fases .gvp .gbase{color:#15803D}
-#fases .gvs .gs:nth-child(1){border-left-color:#15803D}#fases .gvs .gs:nth-child(1) b{color:#15803D}
-#fases .gvs .gs:nth-child(2){border-left-color:#EA580C}#fases .gvs .gs:nth-child(2) b{color:#F97316}
-#fases .gvs .gs:nth-child(3){border-left-color:#2563EB}#fases .gvs .gs:nth-child(3) b{color:#2563EB}
-''' + '</style>', 1)
 import slide_tablero as TB
 assert main.count('{{TABLERO}}')==1
 main = main.replace('{{TABLERO}}', TB.BODY)
