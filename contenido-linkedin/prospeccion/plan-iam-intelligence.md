@@ -184,3 +184,4 @@ Formato 3 párrafos. Comparación A vs B el lun 30 nov.
 - 7 dic: invitación ENVIADA a andres.tellez@ccb.org.co (sí de Sandra). Sandra ya le confirmó por LinkedIn.
 - 8 dic, 7:40 p. m. (festivo): Sandra pegó en Chrome el mensaje a Gina y 'rutina IAM' (programados para el mié 9, salieron la noche del 8). Esperar reporte de Chrome.
 - 9 dic: Sandra confirmó: primer comentario de Gobernanza 2 publicado; WhatsApp a Julián (Ultracem) enviado.
+- 9 dic, 8:58 a. m.: mensaje a Gina ENVIADO (texto exacto). Segundo toque lun 14 con newsletter ed. 3 si no responde. Rutina 7:35 del 9 dic: 5 comentarios de visibilidad (EAFIT, CC Barranquilla, CC Colombo Canadiense, Patricia Torres Cabarcas, Hugo Zurek); textos por revisar.
