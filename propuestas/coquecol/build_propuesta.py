@@ -26,6 +26,6 @@ k = s.rindex('</script>'); s = s[:k] + TB.JS + EC.JS + s[k:]
 s = s.replace('<b id="count">1 / 20</b>', '<b id="count">1 / 24</b>')
 g = 'data:image/png;base64,' + base64.b64encode(open(root + 'marca/iam-globito.png', 'rb').read()).decode()
 c = 'data:image/png;base64,' + base64.b64encode(open(root + 'propuestas/coquecol/logo-coquecol.png', 'rb').read()).decode()
-s = s.replace('{{GLOBITO}}', g).replace('{{COQ}}', c)
+s = s.replace('{{GLOBITO}}', g).replace('{{COQ}}', c).replace('{{COQW}}', 'data:image/png;base64,' + base64.b64encode(open(root + 'propuestas/coquecol/logo-coquecol-blanco.png', 'rb').read()).decode())
 open(root + 'propuestas/coquecol/propuesta-iam-intelligence-coquecol.html', 'w').write(s)
 print('ok')
