@@ -42,3 +42,13 @@
 - Reparto (Sandra pidió mantener totales): Comunicaciones 80 h/6/$13,3 M · Operaciones 90 h/7/$15,0 M · Asuntos públicos 60 h/5/$10,0 M · Sostenibilidad 70 h/5/$11,7 M · Seguridad 60 h/5/$10,0 M · Comunidades 60 h/4/$10,0 M.
 - Fórmula: h/semana × 4,33 × $38.500 la hora (salario con carga ~$6,5 M / 168 h, aproximado). Se muestra al mes, nunca al año.
 - Texto obligatorio: "Datos de ejemplo. Las cifras reales salen de la línea base del IAE™ en las primeras 2 semanas."
+
+## Resultado de la reunión con Margarita Saade (dictado de Sandra, sin grabación)
+- **Pregunta de apertura:** ¿qué están haciendo con IA? Respuesta: varias áreas ya usan IA, "pero no así como lo que me acabas de explicar".
+- **Lo que más le resonó:** gobernanza y responsabilidad en el uso de la IA. Dijo que esto le puede generar valor.
+- **Contexto:** cada área de Drummond es independiente en su presupuesto. Están en cierre de año.
+- **Próximo paso que ella propuso:** reunión con los líderes que ya usan IA, donde Sandra presente esto mismo, alrededor del **22 de diciembre**, y seguir conversaciones en **enero**.
+- **Precio:** Sandra le dibujó en el cuaderno rangos de referencia de otros clientes **sin nombrarlos**. Primera fase "76" y segunda fase **$296 millones a 12 meses**, mensualizado. Pendiente confirmar con Sandra la unidad exacta de la primera fase. Margarita pidió ver el número para saber si estaba fuera de presupuesto; al verlo **no dijo que no**.
+- **Lectura de Sandra:** le gustó, le impactó, la puerta está abierta.
+- **Presentación para los líderes:** la misma deck (método, 6 POC con datos de ejemplo, gobernanza).
+- **Recordatorio:** lunes 14 dic, 9:00 a. m. (Bogotá), en el calendario de Outlook, para escribirle antes del 22.
