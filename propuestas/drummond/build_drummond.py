@@ -33,6 +33,8 @@ main = main.replace('{{GOBERNANZA}}', gob)
 out = head + main + script
 glob = 'data:image/png;base64,' + base64.b64encode(open(os.path.join(os.path.dirname(root), 'marca', 'iam-globito.png'), 'rb').read()).decode()
 out = out.replace('{{GLOBITO}}', glob)
+dr = 'data:image/png;base64,' + base64.b64encode(open(os.path.join(here, 'logo-drummond.png'), 'rb').read()).decode()
+out = out.replace('{{DRUMMOND}}', dr)
 assert '{{' not in out, 'quedó un marcador sin reemplazar'
 open(os.path.join(here, 'iam-intelligence-drummond.html'), 'w', encoding='utf-8').write(out)
 print('ok', len(out))
