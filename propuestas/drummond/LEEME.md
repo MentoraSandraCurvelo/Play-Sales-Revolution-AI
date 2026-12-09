@@ -15,3 +15,10 @@
 - 12 diapositivas: portada, apertura con gobernanza (78% BYOAI, 82% CIO, 48% juntas), pirámide de gobernanza, noticias 2026, resultados de embajadores, retos (hipótesis), 5 PoC simuladas (comunicaciones, asuntos públicos, sostenibilidad, seguridad industrial, comunidades), IAE en vivo, macroprocesos, caso Comfacesar, DIAL-3R, qué sigue.
 - Cifras de embajadores: guion de la conferencia "Drummond Lo que yo digo.docx" (10 líderes, red 25.000 a 37.000, SSI 49 a 57, 40+ publicaciones, engagement 3,5%). El dashboard del proyecto trae otra medición (15 personas, red 23.495 a 29.527, SSI 42 a 51): confirmar con Sandra cuál usar.
 - Fuentes de noticias: Portafolio, La Nota Económica, Cambio, La Silla Vacía, drummondltd.com (consultado dic-2026).
+
+### Cambios del 9 de diciembre (tarde)
+- Nueva diapositiva 3 "La ruta en dos fases": Fase 1 adopción y horas, principio de gobernanza al cierre de la Fase 1, Fase 2 hiperconectividad y gobernanza completa.
+- Noticias (diapositiva 5) con innovación: drones BVLOS y nocturnos (agosto 2025, comunicado AgEagle), certificado CDO-U (drummondltd.com, 30-mar-2026), GlobalData 2025 (15% y 45%). Confirmado solo por buscador: la red de la sesión no abre esos sitios. Drummond no publica cifra de inversión en tecnología.
+- Embajadores (diapositiva 6): línea base real del dashboard "Dashboard Drummond (Recuperado automáticamente).xlsx": 11 líderes, 25.072 (feb 2025) → 37.157 (cierre) → 45.888 seguidores hoy (revisión de perfiles del 9-dic-2026). Página de compañía: 5.103 seguidores en feb 2025, meta 7.000; cifra de hoy pendiente.
+  Supuesto: la medición de 2025 contó seguidores (LinkedIn solo muestra "500+" en conexiones). Si fueron conexiones, el +83% no es comparable.
+- Pruebas de concepto en vivo (poc-live.js): el agente se conecta a fuentes, procesa fila por fila, registro con hora y resumen al final; se repite mientras se ve. Nueva PoC de Operaciones: informe de turno y relevo.
