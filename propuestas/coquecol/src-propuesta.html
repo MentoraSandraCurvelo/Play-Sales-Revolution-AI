@@ -299,6 +299,7 @@ table{border-collapse:collapse;width:100%}
 .simbar i{display:block;height:100%;transition:width .5s ease}
 @media (max-width:900px){.sim{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:600px){.sim{padding:8px 18px 6px}.aviso{margin:10px 18px 0}.res div{padding:10px 12px}}
+.nlev{font-size:15px;color:var(--fg2);border-top:1px solid var(--line);padding-top:8px;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}.nlev b{color:var(--red-deep)}.nlev span{color:var(--red)}
 </style>
 
 <div class="progress" aria-hidden="true"><i id="prog"></i></div>
@@ -441,6 +442,7 @@ table{border-collapse:collapse;width:100%}
       <div class="track"><span class="no">6</span><img src="{{GLOBITO}}" alt=""><div><h3>Ambiental, minería y jurídico</h3><div class="pills"><span class="pill d">N1</span><span class="pill">Agente de permisos y obligaciones</span></div></div><p>Controla vencimientos de concesiones de agua, vertimientos, emisiones y reportes a la ANM por planta y mina.</p></div>
       <div class="track"><span class="no">7</span><img src="{{GLOBITO}}" alt=""><div><h3>Gente y SST</h3><div class="pills"><span class="pill d">N1</span><span class="pill">Agente de indicadores SST</span></div></div><p>Consolida accidentalidad y ausentismo de plantas, minas y transporte, y alerta desviaciones.</p></div>
     </div>
+    <p class="nlev"><b>N1 Asiste:</b> la persona revisa todo<span>·</span><b>N2 Propone:</b> la persona aprueba antes de que salga<span>·</span><b>N3 Ejecuta:</b> solo después del piloto y con aval del comité</p>
   </div>
   <span class="pageno"></span>
 </section>
@@ -751,7 +753,7 @@ table{border-collapse:collapse;width:100%}
 (function(){
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  var P=[['Logística, puertos y Multinexa',[4,4,3,3],'Prueba de concepto'],['Calidad y laboratorio',[4,4,3,3],'Prueba de concepto'],['Compras y materias primas',[3,4,3,3],'Prueba de concepto'],['Finanzas, contabilidad e impuestos',[4,4,3,3],'Prueba de concepto'],['S&amp;OP',[3,4,3,1],'Prueba de concepto'],['Ambiental y minería',[3,3,2,4],'Prueba de concepto'],['Gente, SST y administración',[3,3,2,4],'Prueba de concepto'],['Jurídico',[2,3,2,4],'Mentoría'],['Comercial e inteligencia de mercados',[2,3,2,2],'Mentoría'],['Tecnología, SAP y procesos',[2,3,3,3],'Transversal'],['Dirección general',[1,2,2,2],'Transversal']];
+  var P=[['Logística, puertos y Multinexa',[4,4,3,3],'Prueba de concepto'],['Calidad y laboratorio',[4,4,3,3],'Prueba de concepto'],['Compras y materias primas',[3,4,3,3],'Prueba de concepto'],['Finanzas, contabilidad e impuestos',[4,4,3,3],'Prueba de concepto'],['S&amp;OP',[3,4,3,1],'Prueba de concepto'],['Ambiental y minería',[3,3,2,4],'Prueba de concepto'],['Gente, SST y administración',[3,3,2,4],'Prueba de concepto'],['Jurídico',[2,3,2,4],'Prueba de concepto'],['Comercial e inteligencia de mercados',[2,3,2,2],'Mentoría'],['Tecnología, SAP y procesos',[2,3,3,3],'Transversal'],['Dirección general',[1,2,2,2],'Transversal']];
   var LBL=['','Bajo','Medio','Alto','Muy alto'], k=0;
   var tb=document.querySelector('#prio tbody');
   P.forEach(function(r){
