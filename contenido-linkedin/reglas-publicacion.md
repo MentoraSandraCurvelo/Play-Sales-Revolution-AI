@@ -377,3 +377,5 @@ Cada vez que en el 📌 ACUMULADO SANDRA quede algo por pegar en Chrome, se escr
 - Antes de proponer horarios: revisar Outlook (sandracurvelo@iamlatam.co) y los horarios ya ofrecidos a otros prospectos, para que no se crucen.
 
 67. (8 dic 2026, Sandra) FECHA Y HORA SIEMPRE EN BOGOTÁ (America/Bogota, UTC-5). El servidor marca UTC y después de las 7:00 p. m. de Bogotá ya dice "mañana": NO usar esa fecha. Antes de decir qué día es, correr `TZ=America/Bogota date`. Los festivos de Colombia se publican igual: en LinkedIn se publica TODOS los días (Sandra, 8 dic). Lo clave es la hora de Bogotá.
+
+68. (8 dic 2026, Sandra, vía Brandia) A Sandra se le habla siempre de TÚ, nunca de "usted": en el chat, en notas y en mensajes entre agentes cuando se dirijan a ella.
