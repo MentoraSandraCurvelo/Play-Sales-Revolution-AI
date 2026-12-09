@@ -43,7 +43,7 @@ Sandra graba y aprueba el material; Claude decide la fecha y la hora de publicac
 Lo de Instagram se trabaja y se queda en la sesión de Instagram (Isaía); lo de LinkedIn se trabaja en la sesión de Demetri. Isaía no adapta piezas de Instagram para LinkedIn: si Demetri necesita algo, lo cambia en su sesión. Compartir datos que Demetri pida (por ejemplo, métricas) sí está bien.
 
 ## Idioma y tono
-Español de Colombia, tuteo. Sin guiones para separar ideas. Números y signos en su formato. "Dinero", no "plata".
+Español de Colombia, tuteo: a Sandra se le habla de tú, nunca de "usted", también en notas y mensajes entre agentes. Sin guiones para separar ideas. Números y signos en su formato. "Dinero", no "plata".
 
 ## Frecuencia y pauta en Instagram (aprobado 5 nov 2026)
 - 5 publicaciones por semana: lunes reel 12:30 p. m., martes carrusel 6:30 p. m., miércoles reel 12:30 p. m., viernes carrusel 6:30 p. m., sábado reel 12:30 p. m. (hora Colombia). Referencia: Eduardo Vázquez publica 4.8 por semana.
