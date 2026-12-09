@@ -48,7 +48,7 @@
 - **Lo que más le resonó:** gobernanza y responsabilidad en el uso de la IA. Dijo que esto le puede generar valor.
 - **Contexto:** cada área de Drummond es independiente en su presupuesto. Están en cierre de año.
 - **Próximo paso que ella propuso:** reunión con los líderes que ya usan IA, donde Sandra presente esto mismo, alrededor del **22 de diciembre**, y seguir conversaciones en **enero**.
-- **Precio:** Sandra le dibujó en el cuaderno rangos de referencia de otros clientes **sin nombrarlos**. Primera fase "76" y segunda fase **$296 millones a 12 meses**, mensualizado. Pendiente confirmar con Sandra la unidad exacta de la primera fase. Margarita pidió ver el número para saber si estaba fuera de presupuesto; al verlo **no dijo que no**.
+- **Precio:** Sandra le dibujó en el cuaderno rangos de referencia de otros clientes **sin nombrarlos**. Primera fase **$76 millones**, desagregada en costo fijo y costo variable con la misma estructura de la propuesta de Coquecol (sin nombrar al cliente). Segunda fase **$296 millones a 12 meses**, mensualizado. Margarita pidió ver el número para saber si estaba fuera de presupuesto; al verlo **no dijo que no**.
 - **Lectura de Sandra:** le gustó, le impactó, la puerta está abierta.
 - **Presentación para los líderes:** la misma deck (método, 6 POC con datos de ejemplo, gobernanza).
 - **Recordatorio:** lunes 14 dic, 9:00 a. m. (Bogotá), en el calendario de Outlook, para escribirle antes del 22.
