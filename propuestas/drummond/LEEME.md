@@ -2,7 +2,16 @@
 
 - Base instalada: IAM™ Ambassadors 2025 (8-abr a 2-oct-2025, 17 sesiones).
 - Presentación: `iam-intelligence-drummond.html` (se arma con `python3 build_drummond.py` desde `main-drummond.html`, `data-drummond.js`, el formato de `grupo-recordar/src-reunion-recordar.html` y `gobernanza/slide_gobernanza.py`).
-- Menú de la demo: `menu-demo-drummond.html`.
+- Menú de la demo: `menu-demo-drummond.html`, generado con `python3 build_menu_drummond.py` desde `src-menu-drummond.html`.
+  Se proyecta delante del cliente: solo agenda y contenido para Drummond, nada de instrucciones internas.
+  Abre con la pregunta de gobernanza en grande (75% y 78%, Microsoft y LinkedIn WTI 2024).
+
+### Notas internas de la reunión (no van en el menú)
+- Abrir antes todos los links en pestañas, en orden. Cerrar notificaciones al compartir pantalla.
+- Los tableros de Comfacesar tienen datos reales: se muestran en pantalla, no se envían a Drummond.
+- No mencionar el pozo de gas de Drummond Energy 2027 ni el proceso judicial salvo que ellos lo saquen.
+- Usar una sola cifra de Comfacesar: "cerca de 250 horas por semana". No abrir el reporte formal de cierre (187,8 h, otro cálculo).
+- En la presentación, empezar las pruebas de concepto por la pestaña Comunicaciones (la de Margarita).
 - 12 diapositivas: portada, apertura con gobernanza (78% BYOAI, 82% CIO, 48% juntas), pirámide de gobernanza, noticias 2026, resultados de embajadores, retos (hipótesis), 5 PoC simuladas (comunicaciones, asuntos públicos, sostenibilidad, seguridad industrial, comunidades), IAE en vivo, macroprocesos, caso Comfacesar, DIAL-3R, qué sigue.
 - Cifras de embajadores: guion de la conferencia "Drummond Lo que yo digo.docx" (10 líderes, red 25.000 a 37.000, SSI 49 a 57, 40+ publicaciones, engagement 3,5%). El dashboard del proyecto trae otra medición (15 personas, red 23.495 a 29.527, SSI 42 a 51): confirmar con Sandra cuál usar.
 - Fuentes de noticias: Portafolio, La Nota Económica, Cambio, La Silla Vacía, drummondltd.com (consultado dic-2026).
