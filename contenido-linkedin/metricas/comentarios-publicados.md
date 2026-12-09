@@ -147,3 +147,12 @@ Nota: 2 de 4 automáticos cierran con "¿Qué indicador usa…?"; variar el cier
 - 8:53 SATENA, MRO República Dominicana (regla 54, aprobado por Sandra). OK.
 - 8:56 SATENA, primer año Contact Center Medellín (regla 54, aprobado por Sandra). OK.
 - La corrida automática de las 7:35 (5 comentarios de la regla 50) NO se hizo: Chrome estuvo en Barranquilla y SATENA. Se compensa a las 3:05 p. m. (máximo 10 al día).
+
+## mié 9 dic 2026 (rutina 7:35, revisados por Claude)
+1. 7:40 Universidad EAFIT (visita del VP, pódcast IA y educación). OK.
+2. 7:42 Cámara de Comercio de Barranquilla (clúster agroindustria, 30 empresas en preparación y 10 con registro FDA; cifras tomadas del post). OK.
+3. 7:44 Cámara de Comercio Colombo Canadiense (formación mujeres del turismo, 12 dic). OK.
+4. 7:46 Patricia Torres Cabarcas (Dir. Conexiones Empresariales, CC Barranquilla). OK. Nota: 2 comentarios a la misma institución en el lote.
+5. 7:46 Hugo Zurek (CEO Punto Aliado). OK si la frase entre comillas es literal de su post; si no, quitar comillas.
+6. Respuesta en hilo de Beatriz Pérez G. (IE). OK.
+Observación: 4 y 5 con menos de 2 minutos de diferencia.
