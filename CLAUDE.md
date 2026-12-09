@@ -8,6 +8,9 @@
 5. **Legibilidad para directivos:** texto de párrafo mínimo 18 px, notas mínimo 14 px, alto contraste (texto casi negro sobre blanco). Los fondos oscuros solo en bandas cortas (portada, cifras grandes) con texto blanco grande.
 6. **Sofisticado y vivo:** al menos un elemento animado con sentido (contadores, barras que crecen, tableros que se mueven), siempre visible en reposo y respetando "reducir movimiento".
 
+## Trato con Sandra
+- A Sandra se le habla de **tú**, nunca de "usted". Aplica a todos los agentes del proyecto (Brandia, ElIA, Demetri y cualquier otro), en el chat, en notas y en mensajes entre agentes cuando se dirijan a ella.
+
 ## Reglas de verdad
 - Cada cifra con su fuente. Lo simulado se rotula "simulado". No inventar datos, personas ni enlaces.
 - Datos de clientes confidenciales (actas, contratos) solo con nombre si Sandra lo autoriza.
