@@ -183,3 +183,4 @@ Formato 3 párrafos. Comparación A vs B el lun 30 nov.
 - 7 dic, 3:52 p. m.: Andrés escogió JUEVES 10 a las 10:00 a. m. Correo visto en la vista previa: "Andrés.tellez@ccb.org.co" (probablemente andres.tellez@ccb.org.co, sin tilde; por confirmar). Evento creado en Outlook 10:00 a 11:00 con Teams, aún SIN invitado; falta el sí de Sandra para enviarle la invitación.
 - 7 dic: invitación ENVIADA a andres.tellez@ccb.org.co (sí de Sandra). Sandra ya le confirmó por LinkedIn.
 - 8 dic, 7:40 p. m. (festivo): Sandra pegó en Chrome el mensaje a Gina y 'rutina IAM' (programados para el mié 9, salieron la noche del 8). Esperar reporte de Chrome.
+- 9 dic: Sandra confirmó: primer comentario de Gobernanza 2 publicado; WhatsApp a Julián (Ultracem) enviado.
