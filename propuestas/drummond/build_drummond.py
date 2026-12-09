@@ -18,7 +18,7 @@ head = head.replace('<title>Grupo Recordar × IAM™ Intelligence</title>', '<ti
 head = re.sub(r'<meta name="description" content="[^"]*">',
               '<meta name="description" content="IAM™ Intelligence para Drummond: lo que construimos en Embajadores de Marca 2025, 4 pruebas de concepto, índice de actividad de IA en vivo y gobernanza.">', head)
 head = head.replace('</style>', GOB.CSS + '</style>', 1)
-head = head.replace('<b id="count">1 / 9</b>', '<b id="count">1 / 11</b>')
+head = head.replace('<b id="count">1 / 9</b>', '<b id="count">1 / 12</b>')
 
 # Reemplaza los datos de las pruebas de concepto, el índice por área y los macroprocesos
 script = re.sub(r'  var POC=\[.*?\n  \];\n', lambda m: '', script, count=1, flags=re.S)
