@@ -47,3 +47,8 @@ Sandra aprobó el esquema de la edición 2 (26 nov) y mover métricas a la edici
 ## Aprobado (16 nov 2026)
 Sandra aprobó la edición 2 completa (vista previa https://claude.ai/artifact/1CfFbS4UPbjqRNyNvjWdfH). Guía 2 publicada en iamlatam.co/guias (deploy Netlify 6afb44beb3cfe53d7bebb99e). Pendiente antes de publicar: Chrome verifica el dato de Salesforce (40% y 4.050); si no cuadra, se quita la frase.
 16 nov 2026: Sandra decidió dejar la frase de Salesforce como está, sin verificarla. Chrome arma el borrador y lo programa para el jueves 26 nov, 7:30 a. m.
+
+## Edición 3 (jue 10 dic 2026)
+Publicada jue 10 dic 7:30 a. m.: https://www.linkedin.com/pulse/lo-que-nadie-te-dice-de-llevar-la-ia-18-%C3%A1reas-al-mismo-curvel--uwlie
+Corregida el mismo día a "más de 1.100 horas al mes" (255 x 4,33 = 1.104) en texto, portada, imagen 3 y video. 0 "casi 1.100".
+La newsletter ahora se llama "Lo que nadie te dice de la IA" (misma URL), 1.905 suscriptores el 10 dic (dato de Chrome).
