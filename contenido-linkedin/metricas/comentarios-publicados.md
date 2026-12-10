@@ -156,3 +156,10 @@ Nota: 2 de 4 automáticos cierran con "¿Qué indicador usa…?"; variar el cier
 5. 7:46 Hugo Zurek (CEO Punto Aliado). OK: cita literal verificada por Chrome. Primer comentario en "Most relevant", 31 impresiones.
 6. Respuesta en hilo de Beatriz Pérez G. (IE). OK.
 Observación: 4 y 5 con menos de 2 minutos de diferencia.
+
+## Jue 10 dic 2026 · corrida 7:35 a. m. (5 comentarios, 7:40 a 7:49 a. m.)
+1. COMFAMA, mentorías de talento: OK, salvo verificar que "Más de 17 mil empresas" esté literal en el post (Chrome lo revisa).
+2. AmCham Colombia, Cumbre Agroindustrial: OK.
+3. Cámara de Comercio de Bogotá, bootcamp IA tercerización (44 empresas, 6 prototipos): OK. Coincide con la reunión de Andrés Téllez (CCB) del mismo día.
+4. MinTIC, seguridad digital en Navidad: OK.
+5. Julio Diaz Rodriguez, estudio de Rox: OK.
