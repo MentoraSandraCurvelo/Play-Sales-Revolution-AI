@@ -19,7 +19,7 @@ Hace unos meses, un director me dijo algo que casi nunca escucho:
 
 Ese director es Fran Montero, de **Comfacesar**, una caja de compensación del Cesar. Hoy, después del cierre del proyecto, te cuento lo que pasó cuando 18 áreas empezaron a trabajar con inteligencia artificial, y lo que casi nadie te dice de ese camino.
 
-> **El resultado de cierre: 255 horas por semana. Casi 1.100 horas al mes.**
+> **El resultado de cierre: 255 horas por semana. Más de 1.100 horas al mes.**
 
 No te lo cuento para presumir. Te lo cuento porque **lo que hicimos se puede repetir** en tu organización, y porque los errores que evitamos son los mismos que veo en casi todas las empresas que "ya tienen IA". #IAEmpresarial
 
@@ -45,7 +45,7 @@ En Comfacesar el orden fue al revés. **Primero hubo una decisión del director*
 
 > "Actúa como líder del área de [nombre del área]. Esta es una tarea que repetimos cada semana: [descríbela]. Hoy nos toma [número] horas. Propón cómo la IA puede preparar el primer borrador, qué debe revisar la persona antes de usarlo y cómo vamos a medir el tiempo después de 4 semanas."
 
-[VIDEO: ed03-video-caso.mp4 · "La ruta del caso: de la línea base a casi 1.100 horas al mes"]
+[VIDEO: ed03-video-caso.mp4 · "La ruta del caso: de la línea base a más de 1.100 horas al mes"]
 
 Y la regla que no se negocia, también aquí:
 
@@ -71,9 +71,9 @@ Junto con la IA trabajamos un segundo programa: **IAM™ Ambassadors**, embajado
 
 Un resultado que nadie cuenta no existe para afuera. Y cuando lo cuenta la gente que lo vivió, **la marca deja de ser un anuncio y se vuelve una conversación.** #EmbajadoresDeMarca
 
-**La capacidad clave:** cierra con una **medición oficial** y conviértela en historia: horas recuperadas, áreas que participaron y lo que cambió en el día a día. 255 horas por semana se entienden en un tablero; **casi 1.100 horas al mes se entienden en una conversación de pasillo.**
+**La capacidad clave:** cierra con una **medición oficial** y conviértela en historia: horas recuperadas, áreas que participaron y lo que cambió en el día a día. 255 horas por semana se entienden en un tablero; **más de 1.100 horas al mes se entienden en una conversación de pasillo.**
 
-[IMAGEN 3: ed03-img3-horas.jpg · "Casi 1.100 horas al mes."]
+[IMAGEN 3: ed03-img3-horas.jpg · "Más de 1.100 horas al mes."]
 
 ---
 ## Prompts para empezar en tu organización

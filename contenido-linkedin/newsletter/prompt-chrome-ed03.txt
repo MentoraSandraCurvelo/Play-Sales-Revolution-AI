@@ -1,20 +1,19 @@
-PROMPT PARA CHROME · Newsletter edición 3 · jueves 10 dic 2026 · publicar a las 7:30 a. m. (hora Bogotá)
+Publica la newsletter edición 3 de Sandra. Aprobada por Sandra el 4 dic 2026, con la corrección "más de 1.100" aprobada hoy jueves 10 dic 2026.
 
-Contexto: Sandra aprobó esta edición el 4 dic 2026. Publícala en su newsletter de LinkedIn "IA + Ventas = Éxito garantizado".
-Link de la newsletter: https://www.linkedin.com/newsletters/ia-ventas=-exito-garantizado-6952337560673157120/
-Para crear el artículo: https://www.linkedin.com/article/new/
+ARCHIVOS: Sandra te los adjunta en este chat o están en su carpeta Descargas. Son 5:
+edicion-03-banner.jpg (portada), ed03-img1-areas.jpg, ed03-img2-regla.jpg, ed03-img3-horas.jpg (la NUEVA, la que dice "Más de 1.100") y ed03-video-caso.mp4
 
-Pasos:
-1. Abre https://www.linkedin.com/article/new/ y en "Publicar como" elige la newsletter "IA + Ventas = Éxito garantizado".
-2. Portada: sube el archivo edicion-03-banner.jpg (está en Descargas de Sandra).
-3. Título exacto: Lo que nadie te dice de llevar la IA a 18 áreas al mismo tiempo
-4. Pega el texto de abajo tal cual. Los textos entre ** van en negrita. Las líneas que empiezan con > van como cita.
-5. Donde diga [IMAGEN 1], [IMAGEN 2], [IMAGEN 3] y [VIDEO], borra esa línea y sube el archivo que indica, con su texto como pie de foto.
-6. Si son antes de las 7:30 a. m., usa "Programar" para hoy jueves 10 dic a las 7:30 a. m. Si ya pasaron las 7:30, publícala de inmediato.
-7. Si un archivo no aparece o algún botón no responde, NO improvises: detente y dime en qué paso quedaste.
-8. Al terminar, dame el link del artículo publicado o programado.
-
-No cambies ninguna palabra. No agregues emojis.
+PASOS
+1. Abre https://www.linkedin.com/article/new/
+2. Arriba, en "Publicar como" o en el selector de newsletter, elige la newsletter "IA + Ventas = Éxito garantizado" (https://www.linkedin.com/newsletters/ia-ventas=-exito-garantizado-6952337560673157120/). Si el editor solo deja "Individual article" y no aparece la newsletter, DETENTE y avísame.
+3. Portada: sube edicion-03-banner.jpg.
+4. Título exacto: Lo que nadie te dice de llevar la IA a 18 áreas al mismo tiempo
+5. Pega el TEXTO de abajo. Formato: lo que está entre ** va en negrita (sin los asteriscos). Las líneas que empiezan con > van como cita (sin el >). Las líneas "## ..." van como subtítulo (sin los ##). Las líneas "---" son separadores: usa una línea divisoria o déjalas como espacio.
+6. Donde dice [IMAGEN 1], [IMAGEN 2], [IMAGEN 3] o [VIDEO], borra esa línea y sube ahí el archivo indicado, con el texto entre comillas como pie de foto.
+7. Si son antes de las 7:30 a. m. (hora Bogotá), dale "Programar" para hoy jueves 10 dic a las 7:30 a. m. Si ya pasaron las 7:30, dale "Publicar" de inmediato.
+8. No cambies ninguna palabra. No agregues emojis.
+9. Si un archivo no aparece o un botón no responde, NO improvises: detente y dime en qué paso quedaste.
+10. Al terminar, dame el link del artículo y confirma que aparece en la página de la newsletter.
 
 ======== TEXTO ========
 Hace unos meses, un director me dijo algo que casi nunca escucho:
@@ -23,7 +22,7 @@ Hace unos meses, un director me dijo algo que casi nunca escucho:
 
 Ese director es Fran Montero, de **Comfacesar**, una caja de compensación del Cesar. Hoy, después del cierre del proyecto, te cuento lo que pasó cuando 18 áreas empezaron a trabajar con inteligencia artificial, y lo que casi nadie te dice de ese camino.
 
-> **El resultado de cierre: 255 horas por semana. Casi 1.100 horas al mes.**
+> **El resultado de cierre: 255 horas por semana. Más de 1.100 horas al mes.**
 
 No te lo cuento para presumir. Te lo cuento porque **lo que hicimos se puede repetir** en tu organización, y porque los errores que evitamos son los mismos que veo en casi todas las empresas que "ya tienen IA". #IAEmpresarial
 
@@ -49,7 +48,7 @@ En Comfacesar el orden fue al revés. **Primero hubo una decisión del director*
 
 > "Actúa como líder del área de [nombre del área]. Esta es una tarea que repetimos cada semana: [descríbela]. Hoy nos toma [número] horas. Propón cómo la IA puede preparar el primer borrador, qué debe revisar la persona antes de usarlo y cómo vamos a medir el tiempo después de 4 semanas."
 
-[VIDEO: ed03-video-caso.mp4 · "La ruta del caso: de la línea base a casi 1.100 horas al mes"]
+[VIDEO: ed03-video-caso.mp4 · "La ruta del caso: de la línea base a más de 1.100 horas al mes"]
 
 Y la regla que no se negocia, también aquí:
 
@@ -75,9 +74,9 @@ Junto con la IA trabajamos un segundo programa: **IAM™ Ambassadors**, embajado
 
 Un resultado que nadie cuenta no existe para afuera. Y cuando lo cuenta la gente que lo vivió, **la marca deja de ser un anuncio y se vuelve una conversación.** #EmbajadoresDeMarca
 
-**La capacidad clave:** cierra con una **medición oficial** y conviértela en historia: horas recuperadas, áreas que participaron y lo que cambió en el día a día. 255 horas por semana se entienden en un tablero; **casi 1.100 horas al mes se entienden en una conversación de pasillo.**
+**La capacidad clave:** cierra con una **medición oficial** y conviértela en historia: horas recuperadas, áreas que participaron y lo que cambió en el día a día. 255 horas por semana se entienden en un tablero; **más de 1.100 horas al mes se entienden en una conversación de pasillo.**
 
-[IMAGEN 3: ed03-img3-horas.jpg · "Casi 1.100 horas al mes."]
+[IMAGEN 3: ed03-img3-horas.jpg · "Más de 1.100 horas al mes."]
 
 ---
 ## Prompts para empezar en tu organización
