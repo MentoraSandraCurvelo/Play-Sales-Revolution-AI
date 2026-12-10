@@ -17,6 +17,19 @@ LIVECSS = re.sub(r'(^|\n)\.c2', r'\1.cards2 .c2', LIVECSS)
 EXTRA = '''
 .strip b span{font:inherit;color:inherit}
 .conf .big{font-size:clamp(34px,3.6vw,48px);white-space:nowrap}
+.scale{display:grid;border:1px solid var(--line);background:#fff}
+.scale .sh,.scale .sr{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) minmax(0,250px);gap:18px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line)}
+.scale .sh{background:var(--ink);color:#fff;font:700 14px var(--display);letter-spacing:.06em;padding:9px 16px}
+.scale .sr:last-child{border-bottom:0}
+.scale .sr>b{font:700 clamp(30px,3.4vw,42px)/1 var(--display);color:var(--red);white-space:nowrap}
+.scale .sr>b span{font:inherit;color:inherit}
+.scale .sr p{font-size:17px;color:var(--fg2)}
+.scale .sr p strong{color:var(--ink)}
+.scale .poc{justify-self:start;background:var(--red-soft);border:1px solid #F0B0B0;color:var(--red-deep);font-weight:700;font-size:15px;padding:6px 10px}
+#escala.on .sr{animation:pocin .6s cubic-bezier(.2,.7,.2,1) both}
+#escala.on .sr:nth-child(3){animation-delay:.12s}#escala.on .sr:nth-child(4){animation-delay:.24s}#escala.on .sr:nth-child(5){animation-delay:.36s}#escala.on .sr:nth-child(6){animation-delay:.48s}
+@media (max-width:760px){.scale .sh{display:none}.scale .sr{grid-template-columns:minmax(0,1fr);gap:6px}}
+@media (prefers-reduced-motion:reduce){#escala.on .sr{animation:none}}
 .ccbname{font:700 20px/1.1 var(--display);color:#fff;letter-spacing:.2px}
 .strip.s5{grid-template-columns:repeat(5,minmax(0,1fr))}
 .strip.s5 b{font-size:clamp(26px,3vw,38px)}
