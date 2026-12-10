@@ -1,0 +1,177 @@
+<title>Agenda CCB × IAM™</title>
+<meta name="claude:search" content="Agenda de reunión en una sola página con pasos numerados, tiempos, botones a cada material y casillas de visto con barra de avance. Encabezado negro con cifras grandes. También llamada menú de presentación u orden del día.">
+<meta name="description" content="Agenda de la reunión exploratoria IAE™ entre la Cámara de Comercio de Bogotá e IAM™: presentación, metodología en acción, 3 pruebas de concepto y próximos pasos.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Carlito:wght@400;700&display=swap">
+<style>
+/* Agenda que se proyecta delante del cliente: solo contenido para la CCB, sin instrucciones internas.
+   Identidad IAM™: globito, Arial Bold + Calibri, rojo #C00000 y negro. */
+:root{--red:#C00000;--deep:#8B0000;--ink:#0A0A0A;--panel:#F7F7F8;--line:#E4E4E7;--fg:#111;--fg2:#2A2A2A;--dim:#5A5A5A;
+  --h:Arial,'Arimo',Helvetica,sans-serif;--b:Calibri,'Carlito',Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#EEEEF1;color:var(--fg);font-family:var(--b);font-size:19px;line-height:1.45;
+  padding:16px max(16px,env(safe-area-inset-right,0px)) 40px max(16px,env(safe-area-inset-left,0px))}
+.wrap{max-width:1040px;margin:0 auto;display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+.wrap>*{min-width:0}
+h1,h2,h3{font-family:var(--h);margin:0}
+p{margin:0}
+.hero{background:var(--ink);color:#fff;border-left:10px solid var(--red);padding:28px 30px 30px;display:grid;gap:22px}
+.brand{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand .g{width:50px;animation:bob 5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-5px) rotate(2deg)}}
+.brand b{font:700 32px var(--h);color:var(--red)}
+.brand b sup{font-size:13px}
+.brand .x{font:700 26px var(--h);color:#888}
+.brand .dr{font:700 24px/1.1 var(--h);color:#fff}
+.kick{font:700 16px var(--h);letter-spacing:.14em;text-transform:uppercase;color:#F28B8B}
+.hero h1{font-size:clamp(30px,4.6vw,50px);line-height:1.12;max-width:26ch}
+.hero h1 em{font-style:normal;color:var(--red)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.stat{border-top:4px solid var(--red);padding-top:12px;display:grid;gap:6px}
+.stat b{font:700 clamp(56px,9vw,88px)/1 var(--h);color:#fff}
+.stat b small{font-size:.5em;color:var(--red)}
+.stat>span{font-size:21px;color:#EDEDED}
+.src{font-size:14px;color:#B5B5B5}
+.date{font-size:17px;color:#DDD}
+.sec{font:700 15px var(--h);letter-spacing:.12em;text-transform:uppercase;color:var(--red);padding:8px 2px 0}
+.step{background:#fff;border:1px solid var(--line);border-left:8px solid var(--red);display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;padding:18px 20px;transition:opacity .3s}
+.step.done{opacity:.6}
+.n{width:56px;height:56px;background:var(--red);color:#fff;display:grid;place-items:center;font:700 26px var(--h)}
+.step.done .n{background:var(--ink)}
+.body{display:grid;gap:10px}
+.top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.top h2{font-size:23px}
+.min{font-size:15px;font-weight:700;color:var(--ink);background:var(--panel);border:1px solid var(--line);padding:3px 10px}
+.say{margin:0;padding-left:20px;display:grid;gap:4px;color:var(--fg2)}
+.links{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;font-size:17px}
+.btn:hover{background:var(--red)}
+.btn.alt{background:#fff;color:var(--ink);border:2px solid var(--ink)}
+.chk{display:inline-flex;align-items:center;gap:8px;font-size:16px;color:var(--dim);cursor:pointer;margin-left:auto}
+.chk input{width:20px;height:20px;accent-color:var(--ink)}
+.prog{display:flex;justify-content:space-between;color:var(--dim);font-size:15px}
+.bar{height:8px;background:var(--line);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--red);transition:width .6s ease}
+.foot{display:flex;align-items:center;gap:10px;justify-content:center;color:var(--dim);font-size:15px}
+.foot img{width:24px}
+@media (max-width:640px){.step{grid-template-columns:minmax(0,1fr)}.chk{margin-left:0}.stats{grid-template-columns:minmax(0,1fr)}.hero{padding:22px 18px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="brand"><img class="g" src="{{GLOBITO}}" alt="Globito IAM™"><b>IAM<sup>™</sup></b><span class="x">×</span><span class="dr">Cámara de Comercio<br>de Bogotá</span></div>
+    <p class="kick">Índice de IA Empresarial IAE™</p>
+    <h1>¿Cuántas horas le puede devolver la IA a cada área de la Cámara, <em>y cómo se mide?</em></h1>
+    <div class="stats">
+      <div class="stat"><b><span data-count="255">255</span><small> h</small></b><span>a la semana recuperadas en 18 áreas de una caja de compensación en Colombia.</span></div>
+      <div class="stat"><b><span data-count="75">75</span><small>%</small></b><span>de las personas ya usa inteligencia artificial generativa en el trabajo.</span></div>
+    </div>
+    <p class="src">Fuentes: medición IAM™ Intelligence en una caja de compensación, 2026 · Microsoft y LinkedIn, Work Trend Index 2024, cifra global.</p>
+    <p class="date">Reunión CCB × IAM™ · Andrés Téllez Luque, Head of Marketing · Jueves 10 de diciembre de 2026 · 10:00 a. m.</p>
+  </header>
+
+  <p class="sec">Agenda</p>
+
+  <section class="step" data-k="0">
+    <span class="n">1</span>
+    <div class="body">
+      <div class="top"><h2>Qué es el IAE™ y cómo medimos la IA por áreas</h2><span class="min">15 min</span></div>
+      <ul class="say"><li>IA generativa e IA agéntica: el tablero que las explica paso a paso.</li><li>De herramientas sueltas a un sistema: Claude como columna vertebral.</li><li>La escala de la CCB y quién gobierna la información de los empresarios.</li><li>El IAE™: línea base, tiempo antes y después, uso semana a semana.</li><li>Caso de éxito: una caja de compensación, 18 áreas, 255 horas a la semana, confianza de 4,7 a 8,6.</li></ul>
+      <div class="links"><a class="btn" href="https://claude.ai/artifact/QGs67o6r3vM8LA5WHzW2hZ" target="_blank" rel="noopener">Abrir presentación ↗</a><label class="chk"><input type="checkbox">Visto</label></div>
+    </div>
+  </section>
+
+  <p class="sec">La metodología en acción · caso caja de compensación</p>
+
+  <section class="step" data-k="1">
+    <span class="n">2</span>
+    <div class="body">
+      <div class="top"><h2>Cómo se mide: el registro de ejercicios</h2><span class="min">5 min</span></div>
+      <ul class="say"><li>Cada área registra la tarea, cuánto tardaba antes y cuánto tarda con IA.</li><li>Tarea por tarea se ve la hora recuperada y su valor en pesos.</li><li>Todo el equipo ve el avance en el mismo tablero.</li></ul>
+      <div class="links"><a class="btn" href="https://drive.google.com/file/d/15MttClb8I_USqiJ537Ne_huySFnzF2Gg/view?usp=drivesdk" target="_blank" rel="noopener">Registro de ejercicios ↗</a><a class="btn alt" href="https://claude.ai/artifact/YWpdmWuHVi4jXYW94duVqp" target="_blank" rel="noopener">Sala de Control ↗</a><label class="chk"><input type="checkbox">Visto</label></div>
+    </div>
+  </section>
+
+  <section class="step" data-k="2">
+    <span class="n">3</span>
+    <div class="body">
+      <div class="top"><h2>Cómo se acompaña: un canal por área</h2><span class="min">4 min</span></div>
+      <ul class="say"><li>Actas, asistencia, ejercicios y dudas en un solo lugar.</li><li>Nada queda en chats personales: todo es trazable para la empresa.</li></ul>
+      <div class="links"><a class="btn" href="https://claude.ai/artifact/PQ2535GMDnZ7CUJz3J4RVe" target="_blank" rel="noopener">Archivo de conversaciones ↗</a><a class="btn alt" href="https://app.slack.com" target="_blank" rel="noopener">Slack en vivo ↗</a><label class="chk"><input type="checkbox">Visto</label></div>
+    </div>
+  </section>
+
+  <section class="step" data-k="3">
+    <span class="n">4</span>
+    <div class="body">
+      <div class="top"><h2>Cómo se sigue: sesión por sesión</h2><span class="min">5 min</span></div>
+      <ul class="say"><li>Grabación, acta y asistencia de cada persona.</li><li>Horas, días y personas equivalentes por área, con semáforo.</li><li>La dirección ve cada semana quién avanza y quién necesita refuerzo.</li></ul>
+      <div class="links"><a class="btn" href="https://claude.ai/artifact/HxGTyCeLnuvk9oHEtHLh8Z" target="_blank" rel="noopener">Termómetro por sesión ↗</a><a class="btn alt" href="https://claude.ai/artifact/MhJTwMjwSshsUMYy1gQteg" target="_blank" rel="noopener">Indicadores por área ↗</a><label class="chk"><input type="checkbox">Visto</label></div>
+    </div>
+  </section>
+
+  <section class="step" data-k="4">
+    <span class="n">5</span>
+    <div class="body">
+      <div class="top"><h2>El resultado: horas recuperadas y su valor</h2><span class="min">8 min</span></div>
+      <ul class="say"><li>Cerca de 250 horas por semana recuperadas frente a la línea base.</li><li>La curva acumulada del año y su valor en pesos.</li><li>Cada área presentó sus resultados a la dirección.</li></ul>
+      <div class="links"><a class="btn" href="https://claude.ai/artifact/RWnw1JHHd47GBVSpKEtDqH" target="_blank" rel="noopener">Cierre IAM™ Intelligence ↗</a><label class="chk"><input type="checkbox">Visto</label></div>
+    </div>
+  </section>
+
+  <section class="step" data-k="5">
+    <span class="n">6</span>
+    <div class="body">
+      <div class="top"><h2>La certificación</h2><span class="min">3 min</span></div>
+      <ul class="say"><li>Cada participante recibe su diploma con firmas y código QR.</li><li>Cualquiera puede verificar la credencial y publicarla en LinkedIn.</li></ul>
+      <div class="links"><a class="btn" href="https://claude.ai/artifact/3VMsmCqpc99cyRG8f72PcW" target="_blank" rel="noopener">Diploma ↗</a><a class="btn alt" href="https://claude.ai/artifact/VZzvTXJi4kNFtF6HfNru3w" target="_blank" rel="noopener">Verificador de credenciales ↗</a><label class="chk"><input type="checkbox">Visto</label></div>
+    </div>
+  </section>
+
+  <p class="sec">Cómo se vería en la CCB</p>
+
+  <section class="step" data-k="7">
+    <span class="n">7</span>
+    <div class="body">
+      <div class="top"><h2>Áreas candidatas y 3 pruebas de concepto en vivo</h2><span class="min">10 min</span></div>
+      <ul class="say"><li>Mapa de calor: áreas candidatas para un piloto en la Cámara.</li><li>Campañas de renovación: un mensaje para cada empresario, en su canal.</li><li>Escucha social y embajadores de marca: lo que se dice de la CCB, leído y respondido.</li><li>Orientación al empresario: la ruta de servicios en minutos y el caso caliente al asesor.</li><li>El tablero IAE™ de la CCB en vivo y el plan de gobernanza.</li></ul>
+      <div class="links"><a class="btn" href="https://claude.ai/artifact/QGs67o6r3vM8LA5WHzW2hZ" target="_blank" rel="noopener">Abrir presentación ↗</a><label class="chk"><input type="checkbox">Visto</label></div>
+    </div>
+  </section>
+
+  <p class="sec">Cierre</p>
+
+  <section class="step" data-k="6">
+    <span class="n">8</span>
+    <div class="body">
+      <div class="top"><h2>Próximos pasos</h2><span class="min">5 min</span></div>
+      <ul class="say"><li>Elegir el piloto: Marketing y una o dos áreas de servicio.</li><li>Línea base en 2 semanas con los líderes del piloto.</li><li>Propuesta a la medida con alcance, cronograma, inversión y tablero IAE™ de la CCB.</li><li>Toda decisión sobre registros públicos o datos de empresarios la firma una persona.</li></ul>
+      <div class="links"><a class="btn" href="https://claude.ai/artifact/QGs67o6r3vM8LA5WHzW2hZ" target="_blank" rel="noopener">Volver a la presentación ↗</a><label class="chk"><input type="checkbox">Visto</label></div>
+    </div>
+  </section>
+
+  <div class="prog"><span id="ptxt">0 de 8</span><span>≈ 55 minutos</span></div>
+  <div class="bar" aria-hidden="true"><i id="pbar"></i></div>
+
+  <div class="foot"><img src="{{GLOBITO}}" alt="">IAM™ Intelligence · Sandra Curvelo</div>
+</div>
+
+<script>
+(function(){
+  var KEY='menu-ccb-v1', st={};
+  try{ st=JSON.parse(localStorage.getItem(KEY)||'{}'); }catch(e){}
+  var steps=document.querySelectorAll('.step');
+  function upd(){ var d=0; steps.forEach(function(s){ var c=s.querySelector('input'); s.classList.toggle('done',c.checked); if(c.checked) d++; });
+    document.getElementById('ptxt').textContent=d+' de '+steps.length;
+    document.getElementById('pbar').style.width=(d/steps.length*100)+'%'; }
+  steps.forEach(function(s){ var c=s.querySelector('input'), k=s.dataset.k; c.checked=!!st[k];
+    c.addEventListener('change',function(){ st[k]=c.checked; try{ localStorage.setItem(KEY,JSON.stringify(st)); }catch(e){} upd(); }); });
+  upd();
+  // Contadores: el valor final ya está en el HTML; solo se anima si el usuario no pidió reducir movimiento.
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce){ document.querySelectorAll('[data-count]').forEach(function(el){
+    var to=+el.dataset.count, t0=null; el.textContent='0';
+    function f(t){ if(!t0) t0=t; var p=Math.min((t-t0)/1600,1); el.textContent=Math.round(to*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(f); }
+    setTimeout(function(){ requestAnimationFrame(f); },300); }); }
+})();
+</script>

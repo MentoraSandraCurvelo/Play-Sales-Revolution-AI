@@ -8,3 +8,4 @@
 - Cifras públicas de la CCB (prensa y comunicados): 496.686 empresas activas y 81.372 creadas ene-nov 2025 (balance 2025); 470.560 renovaciones a marzo 2026; meta 2026 de 230.000 empresarios; Tech Day 2026 con más de 3.500 asistentes.
 - Caso: caja de compensación sin nombre (18 áreas, 255,5 h/sem, 51 colaboradores, confianza 4,7 a 8,6, datos de la invitación de Sandra).
 - Áreas candidatas y PoC: hipótesis de IAM™ con datos simulados; se validan en el diagnóstico.
+- Menú de la agenda: `menu-demo-ccb.html` (fuente `src-menu-ccb.html`, basado en el menú de Drummond). Artifact: https://claude.ai/artifact/WAoGEUfk9R2reB9jV1Gq3j. 8 pasos, ≈55 min; pasos 2 a 6 enlazan los materiales del caso de la caja de compensación.
