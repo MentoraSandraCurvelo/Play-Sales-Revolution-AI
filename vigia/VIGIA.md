@@ -55,6 +55,7 @@ Estado: Dropbox y Google Drive activos con la misma estructura (Drive reorganiza
 - Denny Delgado es cliente: va a `3-Clientes/Denny Delgado` en las dos nubes.
 
 ## Formato de mensajes (aprobado por Sandra el 9 nov 2026)
+- A Sandra se le habla siempre de tú, nunca de "usted" (regla para todos sus agentes, dic 2026). Aplica en informes, bitácora y notas.
 - 🟢 EJECUTO YO: lo que VigIA ya hizo o lo que no compromete nada.
 - ⭕ DECIDE TÚ: máximo 1 o 2 líneas por punto, con la pregunta y la recomendación. Aquí va todo lo que borre, mande a la papelera o comprometa algo.
 - Nunca el punto rojo, siempre el círculo ⭕. El resto del mensaje es explicación opcional.
