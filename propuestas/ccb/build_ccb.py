@@ -1,0 +1,65 @@
+"""Arma iam-intelligence-ccb.html (reunión exploratoria IAE™ con la Cámara de Comercio de Bogotá, 10-dic-2026).
+Formato y estilos: propuestas/coquecol/src-propuesta.html. Apertura: slide_tablero y slide_ecosistema (Drummond).
+Pruebas de concepto en vivo: propuestas/drummond/poc-live.js con datos de data-ccb.js. Gobernanza estándar."""
+import base64, os, re, sys
+here = os.path.dirname(os.path.abspath(__file__)); prop = os.path.dirname(here); root = os.path.dirname(prop)
+sys.path.insert(0, os.path.join(prop, 'gobernanza')); sys.path.insert(0, os.path.join(prop, 'drummond'))
+import slide_gobernanza as GOB, slide_tablero as TB, slide_ecosistema as EC
+src = open(os.path.join(prop, 'coquecol', 'src-propuesta.html'), encoding='utf-8').read()
+head = src.split('<main class="deck">', 1)[0]
+script_coq = src.split('</main>', 1)[1]
+head = head.replace('<title>Coquecol × IAM™ Intelligence</title>', '<title>CCB × IAM™ Intelligence</title>')
+head = head.replace('</title>', '</title>\n<meta name="claude:search" content="Presentación ejecutiva en diapositivas sobre IA empresarial medida por áreas. Muestra cifras públicas, un caso medido, un mapa de calor de áreas candidatas, tres agentes de IA trabajando en vivo con pausa y repetición, un tablero tipo bolsa y un plan de gobernanza. También llamada deck, menú de reunión o pitch.">', 1)
+head = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Reunión exploratoria IAE™ con la Cámara de Comercio de Bogotá: índice de IA empresarial por áreas, caso medido, áreas candidatas y 3 pruebas de concepto en vivo.">', head)
+bd = open(os.path.join(prop, 'drummond', 'build_drummond.py'), encoding='utf-8').read()
+LIVECSS = bd.split("LIVECSS = '''", 1)[1].split("'''", 1)[0]
+LIVECSS = re.sub(r'(^|\n)\.c2', r'\1.cards2 .c2', LIVECSS)
+EXTRA = '''
+.strip b span{font:inherit;color:inherit}
+.conf .big{font-size:clamp(34px,3.6vw,48px);white-space:nowrap}
+.ccbname{font:700 20px/1.1 var(--display);color:#fff;letter-spacing:.2px}
+.strip.s5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.strip.s5 b{font-size:clamp(26px,3vw,38px)}
+.cbars{display:grid;gap:8px;max-width:760px}
+.cbars div{display:grid;grid-template-columns:170px minmax(0,1fr) 60px;gap:12px;align-items:center;font-size:17px}
+.cbars i{display:block;height:20px;background:#A1A1AA;width:0;transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+.cbars .on i{background:var(--red)}
+.on .cbars i,.reveal.on .cbars i{width:var(--w)}
+.cbars b{font:700 22px var(--display);color:var(--red);text-align:right}
+@media (max-width:900px){.strip.s5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.cbars i{width:var(--w);transition:none}}
+'''
+head = head.replace('</style>', GOB.CSS + TB.CSS + EC.CSS + LIVECSS + EXTRA + '</style>', 1)
+main = open(os.path.join(here, 'main-ccb.html'), encoding='utf-8').read()
+tag = 'IAM Intelligence™ · Drummond 2026'
+main = main.replace('{{TABLERO}}', TB.BODY.replace(tag, 'IAM Intelligence™ · CCB 2026'))
+main = main.replace('{{ECOSISTEMA}}', EC.BODY.replace(tag, 'IAM Intelligence™ · CCB 2026'))
+gob = GOB.body('⭕ Toda decisión sobre registros públicos, datos de empresarios o comunicación institucional la firma una persona. Los agentes trabajan con fuentes oficiales de la CCB y protegen los datos personales.')
+main = main.replace('{{GOBERNANZA}}', '<section class="slide reveal">\n  <div class="bar"><h2>Plan de gobernanza de la IA: primero adopción, después gobernanza</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · CCB 2026</span></div>\n' + gob + '\n  <span class="pageno"></span>\n</section>')
+n = main.count('<section class="slide')
+head = re.sub(r'<b id="count">1 / \d+</b>', '<b id="count">1 / %d</b>' % n, head)
+# Script: piezas genéricas del deck Coquecol + mapa de calor + tablero en vivo + pruebas en vivo
+s = script_coq
+s = re.sub(r"  var P=\[.*?\];\n", '', s, count=1)
+s = re.sub(r"  var FR=\[.*?\];\n", '', s, count=1)
+a = s.index("  var W=[['14 dic'"); b = s.index("  function fmt(n)"); s = s[:a] + s[b:]   # sin cronograma
+data = open(os.path.join(here, 'data-ccb.js'), encoding='utf-8').read()
+s = s.replace("  var LBL=['','Bajo','Medio','Alto','Muy alto'], k=0;", data + "  var LBL=['','Bajo','Medio','Alto','Muy alto'], k=0;", 1)
+s = s.replace("r[2]==='Mentoría'?'v2':'v1'", "r[2]==='Mentoría'?'v2':r[2]==='Fase 2'?'v1':'v0'")
+live = open(os.path.join(prop, 'drummond', 'poc-live.js'), encoding='utf-8').read()
+live = live.replace("chip('.matt','📎 '+a,'att')", "chip('.matt','Adjunto · '+a,'att')")
+live = re.sub(r"  var KPI=\[.*?\];\n", "  var KPI=[];\n", live, count=1)
+a = s.index("  /* Pruebas de concepto: pestañas */"); b = s.index("  /* Tablero tipo bolsa */")
+s = s[:a] + live + '\n' + s[b:]
+a = s.index("  /* Macroprocesos */"); b = s.index("  (function(){\n    var FIJO"); c = s.index("  var slides=[].slice.call")
+s = s[:a] + s[c:]   # sin macroprocesos ni simulador
+s = s.replace("Recorrido automático por las 7 pruebas", "Recorrido automático por las 3 pruebas")
+k = s.rindex('</script>'); s = s[:k] + TB.JS + EC.JS + s[k:]
+out = head + '<main class="deck">\n' + main + '\n</main>\n' + s
+g = 'data:image/png;base64,' + base64.b64encode(open(os.path.join(root, 'marca', 'iam-globito.png'), 'rb').read()).decode()
+out = out.replace('{{GLOBITO}}', g)
+assert '{{' not in out, 'marcador sin reemplazar'
+out = out.replace('⭕ ', '').replace('⭕️', '').replace('⭕', '').replace('⚠', '⚠\ufe0e')
+assert '📎' not in out
+open(os.path.join(here, 'iam-intelligence-ccb.html'), 'w', encoding='utf-8').write(out)
+print('ok', n, 'diapositivas', len(out))
