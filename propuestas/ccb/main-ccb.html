@@ -36,12 +36,16 @@
     <div class="scale" role="table" aria-label="Cifras de la CCB, qué implican y dónde entra la IA">
       <div class="sh" role="row"><span role="columnheader">La cifra</span><span role="columnheader">Qué le exige a la Cámara</span><span role="columnheader">Dónde entra la IA</span></div>
       <div class="sr" role="row"><b role="cell" data-count="496686">496.686</b><p role="cell"><strong>empresas activas.</strong> Micro, pyme, establecimiento, emprendedor: cada una necesita un mensaje distinto. A mano, se termina enviando el mismo a todas.</p><span role="cell" class="poc">Prueba 1 · Agente de campañas</span></div>
-      <div class="sr" role="row"><b role="cell" data-count="470560">470.560</b><p role="cell"><strong>renovaciones, casi todas entre enero y marzo.</strong> En tres meses se concentran la campaña, las preguntas repetidas y los casos de pago que se traban.</p><span role="cell" class="poc">Pruebas 1 y 3 · Campañas y orientación</span></div>
-      <div class="sr" role="row"><b role="cell">≈<span data-count="7400">7.400</span></b><p role="cell"><strong>empresas nuevas al mes</strong> (81.372 en 11 meses de 2025). Cada una llega sin saber qué le ofrece la Cámara y necesita una ruta.</p><span role="cell" class="poc">Prueba 3 · Orientación al empresario</span></div>
+      <div class="sr" role="row"><b role="cell" data-count="470560">470.560</b><p role="cell"><strong>renovaciones, casi todas entre enero y marzo.</strong> En tres meses se concentran la campaña, las preguntas repetidas y los casos de pago que se traban.</p><span role="cell" class="poc">Pruebas 1, 3 y 4 · Campañas, orientación y registro</span></div>
+      <div class="sr" role="row"><b role="cell">≈<span data-count="7400">7.400</span></b><p role="cell"><strong>empresas nuevas al mes</strong> (81.372 en 11 meses de 2025). Cada una llega sin saber qué le ofrece la Cámara y necesita una ruta.</p><span role="cell" class="poc">Pruebas 3 y 4 · Orientación y registro</span></div>
       <div class="sr" role="row"><b role="cell" data-count="230000">230.000</b><p role="cell"><strong>empresarios a impactar en 2026.</strong> Es la meta, y se cumple con alcance personalizado y con voceros que hablen por la Cámara.</p><span role="cell" class="poc">Pruebas 1 y 2 · Campañas y embajadores</span></div>
       <div class="sr" role="row"><b role="cell">+<span data-count="3500">3.500</span></b><p role="cell"><strong>asistentes al Tech Day 2026.</strong> La CCB ya es referente en IA para los empresarios: lo que se dice de ella en redes pesa y hay que leerlo a tiempo.</p><span role="cell" class="poc">Prueba 2 · Escucha social</span></div>
     </div>
-    <p class="alert">La pregunta para hoy no es si la IA sirve. Es cuántas horas de estos procesos le puede devolver a Marketing y a Servicio, y eso es lo que mide el IAE™.</p>
+    <div class="ebit">
+      <div><small>1 · Horas devueltas</small><b>Cuántas</b><span>horas por semana le devuelve cada agente a Marketing y a Servicio</span></div>
+      <div><small>2 · Horas reinvertidas</small><b>En qué</b><span>más empresarios atendidos, más afiliados, renovaciones a tiempo, menos tercerización</span></div>
+      <div class="k"><small>3 · Resultado</small><b>Dónde se ve</b><span>en el resultado operacional (EBIT) de la Cámara. Si no llega ahí, no hicimos nada</span></div>
+    </div>
     <p class="src">Fuentes: CCB, balance de gestión 2025 (496.686 empresas activas; 81.372 creadas del 1 de enero al 30 de noviembre de 2025; ≈7.400 al mes = 81.372 ÷ 11, cálculo IAM™); CCB, cierre de renovación 2026 (470.560 a corte de marzo; plazo legal hasta el 31 de marzo); CCB, meta 2026 (230.000 empresarios); CCB y Forbes Colombia, CCB Tech Day del 23 de julio de 2026 (más de 3.500 asistentes). Cifras públicas de prensa; se validan con el equipo de la CCB.</p>
   </div>
   <span class="pageno"></span>
@@ -144,6 +148,64 @@
     <p class="src">Simulación construida por IAM™ con datos de ejemplo: empresas, personas, cifras y mensajes son ficticios. Los tiempos de antes y después reales salen de la línea base con cada líder. Tecla P: pausa y sigue.</p>
   </div>
   <span class="pageno"></span>
+</section>
+
+<section class="slide reveal" id="traza">
+  <div class="bar"><h2>Prueba 4 · Lo que más pesa en una cámara: la confianza en el registro</h2><span class="tag"><img src="{{GLOBITO}}" alt="">Simulación con datos de ejemplo</span></div>
+  <div class="body">
+    <p class="callout">Un certificado de la Cámara vale porque <b>todo el país confía en el registro</b>. El riesgo más caro es que alguien cambie el representante legal de una empresa sin que su dueño lo sepa. El agente no inscribe ni decide: <b>cruza la historia, junta la evidencia y deja huella de cada paso</b> para que el abogado decida con todo a la vista.</p>
+    <div class="trz">
+      <div class="trzmap">
+        <div class="trzctl"><span id="trzlbl">Trámite de ejemplo · cambio de representante legal</span><button type="button" id="trzbtn">Repetir</button></div>
+        <svg viewBox="0 0 720 360" role="img" aria-label="Recorrido del trámite en seis pasos: radicación, identidad, cruce con la historia, alerta, aviso al titular y decisión del abogado">
+          <path id="trzbase" d="M80 70 H640 V290 H80" fill="none" stroke="#E4E4E7" stroke-width="6" stroke-linejoin="round"/>
+          <path id="trzline" d="M80 70 H640 V290 H80" fill="none" stroke="#C00000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+          <g id="trznodes"></g>
+          <circle id="trztok" r="11" fill="#C00000" stroke="#fff" stroke-width="4" cx="80" cy="70"/>
+        </svg>
+      </div>
+      <div class="trzlog"><h3>Bitácora de trazabilidad <small>cada paso deja una huella enlazada a la anterior</small></h3><ol id="trzol" aria-live="polite"></ol></div>
+    </div>
+    <div class="trzout"><div><b>Cada paso con evidencia</b><span>quién, qué, cuándo y con qué soporte</span></div><div><b>El titular avisado antes</b><span>no después de que el cambio ya está inscrito</span></div><div><b>La persona decide</b><span>el agente prepara, el abogado firma</span></div></div>
+    <p class="src">El SIPREF (Sistema Preventivo de Fraudes) es real: lo regula la Superintendencia de Industria y Comercio en el Título VIII de su Circular Única y la CCB lo aplica con validación de identidad y alertas al titular. El recorrido, la empresa, las fechas y las huellas de esta diapositiva son simulados. El agente trabaja sobre los controles que la Cámara ya tiene, no los reemplaza.</p>
+  </div>
+  <span class="pageno"></span>
+<script>
+(function(){
+  var sec=document.getElementById('traza'); if(!sec) return;
+  var N=[[80,70,'Radica'],[360,70,'Identidad'],[640,70,'Cruza historia'],[640,290,'Alerta'],[360,290,'Avisa al titular'],[80,290,'Abogado decide']];
+  var L=[
+   ['10:02:14','Radicación en línea','Acta de Comercializadora Ejemplo S.A.S.: nuevo representante legal y nueva dirección.',''],
+   ['10:02:31','Identidad del radicador','Validación SIPREF completa. Soporte guardado en el expediente.',''],
+   ['10:02:58','Cruce con la historia','Firma distinta a las 4 actas anteriores, dirección repetida en otra empresa alertada, último cambio hace 9 días.',''],
+   ['10:03:05','Alerta: 3 señales de riesgo','El trámite queda marcado para revisión antes de inscribir.','r'],
+   ['10:03:09','Aviso al titular','Correo y mensaje de texto al representante actual con el cambio pedido.',''],
+   ['10:03:12','Abogado registrador','Recibe la ficha con la evidencia. Decide una persona y firma.','h']];
+  var ns='http://www.w3.org/2000/svg', g=document.getElementById('trznodes'), line=document.getElementById('trzline'), tok=document.getElementById('trztok'), ol=document.getElementById('trzol'), btn=document.getElementById('trzbtn');
+  var len=line.getTotalLength(), seg=len/5, nodes=[];
+  N.forEach(function(n,i){var c=document.createElementNS(ns,'g');c.setAttribute('class','tn');
+    c.innerHTML='<circle cx="'+n[0]+'" cy="'+n[1]+'" r="27"/><text class="tnum" x="'+n[0]+'" y="'+(n[1]+7)+'">'+(i+1)+'</text><text class="tlab" x="'+n[0]+'" y="'+(n[1]+(n[1]<150?-40:52))+'">'+n[2]+'</text>';
+    g.appendChild(c);nodes.push(c);});
+  function h(i){var x=2166136261^(i*97);for(var k=0;k<12;k++){x^=(i+1)*(k+7);x=(x*16777619)>>>0;}return x.toString(16).slice(0,4)+'·'+(x>>>7).toString(16).slice(-4);}
+  function row(i){var r=L[i],li=document.createElement('li');li.className=r[3];
+    li.innerHTML='<div class="tm"><time>'+r[0]+'</time><code title="Huella del paso, enlazada con la anterior">'+h(i).slice(0,4)+'</code></div><div><b>'+r[1]+'</b><p>'+r[2]+'</p></div>';ol.appendChild(li);}
+  function at(d){var p=line.getPointAtLength(Math.min(d,len));tok.setAttribute('cx',p.x);tok.setAttribute('cy',p.y);line.style.strokeDashoffset=len-d;}
+  line.style.strokeDasharray=len;
+  var red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, raf=0, t0=0, done=-1, STEP=2300, MOVE=1100;
+  function mark(i){nodes[i].classList.add(i==3?'alert':i==5?'human':'ok');row(i);if(i==3)tok.classList.add('red');if(i==5){tok.classList.remove('red');tok.style.opacity=0;}}
+  function reset(){cancelAnimationFrame(raf);tok.style.opacity=1;ol.innerHTML='';done=-1;tok.classList.remove('red');nodes.forEach(function(n){n.setAttribute('class','tn')});at(0);}
+  function frame(now){var e=now-t0, i=Math.floor(e/STEP), f=e-i*STEP;
+    if(i>done&&i<6){for(var k=done+1;k<=i;k++)mark(k);done=i;}
+    if(i>=5){at(len);return;}
+    at(i*seg+seg*Math.max(0,(f-(STEP-MOVE))/MOVE));
+    raf=requestAnimationFrame(frame);}
+  function run(){reset(); if(red){for(var k=0;k<6;k++)mark(k);at(len);return;} t0=performance.now(); raf=requestAnimationFrame(frame);}
+  btn.addEventListener('click',run);
+  var started=false;
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!started){started=true;run();}})},{threshold:.35}).observe(sec);} else run();
+  for(var k=0;k<6;k++)mark(k); at(len);
+})();
+</script>
 </section>
 
 <section class="slide dark reveal" id="bolsa">

@@ -30,6 +30,42 @@ EXTRA = '''
 #escala.on .sr:nth-child(3){animation-delay:.12s}#escala.on .sr:nth-child(4){animation-delay:.24s}#escala.on .sr:nth-child(5){animation-delay:.36s}#escala.on .sr:nth-child(6){animation-delay:.48s}
 @media (max-width:760px){.scale .sh{display:none}.scale .sr{grid-template-columns:minmax(0,1fr);gap:6px}}
 @media (prefers-reduced-motion:reduce){#escala.on .sr{animation:none}}
+.trz{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px;align-items:start}
+.trzmap{background:#F7F7F8;border:1px solid var(--line);padding:12px 14px}
+.trzctl{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:15px;font-weight:700;color:var(--ink)}
+.trzctl button{font:700 14px var(--body);background:var(--ink);color:#fff;border:0;padding:7px 14px;cursor:pointer}
+.trzmap svg{width:100%;height:auto;display:block}
+.trzmap .tn circle{fill:#fff;stroke:#A1A1AA;stroke-width:4;transition:fill .4s,stroke .4s}
+.trzmap .tn .tnum{font:700 22px Arial,'Arimo',sans-serif;text-anchor:middle;fill:#6B6B6B}
+.trzmap .tn .tlab{font:700 17px Arial,'Arimo',sans-serif;text-anchor:middle;fill:#0A0A0A}
+.trzmap .tn.ok circle{fill:#0A0A0A;stroke:#0A0A0A}.trzmap .tn.ok .tnum,.trzmap .tn.human .tnum,.trzmap .tn.alert .tnum{fill:#fff}
+.trzmap .tn.alert circle{fill:#C00000;stroke:#C00000;animation:trzp 1.1s ease-out 3}
+.trzmap .tn.alert .tlab{fill:#C00000}
+.trzmap .tn.human circle{fill:#C00000;stroke:#0A0A0A;stroke-width:6}
+@keyframes trzp{0%{stroke-width:4;stroke-opacity:1}100%{stroke-width:30;stroke-opacity:0}}
+#trztok{transition:fill .3s,opacity .4s;filter:drop-shadow(0 0 6px rgba(192,0,0,.55))}#trztok.red{fill:#FF3B3B}
+.trzlog h3{font:700 18px var(--display);margin:0 0 8px;color:var(--ink)}
+.trzlog ol{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.trzlog li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:10px;border-left:4px solid #0A0A0A;background:#fff;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px 10px;animation:pocin .45s cubic-bezier(.2,.7,.2,1) both}
+.trzlog li.r{border-left-color:#C00000;background:#FDECEC}.trzlog li.h{border-left-color:#C00000}
+.trzlog time{font:700 14px var(--display);color:#6B6B6B;padding-top:2px}
+.trzlog b{font:700 16px var(--display);color:var(--ink)}.trzlog li.r b{color:#C00000}
+.trzlog p{font-size:15px;line-height:1.3;margin:2px 0;color:var(--fg2)}
+.trzlog .tm{display:grid;gap:2px}.trzlog code{font:14px ui-monospace,Consolas,monospace;color:#C00000;background:#F7F7F8;padding:0 4px;justify-self:start}
+.trzlog h3 small{display:block;font:400 14px var(--body);color:#6B6B6B;margin-top:2px}
+.trzout{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.trzout div{border-top:4px solid #C00000;background:#F7F7F8;padding:10px 14px}.trzout b{display:block;font:700 18px var(--display);color:var(--ink)}.trzout span{font-size:15px;color:var(--fg2)}
+@media (max-width:900px){.trz,.trzout{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.trzmap .tn.alert circle,.trzlog li{animation:none}}
+.ebit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:12px}
+.ebit div{position:relative;background:#F7F7F8;border-top:4px solid #0A0A0A;padding:8px 14px}
+.ebit div:not(:last-child)::after{content:'';position:absolute;right:-20px;top:50%;border:8px solid transparent;border-left:12px solid #C00000;transform:translateY(-50%)}
+.ebit div.k{background:#0A0A0A;border-top-color:#C00000}.ebit div.k b,.ebit div.k span{color:#fff}.ebit div.k small{color:#FF8A8A}
+.ebit small{display:block;font:700 14px var(--display);letter-spacing:.05em;color:#C00000;text-transform:uppercase}
+.ebit b{display:block;font:700 20px var(--display);color:var(--ink)}.ebit span{font-size:16px;line-height:1.3;color:var(--fg2)}
+#escala.on .ebit div{animation:pocin .6s cubic-bezier(.2,.7,.2,1) both}#escala.on .ebit div:nth-child(2){animation-delay:.6s}#escala.on .ebit div:nth-child(3){animation-delay:1.2s}
+@media (max-width:760px){.ebit{grid-template-columns:minmax(0,1fr)}.ebit div::after{display:none}}
+@media (prefers-reduced-motion:reduce){#escala.on .ebit div{animation:none}}
 .ccbname{font:700 20px/1.1 var(--display);color:#fff;letter-spacing:.2px}
 .strip.s5{grid-template-columns:repeat(5,minmax(0,1fr))}
 .strip.s5 b{font-size:clamp(26px,3vw,38px)}
