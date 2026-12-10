@@ -32,7 +32,8 @@ Estado: Dropbox y Google Drive activos con la misma estructura (Drive reorganiza
 - Comfacesar: `3-Clientes/1.Cerradas/2. IAM Social/2026/Comfacesar/Seguimiento Proyecto IAM™/` (Intelligence por área y `Sesion N`; Ambassadors).
 - Novasoft: `3-Clientes/1.Cerradas/2. IAM Social/2026/Novasot/`.
 - Grupo Abstract: todo en `3-Clientes/1.Cerradas/2. IAM Social/2023/13. Grupo Abstract/`.
-- Prospectos nuevos: `3-Clientes/3. Pipeline/<Cliente>`.
+- Clientes en negociación: `3-Clientes/2.Forecast/<Cliente>` (Alcaldía de Valledupar, Coquecol, Grupo Recordar, Cámara de Comercio Barranquilla). Prospectos más tempranos: `3-Clientes/3. Pipeline/<Cliente>`.
+- Facturas del laboratorio de Francesco (Laboratorio Nancy Florez): `0-Contabilidad/0. Facturas/03. Salud y Seguros`. Facturas a nombre de Irina Fernández (vendedora de Sandra en Valledupar): `0-Contabilidad/0. Facturas/16. Facturas Varias`.
 - Sibruno (herramienta de prospección): `1-IAM™/Herramientas/Sibruno`.
 
 ## Reglas
