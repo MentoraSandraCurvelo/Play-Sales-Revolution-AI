@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1584px;height:396px;overflow:hidden;background:#0A0A0A}
+.b{position:relative;width:1584px;height:396px;background:radial-gradient(ellipse 60% 120% at 78% 50%,#3a0606 0%,#1a0505 45%,#0A0A0A 80%);overflow:hidden}
+.ph{position:absolute;right:0;top:0;height:396px;width:560px;background:url(foto.jpg) no-repeat;background-size:560px auto;background-position:0 -92px;
+ -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%,#000 100%);mask-image:linear-gradient(90deg,transparent 0,#000 22%,#000 100%)}
+.dot{position:absolute;border-radius:50%;background:#fff}
+.txt{position:absolute;left:450px;top:46px;width:640px;color:#fff}
+.k{font:700 15px Arial,'Arimo',sans-serif;letter-spacing:.32em;color:#FF5A5A;text-transform:uppercase}
+h1{font:700 62px/1.02 Arial,'Arimo',sans-serif;margin-top:12px;letter-spacing:-.5px}
+h1 span{color:#E01010}
+.line{width:90px;height:5px;background:#C00000;margin:20px 0 18px}
+p{font:400 23px/1.3 Calibri,'Carlito',Arial,sans-serif;color:#E8E8E8;margin-left:40px}
+p b{color:#fff}.ia{color:#fff;background:#C00000;padding:0 7px;border-radius:4px;font-weight:700}
+.br{display:flex;align-items:center;gap:12px;color:#fff}
+.br .hatw{position:relative;display:inline-block}.br .hatw img{height:62px;display:block}.br .hat{position:absolute;width:66px;left:-8px;top:-34px;transform:rotate(-14deg);filter:drop-shadow(0 2px 3px rgba(0,0,0,.5))}
+.br .wm{font:700 54px Arial,'Arimo',sans-serif;color:#E01010}.br .wm sup{font-size:22px;color:#fff}
+.br .t{font:400 19px Calibri,'Carlito',sans-serif;color:#CFCFCF;border-left:1px solid #555;padding-left:12px}
+</style></head><body><div class="b">
+<div class="ph"></div>
+<div class="txt">
+<div class="br"><span class="hatw"><svg class="hat" viewBox="0 0 120 100" aria-hidden="true"><path d="M18 70 C30 30 60 8 96 20 C104 24 108 40 104 56 C96 44 84 40 74 44 L96 70 Z" fill="#E01010"/><path d="M96 20 C104 24 108 40 104 56" fill="none" stroke="#8B0000" stroke-width="3"/><g fill="#fff"><circle cx="104" cy="60" r="11"/><circle cx="16" cy="76" r="11"/><circle cx="32" cy="72" r="12"/><circle cx="50" cy="74" r="12"/><circle cx="68" cy="73" r="12"/><circle cx="86" cy="75" r="11"/><circle cx="100" cy="78" r="9"/><rect x="16" y="72" width="86" height="14" rx="7"/></g></svg><img src="g.png" alt=""></span><span class="wm">IAM<sup>™</sup></span><span class="t">Influence, AI &amp; Monetization</span></div>
+<h1 style="margin-top:14px">Feliz Navidad<br><span>y próspero 2027</span></h1>
+<div class="line"></div>
+<p>Gracias por un año de <b>marcas que inspiran</b>, <b>equipos que venden</b> y <b>una <span class="ia">IA</span> que trabaja</b> con las áreas.</p>
+</div>
+</div>
+<script>
+var b=document.querySelector('.b'),s=5;function r(){s=(s*9301+49297)%233280;return s/233280}
+for(var i=0;i<70;i++){var d=document.createElement('i');d.className='dot';var z=1+r()*3;d.style.cssText='width:'+z+'px;height:'+z+'px;left:'+(r()*1584)+'px;top:'+(r()*396)+'px;opacity:'+(.15+r()*.55)+';box-shadow:0 0 '+(z*3)+'px rgba(255,200,160,.8)';b.insertBefore(d,b.firstChild.nextSibling)}
+</script></body></html>
