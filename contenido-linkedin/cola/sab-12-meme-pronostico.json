@@ -1,0 +1,23 @@
+{
+  "id": "sab-12-meme-pronostico",
+  "estado": "publicado",
+  "aprobado_por": "Sandra",
+  "aprobado_el": "2026-12-12",
+  "programado_bogota": "ya",
+  "imagen": "contenido-linkedin/imagenes/meme-pronostico.jpg",
+  "alt": "Meme de un CEO y un jefe de ventas: el jefe dice que tiene diez negocios al 90%, sin hablar con quien firma ni fecha de decisión.",
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "Diez negocios al 90%.\nNinguno con fecha.\nNinguno con quien firma.\n\nEso no es un pronóstico, es un acto de fe.\n\nUn negocio está al 90% cuando hay decisor, fecha y presupuesto. Lo demás es ilusión con formato de Excel.\n\n⭕ ¿Cuántos de tus negocios \"al 90%\" pasan esta prueba?\n\n{hashtag|\\#|Ventas} {hashtag|\\#|ForecastDeVentas} {hashtag|\\#|IAM} {hashtag|\\#|IAMCommercial} {hashtag|\\#|IAMSocial}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
+  },
+  "urn": "urn:li:share:7537493443867103232",
+  "publicado_utc": "2026-12-12T12:27:57+00:00"
+}
