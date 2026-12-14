@@ -91,7 +91,7 @@ SC.append((5.5,montage([X(30),X(45),X(17),X(19),X(16),X(46),X(48),R('equipo-inte
 @scene(3.0)
 def s9(u,t,d): return kb(R('sandra-auditorio-caja-2026-08-12.jpg'),u),GR_CARD,[('meta03',1),('ch3',fade(t,d,0.35))]
 @scene(2.4)
-def s10(u,t,d): return clipf('clip_stage',int(t*FPS),(W,H)),GR_LIGHT,[('meta03',1),('w_Agentes',1)]
+def s10(u,t,d): return clipf('clip_stage',int(t*FPS),(W,H)),GR_LIGHT,[('meta03',1),('w_Agentes IA',1)]
 @scene(1.6)
 def s11(u,t,d): return clipf('clip_room',int(t*FPS),(W,H)),GR_LIGHT,[('meta03',1),('w_Procesos',1)]
 SC.append((5.0,montage([X(2),X(15),X(50),X(51),X(22),R('sandra-conferencia-caja-2026-08-12.jpg'),X(16),X(48),X(6),X(23)],['Talleres','Salas de juntas','Diplomados'],'meta03',0.5)))

@@ -35,6 +35,6 @@ const O={
  st:'<div class="big st">Inteligencia<br>Artificial<br><em>Empresarial.</em></div>',
  logo:'<div class="big"><div class="logo">SANDRA CURVEL<b>⭕</b></div><div class="sub">IAM™ · NOS VEMOS EN 2027</div></div>',
 };
-for(const w of ['Tarimas','Paneles','Auditorios','Talleres','Equipos','Salas de juntas','Conferencias','Diplomados','Mentorías','Colaboradores','Procesos','Agentes'])O['w_'+w]=`<div class="word">${w}<i>.</i></div>`;
-window.KEYS=Object.keys(O);const k=decodeURIComponent(location.hash.slice(1));if(O[k])document.getElementById('r').innerHTML=O[k];
+for(const w of ['Tarimas','Paneles','Auditorios','Talleres','Equipos','Salas de juntas','Conferencias','Diplomados','Mentorías','Colaboradores','Procesos','Agentes','Agentes IA'])O['w_'+w]=`<div class="word">${w}<i>.</i></div>`;
+O['w_Agentes IA']='<div class="word" style="font-size:210px;line-height:.88;letter-spacing:-7px">Agentes<br><span style="color:#d4141c">IA</span><i style="color:#fff">.</i></div>';window.KEYS=Object.keys(O);const k=decodeURIComponent(location.hash.slice(1));if(O[k])document.getElementById('r').innerHTML=O[k];
 </script></body></html>
