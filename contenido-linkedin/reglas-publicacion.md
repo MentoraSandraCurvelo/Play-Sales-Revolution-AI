@@ -381,3 +381,5 @@ Cada vez que en el 📌 ACUMULADO SANDRA quede algo por pegar en Chrome, se escr
 68. (8 dic 2026, Sandra, vía Brandia) A Sandra se le habla siempre de TÚ, nunca de "usted": en el chat, en notas y en mensajes entre agentes cuando se dirijan a ella.
 
 69. (10 dic 2026, Sandra) NUNCA decir "dile a Chrome que..." sin el prompt. Cada vez que algo le toque a Chrome, por pequeño que sea, va un bloque 🟢 PEGA EN CHROME con el prompt completo, listo para copiar, con los links directos y la instrucción de detenerse y avisar si algo falla. Refuerza la regla 64.
+
+70. (14 dic 2026, Sandra) MENSAJES SEGÚN EL CARGO. Si el contacto es director comercial, gerente comercial, VP de ventas o jefe de ventas, la conversación es de NÚMEROS DE VENTAS: pipeline, forecast, tasa de cierre, ciclo de venta, tiempo del vendedor frente al cliente. La IA se presenta como herramienta comercial (prospección, seguimiento, propuestas, CRM al día), no como tema de tecnología ni de productividad general. Las cifras que se usen son reales y verificadas (las de Sandra o preguntas sobre las del contacto); nunca inventadas.
