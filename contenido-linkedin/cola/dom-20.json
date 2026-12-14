@@ -1,8 +1,8 @@
 {
   "id": "dom-20",
-  "estado": "pendiente",
+  "estado": "aprobado",
   "aprobado_por": "Sandra",
-  "aprobado_el": "2026-12-10",
+  "aprobado_el": "2026-12-14 17:25",
   "programado_bogota": "2026-12-20 17:00",
   "primer_comentario": "Si tu respuesta fue \"prospectar\", te tengo una pregunta adicional: ¿ya revisaste cómo prospecta hoy tu equipo? La mayoría de las veces el proceso está roto, le meten IA y lo único que logran es amplificar el caos.",
   "payload": {
@@ -17,5 +17,5 @@
     "lifecycleState": "PUBLISHED",
     "isReshareDisabledByAuthor": false
   },
-  "nota": "Texto reemplazado el 14 dic a pedido de Sandra (darle la vuelta). Espera su sí."
+  "nota": "Texto reemplazado el 14 dic a pedido de Sandra (darle la vuelta). Espera su sí. | Aprobado por Sandra 2026-12-14 17:25"
 }

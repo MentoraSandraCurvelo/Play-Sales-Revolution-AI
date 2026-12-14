@@ -383,3 +383,9 @@ Cada vez que en el 📌 ACUMULADO SANDRA quede algo por pegar en Chrome, se escr
 69. (10 dic 2026, Sandra) NUNCA decir "dile a Chrome que..." sin el prompt. Cada vez que algo le toque a Chrome, por pequeño que sea, va un bloque 🟢 PEGA EN CHROME con el prompt completo, listo para copiar, con los links directos y la instrucción de detenerse y avisar si algo falla. Refuerza la regla 64.
 
 70. (14 dic 2026, Sandra) MENSAJES SEGÚN EL CARGO. Si el contacto es director comercial, gerente comercial, VP de ventas o jefe de ventas, la conversación es de NÚMEROS DE VENTAS: pipeline, forecast, tasa de cierre, ciclo de venta, tiempo del vendedor frente al cliente. La entrada es comercial y la solución es la CREACIÓN DE AGENTES de IA para el equipo de ventas (agente de prospección, de seguimiento, de propuestas, de CRM al día, de forecast): el problema se dice en números de ventas y la respuesta son agentes. No se presenta como tema de tecnología ni de productividad general, ni como IA generativa de chat. Las cifras que se usen son reales y verificadas (las de Sandra o preguntas sobre las del contacto); nunca inventadas.
+
+## Regla 71 (14 dic 2026): corrida de la tarde y clientes
+- La corrida de Chrome de las 3:05 p. m. publica sola hasta 5 comentarios de visibilidad (lunes a viernes), con las mismas reglas que la de las 7:35 a. m. Máximo 10 al día en total.
+- Clientes: máximo 1 comentario por semana a Comfacesar y 1 a Drummond, siempre con el sí de Sandra antes de publicar.
+- Bruno: Sandra le pidió pausar las invitaciones (98 pendientes en la semana del 7 al 13 dic).
+- El cambio en la rutina de las 3:05 p. m. necesita la aprobación de Sandra desde el MacBook Air (2). Prompt nuevo: contenido-linkedin/rutinas/rutina-305pm-v2.txt
