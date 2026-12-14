@@ -5,3 +5,4 @@
 - Música: Pixabay "Inspirational Music" (NastelBom), licencia comercial, marcada Content ID Registered. Si TikTok la reclama o la silencia, cambiar por un sonido de la biblioteca de TikTok.
 - Reglas: no nombrar Alcaldía de Valledupar ni MetLife; ningún dato de clientes; único emoji ⭕ (pedido de Demetri para esta pieza).
 - Texto: caption.txt, pendiente del sí de Sandra. Fecha propuesta: mar 15 dic, 6:30 p. m.
+- PUBLICADO por Sandra el lun 14 dic (no el mar 15). Medir 24 h: mar 15.
