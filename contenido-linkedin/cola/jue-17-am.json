@@ -1,12 +1,12 @@
 {
   "id": "jue-17-am",
-  "estado": "aprobado",
+  "estado": "pendiente",
   "aprobado_por": "Sandra",
   "aprobado_el": "2026-12-10",
   "programado_bogota": "2026-12-17 07:30",
   "imagen": "contenido-linkedin/fotos/CDS_3448-web.jpg",
   "alt": "Sandra Curvelo en tarima con traje rojo IAM™ hablando sobre embajadores de marca.",
-  "primer_comentario": "El error más común: darle a la gente el texto ya escrito. Se nota en 2 segundos y nadie lo cree.",
+  "primer_comentario": "Y algo que pocos dicen: no todo el mundo puede ser embajador de marca en LinkedIn. Aquí tiene que existir un manual de comportamiento para esta red, y debe ser aspiracional. Quien quiera ser embajador, sea quien sea su mentor, tiene que formarse en estrategia de embajadores de marca en LinkedIn, porque la voz no puede ser la misma que se usa en Instagram. Y esto es fuera egos: cuando hablas en LinkedIn no solo arrastras la marca de tu empresa, también arrastras tu propia marca profesional.",
   "payload": {
     "author": "urn:li:person:tsJbwdb3B2",
     "commentary": "La página de tu empresa en LinkedIn habla. Tus colaboradores conversan.\n\nY la gente le cree más a una persona que a un logo.\n\nPor eso en IAM™ Ambassadors no formamos voceros que repiten un guion. Formamos colaboradores que cuentan, con su propia voz, lo que hace su organización.\n\n⭕ No es pedirle a la gente que comparta el post de la empresa.\n⭕ Es darle método para contar su trabajo, lo que aprendió y lo que logró.\n⭕ Y es medirlo: cuántas conversaciones nuevas abrió cada embajador.\n\nUna marca que solo habla desde su página es un anuncio. Una marca con {hashtag|\\#|EmbajadoresDeMarca} es una conversación. {hashtag|\\#|MarcaEmpleadora}\n\n¿Cuántas personas de tu empresa hablan hoy en LinkedIn de lo que hacen?\n\nSi quieres convertir a tu equipo en la voz de tu marca, sígueme.\n\n{hashtag|\\#|IAM} {hashtag|\\#|IAMIntelligent} {hashtag|\\#|IAMInfluence} {hashtag|\\#|IAMCommercial} {hashtag|\\#|IAMSocial} {hashtag|\\#|IAMAmbassadors}",
@@ -18,5 +18,6 @@
     },
     "lifecycleState": "PUBLISHED",
     "isReshareDisabledByAuthor": false
-  }
+  },
+  "nota": "14 dic: primer comentario nuevo (manual y formación de embajadores), pendiente sí de Sandra."
 }

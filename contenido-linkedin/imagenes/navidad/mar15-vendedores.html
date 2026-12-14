@@ -1,0 +1,43 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:I;src:url(/usr/share/fonts/opentype/inter/Inter-Regular.otf)}
+@font-face{font-family:IB;src:url(/usr/share/fonts/opentype/inter/Inter-Bold.otf)}
+@font-face{font-family:IX;src:url(/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:#141414;color:#fff;font-family:I;overflow:hidden;position:relative}
+.bg{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,#7a0a0f 0%,#3a0507 45%,#141414 80%)}
+.lights{position:absolute;top:0;left:0;width:1080px;height:170px}
+.snow{position:absolute;inset:0}
+.wrap{position:absolute;left:90px;right:90px;top:230px}
+.tag{display:inline-block;background:#fff;color:#141414;font-family:IB;font-size:26px;letter-spacing:.12em;padding:12px 22px;border-radius:6px;text-transform:uppercase}
+.tag b{color:#d4141c}
+h1{font-family:IX;font-size:92px;line-height:1.02;letter-spacing:-.03em;margin-top:44px}
+h1 span{color:#d4141c;background:#fff;padding:0 14px;border-radius:8px;display:inline-block;margin-top:10px}
+.ooo{margin-top:56px;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.25);border-radius:18px;padding:30px 34px;display:flex;gap:24px;align-items:center}
+.dot{width:26px;height:26px;border-radius:50%;background:#d4141c;box-shadow:0 0 0 8px rgba(212,20,28,.25);flex:none}
+.ooo p{font-size:36px;line-height:1.3}
+.ooo p b{font-family:IB}
+.foot{position:absolute;left:90px;right:90px;bottom:80px;display:flex;justify-content:space-between;align-items:flex-end}
+.foot .q{font-family:IB;font-size:40px;line-height:1.2;max-width:640px}
+.foot .q i{font-style:normal;color:#d4141c;background:#fff;padding:0 8px;border-radius:6px}
+.brand{font-family:IB;font-size:28px;letter-spacing:.08em;text-align:right}
+.brand small{display:block;font-family:I;font-size:22px;opacity:.7;letter-spacing:.02em;margin-top:6px}
+</style></head><body>
+<div class="bg"></div>
+<svg class="snow" viewBox="0 0 1080 1350" id="sn"></svg>
+<svg class="lights" viewBox="0 0 1080 170" id="lt"></svg>
+<div class="wrap">
+  <div class="tag">⭕ <b>Diciembre</b> en LinkedIn</div>
+  <h1>Muchos vendedores desaparecen.<br><span>"En enero retomo."</span></h1>
+  <div class="ooo"><div class="dot"></div><p>Mientras tanto, <b>quienes deciden las compras de 2027</b> siguen leyendo, pensando y escogiendo con quién trabajar.</p></div>
+</div>
+<div class="foot"><div class="q">¿Tu equipo <i>baja la guardia</i> o acelera?</div><div class="brand">SANDRA CURVEL⭕<small>IAM™ · Social Selling</small></div></div>
+<script>
+const lt=document.getElementById('lt');let d='M0,40 ';for(let x=0;x<=1080;x+=90){d+=`Q${x+45},${110} ${x+90},40 `}
+lt.innerHTML=`<path d="${d}" stroke="#fff" stroke-opacity=".5" stroke-width="3" fill="none"/>`;
+for(let i=0;i<12;i++){const x=45+i*90,y=75+0;const c=i%2?'#ffffff':'#d4141c';
+lt.innerHTML+=`<circle cx="${x}" cy="${y+18}" r="26" fill="${c}" opacity=".25"/><rect x="${x-9}" y="${y-6}" width="18" height="10" rx="2" fill="#7a0a0f"/><ellipse cx="${x}" cy="${y+18}" rx="13" ry="19" fill="${c}"/>`}
+const sn=document.getElementById('sn');let s='';let r=7;function rnd(){r=(r*9301+49297)%233280;return r/233280}
+for(let i=0;i<90;i++){const x=rnd()*1080,y=180+rnd()*1170,z=1.5+rnd()*4;s+=`<circle cx="${x}" cy="${y}" r="${z}" fill="#fff" opacity="${.15+rnd()*.45}"/>`}
+for(let i=0;i<7;i++){const x=rnd()*1080,y=200+rnd()*1100,k=10+rnd()*14;s+=`<g stroke="#fff" stroke-opacity=".35" stroke-width="3" transform="translate(${x},${y})"><line x1="-${k}" y1="0" x2="${k}" y2="0"/><line x1="0" y1="-${k}" x2="0" y2="${k}"/><line x1="-${k*.7}" y1="-${k*.7}" x2="${k*.7}" y2="${k*.7}"/><line x1="-${k*.7}" y1="${k*.7}" x2="${k*.7}" y2="-${k*.7}"/></g>`}
+sn.innerHTML=s;
+</script></body></html>
