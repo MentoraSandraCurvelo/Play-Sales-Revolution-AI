@@ -9,11 +9,10 @@ def G(n): return '/tmp/claude-0/fotos-g/'+n+'.jpg'
 def R(n): return REPO+'/fotos/'+n
 WINE=Image.new('RGB',(W,H),(122,10,15))
 def grade(im):
-    g=ImageOps.grayscale(im); g=ImageEnhance.Contrast(g).enhance(1.15); g=ImageEnhance.Brightness(g.convert('RGB')).enhance(0.82)
-    duo=Image.composite(g,g,Image.new('L',g.size,255))
     from PIL import ImageChops
-    m=ImageChops.multiply(g,Image.new('RGB',g.size,(122,10,15)).point(lambda v:v) if False else Image.new('RGB',g.size,(190,120,122)))
-    return Image.blend(g,m,0.75)
+    g=ImageOps.grayscale(im); g=ImageEnhance.Contrast(g).enhance(1.15); g=ImageEnhance.Brightness(g.convert('RGB')).enhance(0.8)
+    m=ImageChops.multiply(g,Image.new('RGB',g.size,(122,10,15)))
+    return Image.blend(g,m,0.55)
 def grad(start,maxa):
     m=Image.new('L',(1,H));
     for y in range(H):
