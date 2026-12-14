@@ -15,6 +15,39 @@ bd = open(os.path.join(prop, 'drummond', 'build_drummond.py'), encoding='utf-8')
 LIVECSS = bd.split("LIVECSS = '''", 1)[1].split("'''", 1)[0]
 LIVECSS = re.sub(r'(^|\n)\.c2', r'\1.cards2 .c2', LIVECSS)
 EXTRA = '''
+/* Inversión y valor, versión gerencial */
+.iv{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:20px;padding:10px 28px 0;align-items:stretch}
+.iv-price{display:flex;flex-direction:column;justify-content:center;gap:6px;border-top:6px solid var(--red);background:#141414;padding:24px 26px}
+.iv-price .lab,.vx-c .lab{font:700 14px var(--display);letter-spacing:3px;color:#FF5A5A}
+.iv-price .v{font:700 clamp(46px,6vw,78px)/1 var(--display);color:#fff}
+.iv-price .iva{font:700 22px var(--body);color:#CFCFCF}
+.iv-inc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.iv-inc span{display:flex;flex-direction:column;justify-content:center;gap:4px;background:#141414;border:1px solid #2E2E2E;padding:14px 16px;font-size:17px;color:#E4E4E7}
+.iv-inc b{font:700 30px/1 var(--display);color:#fff}
+#inversion.on .iv-inc span{animation:pocin .5s cubic-bezier(.2,.7,.2,1) both}
+#inversion.on .iv-inc span:nth-child(2){animation-delay:.08s}#inversion.on .iv-inc span:nth-child(3){animation-delay:.16s}#inversion.on .iv-inc span:nth-child(4){animation-delay:.24s}#inversion.on .iv-inc span:nth-child(5){animation-delay:.32s}#inversion.on .iv-inc span:nth-child(6){animation-delay:.4s}
+.iv-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:18px 28px 0;background:var(--red)}
+.iv-3 div{padding:16px 20px;border-right:1px solid rgba(255,255,255,.3);display:flex;flex-direction:column;gap:4px}
+.iv-3 div:last-child{border-right:0}
+.iv-3 b{font:700 clamp(28px,3vw,40px)/1 var(--display);color:#fff}
+.iv-3 span{font-size:17px;color:#FFE4E4}
+.vx{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr) 40px minmax(0,.8fr);align-items:stretch;margin-bottom:18px}
+.vx-op{display:grid;place-items:center;font:700 36px var(--display);color:var(--red)}
+.vx-c{background:#F7F7F8;border:1px solid #E4E4E7;border-top:6px solid #0A0A0A;padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.vx-c.var{border-top-color:var(--red)}
+.vx-c.tot{background:#0A0A0A;border-color:#0A0A0A;border-top-color:var(--red);color:#fff;justify-content:center}
+.vx-c .lab{color:var(--red)}
+.vx-c b{font:700 clamp(24px,2.6vw,34px)/1.1 var(--display);margin-bottom:4px}
+.vx-c.tot b{color:#fff;font-size:clamp(28px,3vw,40px)}
+.vx-c p{font-size:18px;color:#3F3F46;margin:0}
+.vx-c.tot p{color:#D4D4D8}
+.vx-rule{margin-top:16px;font:700 19px var(--body);color:#8B0000;background:#FCE8E8;border-left:6px solid var(--red);padding:12px 16px}
+@media (max-width:820px){
+  .iv,.iv-3{grid-template-columns:1fr}.iv-3 div{border-right:0;border-bottom:1px solid rgba(255,255,255,.3)}
+  .iv-inc{grid-template-columns:1fr 1fr}
+  .vx{grid-template-columns:1fr}.vx-op{padding:4px 0}
+}
+
 .ccbname{font:700 20px/1.1 var(--display);color:#fff;letter-spacing:.2px}
 .cover h1.ttl{display:flex;flex-direction:column;gap:4px;font-size:inherit;line-height:1}
 .ttl .k{font:700 15px/1 var(--display);letter-spacing:5px;text-transform:uppercase;color:#FF4D4D;margin-bottom:10px}
