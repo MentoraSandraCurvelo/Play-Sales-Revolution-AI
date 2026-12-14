@@ -16,6 +16,12 @@ LIVECSS = bd.split("LIVECSS = '''", 1)[1].split("'''", 1)[0]
 LIVECSS = re.sub(r'(^|\n)\.c2', r'\1.cards2 .c2', LIVECSS)
 EXTRA = '''
 .ccbname{font:700 20px/1.1 var(--display);color:#fff;letter-spacing:.2px}
+.cover h1.ttl{display:flex;flex-direction:column;gap:4px;font-size:inherit;line-height:1}
+.ttl .k{font:700 15px/1 var(--display);letter-spacing:5px;text-transform:uppercase;color:#FF4D4D;margin-bottom:10px}
+.ttl .big{font:700 clamp(32px,4.3vw,56px)/1.04 var(--display);color:#fff;letter-spacing:-.5px}
+.ttl .red{font:700 clamp(28px,3.6vw,46px)/1.08 var(--display);color:#E01B1B}
+td.n .pc{display:inline-block;font:italic 400 14px/1.2 var(--body);color:#71717A;letter-spacing:0;white-space:nowrap}
+.ttl .sub{font:400 clamp(20px,2vw,26px)/1.3 var(--body);color:#C9C9CF;margin-top:8px}
 .strip.s5{grid-template-columns:repeat(5,minmax(0,1fr))}
 .strip.s5 b{font-size:clamp(26px,3vw,38px)}
 .strip b span{font:inherit;color:inherit}

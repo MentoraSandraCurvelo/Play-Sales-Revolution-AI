@@ -24,7 +24,7 @@
     ['Diagnóstico y línea base','1 sesión por persona · ≈30',[[3,'15 ses.'],[3,'15 ses.'],0,0,0,0,0,0,0,'g']],
     ['Mapeo del flujo del brief','Editorial, diseño, relacional, digital, prensa',[[2,'Levantamiento'],[3,'Flujo y aprobaciones'],[2,'Mapa de calor validado'],0,0,0,0,0,0,0]],
     ['Sesión grupal por equipo','4 sesiones',[0,[2,'Diseño · Relacional'],[2,'Digital · Prensa'],0,0,0,0,0,0,0]],
-    ['Mentoría individual','Ilimitada · ≈180 estimadas',[0,0,[3,'20 ses.'],[4,'30 ses.'],[4,'30 ses.'],[4,'30 ses.'],[4,'30 ses.'],[3,'25 ses.'],[2,'15 ses.'],'g']],
+    ['Mentoría individual','Ilimitada en los 2 meses · ≈180 est.',[0,0,[3,'20 ses.'],[4,'30 ses.'],[4,'30 ses.'],[4,'30 ses.'],[4,'30 ses.'],[3,'25 ses.'],[2,'15 ses.'],'g']],
     ['Agentes en operación','Mínimo 5 · niveles N1 y N2',[0,0,[2,'Agente 1 Brief'],[3,'Agente 2 Piezas'],[3,'Agente 3 Relacional'],[3,'Agente 4 Parrilla'],[3,'Agente 5 Prensa'],[2,'Agentes nuevos'],[4,'5+ operando'],'g']],
     ['Gobernanza fase 1','Adopción y recuperación',[[2,'Política de uso'],[2,'Semáforo de datos'],[2,'Manual como regla'],0,[3,'Registro de agentes'],0,[3,'Acta de avance día 45'],0,[4,'Ruta fase 2'],0]],
     ['Sesiones con el sponsor','3 sesiones',[[4,'Arranque'],0,0,0,[2,'Seguimiento'],0,0,0,[4,'Cierre 12 mar'],0]],
