@@ -81,6 +81,7 @@ for old in ["var P=[['Logística", "var FIJO=24600000", "Coquecol"]:
 out = head + '<main class="deck">\n' + main + '\n</main>\n' + s
 g = 'data:image/png;base64,' + base64.b64encode(open(os.path.join(root, 'marca', 'iam-globito.png'), 'rb').read()).decode()
 out = out.replace('{{GLOBITO}}', g)
+out = out.replace('{{CCBC}}', 'data:image/png;base64,' + base64.b64encode(open(os.path.join(root, 'marca', 'clientes', 'ccb-logo-color-transparente.png'), 'rb').read()).decode())
 out = out.replace('{{CCBW}}', 'data:image/png;base64,' + base64.b64encode(open(os.path.join(root, 'marca', 'clientes', 'ccb-logo-blanco-transparente.png'), 'rb').read()).decode())
 assert '{{' not in out, 'marcador sin reemplazar'
 out = out.replace('⭕ ', '').replace('⭕️', '').replace('⭕', '').replace('⚠', '⚠︎')
