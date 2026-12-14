@@ -21,6 +21,8 @@ EXTRA = '''
 .ttl .big{font:700 clamp(32px,4.3vw,56px)/1.04 var(--display);color:#fff;letter-spacing:-.5px}
 .ttl .red{font:700 clamp(28px,3.6vw,46px)/1.08 var(--display);color:#E01B1B}
 td.n .pc{display:inline-block;font:italic 400 14px/1.2 var(--body);color:#71717A;letter-spacing:0;white-space:nowrap}
+.coqchip img.ccblogo{height:96px;width:auto}
+@media (max-width:820px){.coqchip img.ccblogo{height:64px}}
 .ttl .sub{font:400 clamp(20px,2vw,26px)/1.3 var(--body);color:#C9C9CF;margin-top:8px}
 .strip.s5{grid-template-columns:repeat(5,minmax(0,1fr))}
 .strip.s5 b{font-size:clamp(26px,3vw,38px)}
@@ -43,7 +45,7 @@ td.n .pc{display:inline-block;font:italic 400 14px/1.2 var(--body);color:#71717A
 @media (max-width:900px){.strip.s5{grid-template-columns:repeat(2,minmax(0,1fr))}.flow5{grid-template-columns:minmax(0,1fr);gap:10px}.flow5 div::after{display:none}}
 @media (prefers-reduced-motion:reduce){#entendimos.on .flow5 div,#entendimos.on .pingpong i::after{animation:none}}
 '''
-head = head.replace('</style>', GOB.CSS + LIVECSS + EXTRA + '</style>', 1)
+head = head.replace('</style>', GOB.CSS + LIVECSS + EXTRA + open(os.path.join(here, 'sala-agentes.css'), encoding='utf-8').read() + '</style>', 1)
 main = open(os.path.join(here, 'main-propuesta-ccb.html'), encoding='utf-8').read()
 gob = GOB.body('⭕ Ninguna pieza, envío o comunicado sale sin la aprobación de una persona del equipo. Los agentes usan solo el manual de marca, datos aprobados y bases con autorización de tratamiento de datos.')
 main = main.replace('{{GOBERNANZA}}', '<section class="slide reveal">\n  <div class="bar"><h2>Gobernanza de la IA · fase 1: adopción y recuperación</h2><span class="tag"><img src="{{GLOBITO}}" alt="">IAM Intelligence™ · CCB 2026</span></div>\n' + gob + '\n  <span class="pageno"></span>\n</section>')
@@ -63,9 +65,7 @@ s = s.replace("  P.forEach(function(r){\n", "  P.forEach(function(r){\n    if(r.
 s = s.replace("(r[2]==='Prueba de concepto'?'v4':r[2]==='Mentoría'?'v2':'v1')", "(/^Agente/.test(r[2])?'v4':r[2]==='Mentoría'?'v2':'v1')")
 s = s.replace("(i===2?'Receso':'')", "''")
 # Agentes en vivo
-live = open(os.path.join(prop, 'drummond', 'poc-live.js'), encoding='utf-8').read()
-live = live.replace("chip('.matt','📎 '+a,'att')", "chip('.matt','Adjunto · '+a,'att')")
-live = re.sub(r"  var KPI=\[.*?\];\n", "  var KPI=[];\n", live, count=1)
+live = open(os.path.join(here, 'sala-agentes.js'), encoding='utf-8').read()
 a = s.index("  /* Pruebas de concepto: pestañas */"); b = s.index("  /* Tablero tipo bolsa */")
 s = s[:a] + "  var G='<span class=\"st g\"><i></i>', Y='<span class=\"st y\"><i></i>', R='<span class=\"st r\"><i></i>', E='</span>';\n" + live + '\n' + s[b:]
 # Tablero y macroprocesos con los umbrales IAE™: 70 adoptada, 50 adoptando, menos crítica
@@ -81,6 +81,7 @@ for old in ["var P=[['Logística", "var FIJO=24600000", "Coquecol"]:
 out = head + '<main class="deck">\n' + main + '\n</main>\n' + s
 g = 'data:image/png;base64,' + base64.b64encode(open(os.path.join(root, 'marca', 'iam-globito.png'), 'rb').read()).decode()
 out = out.replace('{{GLOBITO}}', g)
+out = out.replace('{{CCBW}}', 'data:image/png;base64,' + base64.b64encode(open(os.path.join(root, 'marca', 'clientes', 'ccb-logo-blanco-transparente.png'), 'rb').read()).decode())
 assert '{{' not in out, 'marcador sin reemplazar'
 out = out.replace('⭕ ', '').replace('⭕️', '').replace('⭕', '').replace('⚠', '⚠︎')
 assert '📎' not in out and 'Coquecol' not in out.split('<main')[1]

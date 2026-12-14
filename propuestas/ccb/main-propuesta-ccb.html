@@ -5,7 +5,7 @@
       <div class="logo-row">
         <img class="glob" src="{{GLOBITO}}" alt="Globito IAM™">
         <span class="wm">IAM<sup>™</sup></span>
-        <span class="coqchip"><span class="ccbname">Cámara de Comercio<br>de Bogotá</span></span>
+        <span class="coqchip"><img class="ccblogo" src="{{CCBW}}" alt="Cámara de Comercio de Bogotá"></span>
       </div>
       <div class="redline"></div>
       <h1 class="ttl"><span class="k">Propuesta</span><span class="big">IAE™ Comunicaciones</span><span class="red">agentes de IA</span><span class="sub">del brief a la pieza aprobada</span></h1>
@@ -131,12 +131,23 @@
   <span class="pageno"></span>
 </section>
 
-<section class="slide reveal">
-  <div class="bar"><h2>Los 5 agentes en vivo · una misma campaña de principio a fin</h2><span class="tag"><img src="{{GLOBITO}}" alt="">Simulación con datos de ejemplo</span></div>
+<section class="slide reveal" id="sala">
+  <div class="bar"><h2>Sala de control: una campaña pasa en relevo por los 5 agentes</h2><span class="tag"><img src="{{GLOBITO}}" alt="">Simulación con datos de ejemplo</span></div>
   <div class="body">
-    <div class="tabs" role="tablist" aria-label="Agentes" id="poctabs"></div>
-    <div id="pocpanels"></div>
-    <p class="src">Simulación construida por IAM™ con una campaña de ejemplo, la media maratón que mencionaste. Bases, cifras, contactos y mensajes son ficticios. Los tiempos reales de antes y después salen de la línea base. Tecla P: pausa y sigue.</p>
+    <div class="sx-top">
+      <div class="sx-camp"><span class="sx-k">Campaña de ejemplo</span><b>Media maratón de los empresarios</b><span class="sx-st" id="sxSt" aria-live="polite">Trabajando</span></div>
+      <div class="sx-ct"><span><b id="sxA">0</b>/5</span><small>aprobaciones humanas</small></div>
+      <div class="sx-ct"><span><b id="sxE">0</b></span><small>entregables listos</small></div>
+      <div class="sx-btn"><button type="button" id="sxPlay" aria-pressed="false">Pausa</button><button type="button" id="sxRe">Repetir</button></div>
+      <div class="sx-prog" aria-hidden="true"><i id="sxFill"></i></div>
+    </div>
+    <div class="sx-relay" id="sxRelay" aria-label="Relevo de los 5 agentes, toca uno para verlo"></div>
+    <div class="sx-stage">
+      <div class="sx-out" id="sxOut"></div>
+      <aside class="sx-inbox"><h4>Bandeja de aprobación humana</h4><ul id="sxInbox"></ul><p class="sx-rule">Ningún entregable avanza sin que una persona del equipo lo apruebe.</p></aside>
+    </div>
+    <p class="sx-ba" id="sxBa"></p>
+    <p class="src">Simulación construida por IAM™ con una campaña de ejemplo, la media maratón que mencionaste. Mensajes, segmentos, fechas y medios son ficticios. Toca cualquier agente para verlo; tecla P: pausa y sigue.</p>
   </div>
   <span class="pageno"></span>
 </section>
@@ -250,21 +261,20 @@
       <span class="lab">PROGRAMA IAM INTELLIGENCE™</span>
       <span class="v">$76.300.000</span>
       <p>+ IVA</p>
-      <p>Incluye: sesiones individuales ilimitadas durante los 2 meses del programa y según disponibilidad de agenda (≈210 estimadas, 7 por persona en promedio) · 4 sesiones grupales por equipo · 3 sesiones con el sponsor · mínimo 5 agentes instalados y todos los adicionales que construya el equipo · gobernanza fase 1 · tablero IAE™ en vivo · informe final.</p>
+      <p>Todo incluido en un solo valor: 5 agentes instalados como mínimo · sesiones individuales ilimitadas durante los 2 meses, según disponibilidad de agenda · sesiones grupales y con el sponsor · grabación de las sesiones · piloto inicial · plan de gobernanza fase 1 · tablero IAE™ en vivo · informe final.</p>
       <p>Estabilización de 4 semanas al cierre, sin costo, si se requiere.</p>
     </div>
     <div class="why">
       <span class="lab">¿POR QUÉ VALE ESTA INVERSIÓN?</span>
       <ul>
-        <li><span><b>Sesiones individuales ilimitadas durante los 2 meses del programa</b>: con ≈210 estimadas, el programa completo sale a ≈$363.333 por sesión ($76.300.000 ÷ 210).</span></li>
-        <li><span><b>≈30 personas</b> a ≈$2.543.333 cada una por todo el programa, ≈$1.271.667 al mes ($76.300.000 ÷ 30 ÷ 2).</span></li>
-        <li><span><b>Mínimo 5 agentes</b> a ≈$15.260.000 cada uno ($76.300.000 ÷ 5). Cada agente adicional que construya el equipo no cuesta más y baja ese valor.</span></li>
+        <li><span><b>Cada sesión individual sale en promedio en cerca de $360.000</b>, y en ese valor ya van los 5 agentes, las grabaciones, el piloto inicial y el plan de gobernanza.</span></li>
+        <li><span><b>Los agentes adicionales no cuestan más.</b> Todo lo que el equipo construya durante la mentoría queda incluido.</span></li>
         <li><span>El valor no es proporcional al número de personas: incluye un componente fijo de dirección, gobernanza, metodología y medición.</span></li>
         <li><span>Al cierre, los agentes, las reglas de marca, la política de uso y la biblioteca de instrucciones quedan en la CCB.</span></li>
       </ul>
     </div>
   </div>
-  <p class="roi"><b>Retorno estimado:</b> 30 personas × 2,5 h recuperadas por semana (la mitad de las ≈5 h por persona medidas en el caso de la caja de compensación) × 44 semanas = <b>3.300 horas al año</b>. Con un costo hora de $60.000 son <b>$198.000.000</b> de capacidad liberada; la inversión se recupera en cerca de 17 semanas. <span style="opacity:.9">Supuesto de IAM™; el costo hora real lo certifica Talento Humano de la CCB.</span></p>
+  <p class="roi"><b>Retorno estimado:</b> cerca de <b>3.300 horas al año</b> de capacidad liberada en Comunicaciones, unos <b>$198 millones</b>. La inversión se recupera en cerca de <b>4 meses</b>. <span style="opacity:.9">Supuesto de IAM™; el costo hora real lo certifica Talento Humano de la CCB.</span></p>
   <p class="src" style="padding:12px 28px 20px">Todos los valores + IVA. <b style="color:#fff">Vigencia de la propuesta: hasta el 15 de enero de 2027.</b></p>
   <span class="pageno"></span>
 </section>
@@ -283,6 +293,7 @@
         <p>• Gobernanza fase 1, adopción y recuperación: política de uso, semáforo de datos, manual de marca como regla, registro de agentes y ruta de la fase 2</p>
         <p>• Metodología DIAL-3R™, tablero IAE™ en vivo y semaforización por proceso</p>
         <p>• Diseño de los 5 agentes base y biblioteca de instrucciones de Comunicaciones</p>
+        <p>• Piloto inicial y grabación de las sesiones</p>
         <p>• Gerencia del proyecto, canal del programa e informe final</p>
       </div>
       <div class="card"><h3>Componente variable · $12.000.000 por equipo</h3>
@@ -290,7 +301,6 @@
         <p>• Sesión grupal del equipo</p>
         <p>• Los agentes adicionales que el equipo quiera construir, sin costo extra</p>
         <p>• Seguimiento de adopción y horas recuperadas en el IAE™</p>
-        <p style="margin-top:6px">Comunicaciones tiene <b>≈30 personas en 4 equipos</b>: un promedio de <b>7,5 personas por equipo</b> (30 ÷ 4). Con 7 sesiones por persona en promedio son ≈ 52 sesiones por equipo.</p>
       </div>
     </div>
     <div class="scroll"><table class="tbl" style="min-width:720px">
@@ -299,9 +309,6 @@
         <tr><td>Componente fijo IAM™</td><td><b>$28.300.000</b></td><td>Independiente del número de equipos</td></tr>
         <tr><td>Componente variable</td><td><b>$48.000.000</b></td><td>4 equipos × $12.000.000</td></tr>
         <tr><td><b>Total del programa</b></td><td><b style="color:var(--red)">$76.300.000</b></td><td>$28.300.000 + $48.000.000</td></tr>
-        <tr><td>Variable por persona</td><td>$1.600.000</td><td>$12.000.000 por equipo ÷ 7,5 personas promedio</td></tr>
-        <tr><td>Variable por sesión individual</td><td>≈ $228.571</td><td>$1.600.000 ÷ 7 sesiones promedio por persona</td></tr>
-        <tr><td>Programa completo por sesión individual</td><td>≈ $363.333</td><td>$76.300.000 ÷ 210 sesiones estimadas (30 × 7)</td></tr>
       </tbody>
     </table></div>
     <p class="alert">⭕ Si la CCB suma o retira un equipo, solo cambia el componente variable ($12.000.000 por equipo). El fijo se mantiene. Más agentes no cambian el precio.</p>
@@ -326,7 +333,7 @@
       <div class="ctl">
         <span class="lab">AGENTES</span>
         <div class="row"><button type="button" data-k="g" data-d="-1" aria-label="Quitar un agente">−</button><output id="sG">5</output><button type="button" data-k="g" data-d="1" aria-label="Sumar un agente">+</button></div>
-        <p>Mínimo 5. Los agentes adicionales no cuestan más: bajan el valor por agente.</p>
+        <p>Mínimo 5. Los agentes adicionales no cuestan más.</p>
       </div>
       <div class="ctl">
         <span class="lab">ANTICIPO</span>
@@ -341,9 +348,7 @@
         <div class="tot"><span>Total del programa + IVA</span><b id="vT">$76.300.000</b></div>
         <div><span id="lAnt">Anticipo a la firma · 50%</span><b id="vAnt">$38.150.000</b></div>
         <div><span id="lSal">Saldo a los 45 días, con acta · 50%</span><b id="vSal">$38.150.000</b></div>
-        <div><span>Por persona, todo el programa</span><b id="vPer">$2.543.333</b></div>
-        <div><span id="lSes">Por sesión individual · ≈210 sesiones</span><b id="vSes">$363.333</b></div>
-        <div><span id="lAg">Por agente · 5 agentes</span><b id="vAg">$15.260.000</b></div>
+        <div><span id="lSes">Cada sesión individual, en promedio</span><b id="vSes">≈ $360.000</b></div>
       </div>
       <div class="simbar" aria-hidden="true"><i id="bF" style="background:#5A5A5A;width:37%"></i><i id="bV" style="background:var(--red);width:63%"></i></div>
       <button type="button" id="sR" style="justify-self:start;background:transparent;border:1px solid #555;color:#CFCFCF;font:700 15px var(--body);padding:8px 14px;cursor:pointer">VOLVER A LA PROPUESTA · 4 EQUIPOS, 30 PERSONAS, 5 AGENTES, 50%</button>
