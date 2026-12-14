@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:I;src:url(file:///usr/share/fonts/opentype/inter/Inter-Regular.otf);font-weight:400}
+@font-face{font-family:I;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf);font-weight:700}
+@font-face{font-family:I;src:url(file:///usr/share/fonts/opentype/inter/Inter-ExtraBold.otf);font-weight:800}
+*{margin:0;box-sizing:border-box}html,body{background:transparent}body{width:1080px;height:1920px;font-family:I;color:#fff;overflow:hidden;position:relative}
+.meta{position:absolute;top:150px;left:90px;right:90px;display:flex;justify-content:space-between;font-size:26px;letter-spacing:8px;font-weight:700;opacity:.85}
+.meta b{color:#d4141c}
+.sig{position:absolute;bottom:150px;left:90px;font-size:24px;letter-spacing:7px;font-weight:700;opacity:.7}
+.txt{position:absolute;left:90px;right:90px;bottom:230px}
+.num{font-size:30px;letter-spacing:10px;font-weight:700;color:#d4141c;margin-bottom:28px}
+h1{font-size:150px;line-height:.92;font-weight:800;letter-spacing:-5px}
+h1 em,.big em{font-style:normal;color:transparent;-webkit-text-stroke:3px #fff}
+p{font-size:44px;line-height:1.3;font-weight:400;margin-top:40px;max-width:860px;opacity:.92}
+.line{width:120px;height:6px;background:#d4141c;margin:44px 0 0}
+.word{position:absolute;left:90px;bottom:250px;font-size:132px;font-weight:800;letter-spacing:-4px}
+.word i{font-style:normal;color:#d4141c}
+.kick{position:absolute;left:90px;bottom:430px;font-size:28px;letter-spacing:10px;font-weight:700;color:#d4141c}
+.big{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font-weight:800}
+.y2026{font-size:400px;letter-spacing:-14px;color:transparent;-webkit-text-stroke:5px #fff}
+.st{font-size:128px;line-height:.95;letter-spacing:-4px}
+.logo{font-size:92px;letter-spacing:14px}.logo b{color:#d4141c}
+.sub{font-size:30px;letter-spacing:12px;font-weight:700;margin-top:40px;opacity:.85}
+</style></head><body><div id="r"></div>
+<script>
+const meta=(m)=>`<div class="meta"><span>IAM<b>™</b> · RECAP</span><span>${m}</span></div><div class="sig">SANDRA CURVEL<b style="color:#d4141c">⭕</b></div>`;
+const card=(n,h,p)=>`<div class="txt"><div class="num">${n}</div><h1>${h}</h1><p>${p}</p><div class="line"></div></div>`;
+const O={
+ meta2026:meta('2026'),meta01:meta('01 / 03'),meta02:meta('02 / 03'),meta03:meta('03 / 03'),meta2027:meta('2027'),
+ y2026:'<div class="big y2026">2026</div>',
+ open:card('UN AÑO','Vender<br><em>distinto.</em>','Equipos comerciales, marcas y personas que decidieron hacerlo con método.'),
+ ch1:card('01 · SOCIAL SELLING','La venta<br>empieza<br><em>antes.</em>','Vendedores que abren conversaciones en LinkedIn, no que esperan llamadas.'),
+ ch2:card('02 · EMBAJADORES DE MARCA','Tu equipo<br>es la<br><em>voz.</em>','Colaboradores que cuentan, con su propia voz, lo que hace su empresa.'),
+ ch3:card('03 · IA EMPRESARIAL','El eje<br>de <em>todo.</em>','Agentes, procesos y equipos que trabajan con IA, con método.'),
+ end:card('LO QUE VIENE','Lo mejor<br><em>no fue</em><br>2026.','Gracias a cada equipo que confió. Nos vemos en 2027.'),
+ st:'<div class="big st">Inteligencia<br>Artificial<br><em>Empresarial.</em></div>',
+ logo:'<div class="big"><div class="logo">SANDRA CURVEL<b>⭕</b></div><div class="sub">IAM™ · NOS VEMOS EN 2027</div></div>',
+};
+for(const w of ['Tarimas','Paneles','Auditorios','Talleres','Equipos','Salas de juntas','Conferencias','Diplomados','Mentorías','Colaboradores','Procesos','Agentes'])O['w_'+w]=`<div class="word">${w}<i>.</i></div>`;
+window.KEYS=Object.keys(O);const k=decodeURIComponent(location.hash.slice(1));if(O[k])document.getElementById('r').innerHTML=O[k];
+</script></body></html>
