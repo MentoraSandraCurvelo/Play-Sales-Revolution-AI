@@ -1,0 +1,20 @@
+{
+  "id": "dom-20",
+  "estado": "aprobado",
+  "aprobado_por": "Sandra",
+  "aprobado_el": "2026-12-10",
+  "programado_bogota": "2026-12-20 17:00",
+  "primer_comentario": "Yo empezaría por los informes: es la tarea que más se repite y la que más fácil se mide.",
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "Si en 2027 la IA pudiera quitarle a tu equipo una sola tarea, ¿cuál escogerías?\n\n⭕ Informes\n⭕ Correos y respuestas\n⭕ Actas y reuniones\n⭕ Propuestas comerciales\n\nRespóndeme con una palabra. Con las respuestas armo la primera guía de enero.\n\n{hashtag|\\#|IAEmpresarial} {hashtag|\\#|Productividad} {hashtag|\\#|IAM} {hashtag|\\#|IAMIntelligent} {hashtag|\\#|IAMInfluence} {hashtag|\\#|IAMCommercial} {hashtag|\\#|IAMSocial} {hashtag|\\#|IAMAmbassadors}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
+  }
+}

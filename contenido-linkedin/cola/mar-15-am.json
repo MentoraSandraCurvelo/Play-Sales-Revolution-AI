@@ -1,0 +1,23 @@
+{
+  "id": "mar-15-am",
+  "estado": "aprobado",
+  "aprobado_por": "Sandra",
+  "aprobado_el": "2026-12-10",
+  "programado_bogota": "2026-12-15 07:30",
+  "imagen": "contenido-linkedin/fotos/CDS_3435-web.jpg",
+  "alt": "Sandra Curvelo en tarima con traje rojo IAM™ dando una conferencia.",
+  "primer_comentario": "El mensaje de cierre de año es el que más respuestas abre. Nadie espera que un proveedor le escriba sin pedirle nada.",
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "Diciembre es el mes en que muchos vendedores desaparecen de LinkedIn. \"En enero retomo.\"\n\nY justo en diciembre los gerentes que van a decidir las compras de 2027 están leyendo, pensando y escogiendo con quién trabajar.\n\n3 cosas que un vendedor puede hacer esta semana, en 20 minutos al día:\n\n⭕ Comentar con criterio 3 publicaciones de sus clientes ideales. No \"felicitaciones\": una idea.\n⭕ Escribirles a 5 clientes un mensaje de cierre de año, sin vender: qué aprendieron juntos.\n⭕ Publicar una lección del año, con su propia voz.\n\nEl {hashtag|\\#|SocialSelling} no se toma vacaciones. La IA te ayuda a preparar el borrador; la voz y el criterio los pones tú.\n\n¿Tu equipo comercial baja la guardia en diciembre o acelera?\n\nSi diriges un equipo comercial y quieres ver cómo se vende en LinkedIn con método, sígueme.\n\n{hashtag|\\#|Ventas} {hashtag|\\#|IAM} {hashtag|\\#|IAMIntelligent} {hashtag|\\#|IAMInfluence} {hashtag|\\#|IAMCommercial} {hashtag|\\#|IAMSocial} {hashtag|\\#|IAMAmbassadors}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
+  },
+  "nota": "Foto cambiada de DSC08693 a CDS_3435 el 14 dic: DSC08693 mostraba en pantalla cifras de un cliente (regla 47)."
+}
