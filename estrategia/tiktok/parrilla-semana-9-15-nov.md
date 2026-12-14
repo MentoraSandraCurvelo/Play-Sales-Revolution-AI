@@ -113,3 +113,6 @@ Archivo: portada_tiktok.jpg en cada carpeta. Pendiente sí de Sandra.
 - Nada de tableros ni cifras internas del cliente, ni personas en primer plano sin permiso.
 - Cifra pública de cierre según Isaía: 255 horas/semana (casi 1.100/mes). Regla de TikTok: ninguna cifra de horas sin el sí de Sandra. La cifra en dinero NO está confirmada.
 - Uso posible: fotos reales para portadas (regla de Sandra: solo fotos reales).
+
+## 14 dic: Sandra activa publicaciones en TikTok ("vamos a activar las publicaciones, pilas"). Se sigue sin esperar a IG.
+Parrilla: mar 15 Recap 2026; vie 18 PROSPECTA; mar 22 Correo; vie 26 Alpina; mar 29 IA agéntica. Todo 6:30 p. m. Portadas rehechas con zona segura.
