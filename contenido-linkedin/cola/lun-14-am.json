@@ -1,0 +1,24 @@
+{
+  "id": "lun-14-am",
+  "estado": "publicado",
+  "aprobado_por": "Sandra",
+  "aprobado_el": "2026-12-10",
+  "programado_bogota": "ya",
+  "imagen": "contenido-linkedin/fotos/CDS_3430-web.jpg",
+  "alt": "Sandra Curvelo en tarima con traje rojo IAM™ dando una conferencia sobre IA empresarial.",
+  "primer_comentario": "La pregunta que más incomoda en las juntas es la segunda. Casi nadie sabe cuántas horas se le van hoy a su equipo en tareas que se repiten.",
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "En diciembre todas las empresas están cerrando el presupuesto 2027. Y casi todas tienen una línea que dice \"IA\".\n\nAntes de aprobarla, yo haría 3 preguntas en la junta:\n\n⭕ ¿Qué tarea concreta va a hacer distinto cada área? Si la respuesta es \"usar ChatGPT\", todavía no hay plan.\n⭕ ¿Cuántas horas se van hoy en esas tareas? Sin línea base, en diciembre de 2027 nadie va a poder decir si funcionó.\n⭕ ¿Quién responde por el resultado? La {hashtag|\\#|IAEmpresarial} no es un proyecto de sistemas. Es una decisión de la dirección.\n\nUna licencia se compra en un día. Un equipo que trabaja con IA se construye con método y se demuestra con {hashtag|\\#|Productividad} medida.\n\n¿Tu empresa ya tiene la IA en el presupuesto 2027, o todavía es una conversación pendiente?\n\nSi quieres ver cómo se mide la IA por área, sígueme: cada semana comparto lo que funciona en empresas reales.\n\n{hashtag|\\#|Liderazgo} {hashtag|\\#|IAM} {hashtag|\\#|IAMIntelligent} {hashtag|\\#|IAMInfluence} {hashtag|\\#|IAMCommercial} {hashtag|\\#|IAMSocial} {hashtag|\\#|IAMAmbassadors}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
+  },
+  "urn": "urn:li:share:7538219172447846401",
+  "publicado_utc": "2026-12-14T12:31:44+00:00"
+}
