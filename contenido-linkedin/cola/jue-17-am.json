@@ -1,8 +1,8 @@
 {
   "id": "jue-17-am",
-  "estado": "pendiente",
+  "estado": "aprobado",
   "aprobado_por": "Sandra",
-  "aprobado_el": "2026-12-10",
+  "aprobado_el": "2026-12-14 11:16",
   "programado_bogota": "2026-12-17 07:30",
   "imagen": "contenido-linkedin/fotos/CDS_3448-web.jpg",
   "alt": "Sandra Curvelo en tarima con traje rojo IAM™ hablando sobre embajadores de marca.",
@@ -19,5 +19,5 @@
     "lifecycleState": "PUBLISHED",
     "isReshareDisabledByAuthor": false
   },
-  "nota": "14 dic: primer comentario nuevo (manual y formación de embajadores), pendiente sí de Sandra."
+  "nota": "14 dic: primer comentario nuevo (manual y formación de embajadores), pendiente sí de Sandra. | Aprobado por Sandra 2026-12-14 11:16 (pieza y comentario)."
 }

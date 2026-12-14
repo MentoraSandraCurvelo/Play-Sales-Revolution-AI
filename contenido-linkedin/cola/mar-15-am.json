@@ -1,8 +1,8 @@
 {
   "id": "mar-15-am",
-  "estado": "pendiente",
+  "estado": "aprobado",
   "aprobado_por": "Sandra",
-  "aprobado_el": "2026-12-10",
+  "aprobado_el": "2026-12-14 11:16",
   "programado_bogota": "2026-12-15 07:30",
   "imagen": "contenido-linkedin/imagenes/navidad/mar15-vendedores.jpg",
   "alt": "Pieza navideña en rojo y negro con luces de Navidad: Muchos vendedores desaparecen. \"En enero retomo.\" Mientras tanto, quienes deciden las compras de 2027 siguen leyendo, pensando y escogiendo con quién trabajar. ¿Tu equipo baja la guardia o acelera? Sandra Curvelo, IAM Social Selling.",
@@ -19,5 +19,5 @@
     "lifecycleState": "PUBLISHED",
     "isReshareDisabledByAuthor": false
   },
-  "nota": "Foto cambiada de DSC08693 a CDS_3435 el 14 dic: DSC08693 mostraba en pantalla cifras de un cliente (regla 47). | 14 dic: imagen navideña y comentario kickoff, pendiente sí de Sandra."
+  "nota": "Foto cambiada de DSC08693 a CDS_3435 el 14 dic: DSC08693 mostraba en pantalla cifras de un cliente (regla 47). | 14 dic: imagen navideña y comentario kickoff, pendiente sí de Sandra. | Aprobado por Sandra 2026-12-14 11:16 (pieza y comentario)."
 }
