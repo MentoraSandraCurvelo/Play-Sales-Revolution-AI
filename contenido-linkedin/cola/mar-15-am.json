@@ -1,6 +1,6 @@
 {
   "id": "mar-15-am",
-  "estado": "aprobado",
+  "estado": "publicado",
   "aprobado_por": "Sandra",
   "aprobado_el": "2026-12-14 11:16",
   "programado_bogota": "2026-12-15 07:30",
@@ -19,5 +19,7 @@
     "lifecycleState": "PUBLISHED",
     "isReshareDisabledByAuthor": false
   },
-  "nota": "Foto cambiada de DSC08693 a CDS_3435 el 14 dic: DSC08693 mostraba en pantalla cifras de un cliente (regla 47). | 14 dic: imagen navideña y comentario kickoff, pendiente sí de Sandra. | Aprobado por Sandra 2026-12-14 11:16 (pieza y comentario)."
+  "nota": "Foto cambiada de DSC08693 a CDS_3435 el 14 dic: DSC08693 mostraba en pantalla cifras de un cliente (regla 47). | 14 dic: imagen navideña y comentario kickoff, pendiente sí de Sandra. | Aprobado por Sandra 2026-12-14 11:16 (pieza y comentario).",
+  "urn": "urn:li:share:7538581795408220160",
+  "publicado_utc": "2026-12-15T12:32:40+00:00"
 }
