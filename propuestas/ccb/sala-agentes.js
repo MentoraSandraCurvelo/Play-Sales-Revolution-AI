@@ -158,3 +158,32 @@
       }); },{threshold:[0,.35,.6]}).observe(root);
     }
   })();
+
+  (function(){
+    var root=document.getElementById('ipia'); if(!root) return;
+    var GOAL=1250, N=document.getElementById('ipN'), BAR=document.getElementById('ipBar'), PCT=document.getElementById('ipPct'), LAST=document.getElementById('ipLast');
+    var rows=[].slice.call(root.querySelectorAll('.ip-row'));
+    var col1=rows.slice(0,4), col2=rows.slice(4);
+    function mx(r){ return Math.max.apply(null,r.map(function(x){return +x.dataset.n;})); }
+    var m1=mx(col1), m2=mx(col2);
+    var fmt=function(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.'); };
+    var PZ=['Post Instagram · Media maratón · Gemini','Historia · Afiliaciones · Claude','Cabezote de correo · Evento · ChatGPT','Banner web · Renovación mercantil · Claude','Pieza WhatsApp · Media maratón · Gemini','Pantalla · Foro empresarial · Claude','Post LinkedIn · Formación · ChatGPT','Comunicado · Media maratón · Claude'];
+    function paint(p){
+      var v=Math.round(GOAL*p); N.textContent=fmt(v); BAR.style.width=(p*100)+'%'; PCT.textContent=Math.round(p*100)+'%';
+      rows.forEach(function(r){ var n=+r.dataset.n, m=col1.indexOf(r)>-1?m1:m2; r.querySelector('b').textContent=fmt(Math.round(n*p)); r.querySelector('em').style.setProperty('--w',(n/m*p*100)+'%'); });
+    }
+    var red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(red){ paint(1); return; }
+    var run=false, li=0, iv;
+    function go(){
+      if(run) return; run=true; var t0=null, D=7000;
+      clearInterval(iv); iv=setInterval(function(){ LAST.textContent=PZ[li++%PZ.length]+' · aprobada'; },900);
+      function f(t){ if(!t0) t0=t; var p=Math.min(1,(t-t0)/D); p=1-Math.pow(1-p,3); paint(p); if(p<1) requestAnimationFrame(f); else { clearInterval(iv); LAST.textContent='Meta del mes cumplida: '+fmt(GOAL)+' piezas con IA, todas con aprobación humana'; run=false; } }
+      requestAnimationFrame(f);
+    }
+    paint(1);
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting && e.intersectionRatio>.4) go(); }); },{threshold:[.4]}).observe(root);
+    }
+    root.addEventListener('click',go);
+  })();
