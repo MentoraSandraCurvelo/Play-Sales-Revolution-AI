@@ -1096,13 +1096,13 @@ td.n .pc{display:inline-block;font:italic 400 14px/1.2 var(--body);color:#71717A
       <div class="vx-op">+</div>
       <div class="vx-c var"><span class="lab">VARIABLE POR EQUIPO</span><b>4 × $12.000.000</b><p>Sesiones ilimitadas por 2 meses</p><p>Sesión grupal del equipo</p><p>Agentes adicionales sin costo</p></div>
       <div class="vx-op">=</div>
-      <div class="vx-c tot"><span class="lab">TOTAL + IVA</span><b>$76.300.000</b><p>4 equipos · ≈30 personas</p></div>
+      <div class="vx-c tot"><span class="lab">TOTAL + IVA</span><b>$76.300.000</b><p>4 equipos · hasta 34 personas</p></div>
     </div>
     <div class="stack" role="img" aria-label="Componente fijo 28,3 millones, 37%; componente variable 48 millones, 63%">
       <div class="sfix" style="--w:37.1%"><span>Fijo 37%</span></div>
       <div class="svar" style="--w:62.9%"><span>Variable 63%</span></div>
     </div>
-    <p class="vx-rule">Suma o quita un equipo: cambia solo $12.000.000. Más agentes no cambian el precio.</p>
+    <p class="vx-rule">Hasta 34 personas por el mismo valor. De la 35 en adelante se abre otro equipo: +$12.000.000. Más agentes no cambian el precio.</p>
   </div>
   <span class="pageno"></span>
 </section>
@@ -1119,7 +1119,7 @@ td.n .pc{display:inline-block;font:italic 400 14px/1.2 var(--body);color:#71717A
       <div class="ctl">
         <span class="lab">PERSONAS</span>
         <div class="row"><button type="button" data-k="p" data-d="-1" aria-label="Quitar una persona">−</button><output id="sP">30</output><button type="button" data-k="p" data-d="1" aria-label="Sumar una persona">+</button></div>
-        <p>No mueven el precio. Tope: 10 personas por equipo; más personas abren otro equipo.</p>
+        <p>Hasta 34 personas por el mismo valor: las 30 de la propuesta más 4 de tolerancia. De la 35 en adelante se abre otro equipo.</p>
       </div>
       <div class="ctl">
         <span class="lab">AGENTES</span>
@@ -1146,7 +1146,7 @@ td.n .pc{display:inline-block;font:italic 400 14px/1.2 var(--body);color:#71717A
     </div>
   </div>
   <p class="aviso" id="sAv"></p>
-  <p class="src" style="padding:6px 28px 20px">Todos los valores + IVA. Sesiones estimadas con 7 por persona en promedio; las individuales son ilimitadas durante los 2 meses del programa, según disponibilidad de agenda. El precio solo cambia con el número de equipos.</p>
+  <p class="src" style="padding:6px 28px 20px">Todos los valores + IVA. Sesiones estimadas con 7 por persona en promedio; las individuales son ilimitadas durante los 2 meses del programa, según disponibilidad de agenda. El precio cambia con el número de equipos: cada equipo admite en promedio 7,5 personas, con 4 de tolerancia sobre el total.</p>
   <span class="pageno"></span>
 </section>
 
@@ -1239,6 +1239,8 @@ td.n .pc{display:inline-block;font:italic 400 14px/1.2 var(--body);color:#71717A
           ['PRENSA'],['Comunicados de prensa','Prensa',5,4,8,62,+3],['Ruedas de prensa y medios','Prensa',4,1,2,41,+1]];
   function SIM(){
     var FIJO=28300000, AREA=12000000, B={a:4,p:30,g:5,t:50}, st={a:4,p:30,g:5,t:50};
+    function cap(a){ return Math.round(a*7.5)+4; }
+    var bump='';
     function pe(n){ return '$'+Math.round(n).toLocaleString('es-CO'); }
     function $(i){ return document.getElementById(i); }
     function draw(){
@@ -1252,7 +1254,9 @@ td.n .pc{display:inline-block;font:italic 400 14px/1.2 var(--body);color:#71717A
       $('bF').style.width=(FIJO/tot*100)+'%'; $('bV').style.width=(v/tot*100)+'%';
       var av='';
       if(st.g>5) av='Con '+st.g+' agentes el precio es el mismo: los agentes adicionales no cuestan más.';
-      else if(st.p>=st.a*10) av='Tope de personas para '+st.a+' equipos. Para sumar más personas, se abre otro equipo.';
+      else if(bump) av=bump;
+      else if(st.p>=cap(st.a) && st.a===6) av='Tope de la propuesta: '+cap(6)+' personas en 6 equipos.';
+      else if(st.p>Math.round(st.a*7.5)) av='Dentro de la tolerancia: hasta '+cap(st.a)+' personas por el mismo valor. Con la persona '+(cap(st.a)+1)+' se abre otro equipo.';
       else if(st.a===6) av='Tope de la propuesta: 6 equipos.'; else if(st.a===3) av='Piso de la propuesta: 3 equipos.';
       else if(st.a>4) av='Por encima de los 4 equipos de Comunicaciones.'; else if(st.a<4) av='Con menos equipos baja solo el variable: el componente fijo se mantiene en $28.300.000.';
       $('sAv').textContent=av;
@@ -1260,12 +1264,15 @@ td.n .pc{display:inline-block;font:italic 400 14px/1.2 var(--body);color:#71717A
     function cl(v,lo,hi){ return Math.min(hi,Math.max(lo,v)); }
     document.querySelectorAll('#simulador .ctl button').forEach(function(b){ b.addEventListener('click',function(){
       var k=b.getAttribute('data-k'), d=+b.getAttribute('data-d');
-      if(k==='a'){ st.a=cl(st.a+d,3,6); st.p=cl(st.p,st.a*3,st.a*10); }
-      if(k==='p'){ st.p=cl(st.p+d,st.a*3,st.a*10); }
+      bump='';
+      if(k==='a'){ st.a=cl(st.a+d,3,6); st.p=cl(st.p,st.a*3,cap(st.a)); }
+      if(k==='p'){ var np=st.p+d;
+        if(np>cap(st.a) && st.a<6){ st.a++; bump='Con '+np+' personas se pasa la tolerancia de '+cap(st.a-1)+': se abre un equipo más, +$12.000.000.'; }
+        st.p=cl(np,st.a*3,cap(st.a)); }
       if(k==='g'){ st.g=cl(st.g+d,5,15); }
       if(k==='t'){ st.t=cl(st.t+d,30,60); }
       draw(); }); });
-    $('sR').addEventListener('click',function(){ st={a:B.a,p:B.p,g:B.g,t:B.t}; draw(); });
+    $('sR').addEventListener('click',function(){ bump=''; st={a:B.a,p:B.p,g:B.g,t:B.t}; draw(); });
     draw();
   }
   var LBL=['','Bajo','Medio','Alto','Muy alto'], k=0;
