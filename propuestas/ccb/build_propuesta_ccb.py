@@ -41,6 +41,7 @@ EXTRA = '''
 .vx-c.tot b{color:#fff;font-size:clamp(28px,3vw,40px)}
 .vx-c p{font-size:18px;color:#3F3F46;margin:0}
 .vx-c.tot p{color:#D4D4D8}
+.vx-note{margin-top:10px;font-size:18px;color:#3F3F46;padding-left:22px}
 .vx-rule{margin-top:16px;font:700 19px var(--body);color:#8B0000;background:#FCE8E8;border-left:6px solid var(--red);padding:12px 16px}
 @media (max-width:820px){
   .iv,.iv-3{grid-template-columns:1fr}.iv-3 div{border-right:0;border-bottom:1px solid rgba(255,255,255,.3)}
