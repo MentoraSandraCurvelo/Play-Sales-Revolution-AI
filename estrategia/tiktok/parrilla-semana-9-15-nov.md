@@ -116,3 +116,6 @@ Archivo: portada_tiktok.jpg en cada carpeta. Pendiente sí de Sandra.
 
 ## 14 dic: Sandra activa publicaciones en TikTok ("vamos a activar las publicaciones, pilas"). Se sigue sin esperar a IG.
 Parrilla: mar 15 Recap 2026; vie 18 PROSPECTA; mar 22 Correo; sáb 26 Alpina (corregido: el 26 es sábado); mar 29 IA agéntica. Todo 6:30 p. m. Portadas rehechas con zona segura.
+
+## 15 dic: Sandra aprueba cambiar el orden (primero los que abren con ella hablando)
+vie 18 Alpina; mar 22 IA agéntica; sáb 26 PROSPECTA; mar 29 Correo. Todo 6:30 p. m.
