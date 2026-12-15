@@ -6,33 +6,33 @@ Lectura en voz alta. Entre corchetes va lo que haces en pantalla.
 
 [Llegas a la diapositiva y la dejas correr. Si quieres ir a tu ritmo, toca Pausa y luego cada agente.]
 
-"Andrés, lo que vas a ver ahora no es el menú que revisamos la vez pasada. Es cómo trabajaría tu área de Comunicaciones con los 5 agentes conectados, con una sola campaña de ejemplo: la media maratón de los empresarios. Arriba ves dos contadores: cuántas aprobaciones humanas lleva la campaña y cuántos entregables están listos. En el centro está el relevo de los 5 agentes. Y a la derecha, la bandeja de aprobación: nada avanza sin que una persona de tu equipo lo apruebe."
+"Andrés, ahora te quiero mostrar algo distinto a lo que vimos la vez pasada. Ya no es el menú. Es tu área de Comunicaciones trabajando con los 5 agentes, de punta a punta, con una campaña real de ejemplo: la media maratón de los empresarios. Arriba vas contando dos cosas: cuántas aprobaciones lleva tu equipo y cuántos entregables están listos. En el centro, los 5 agentes pasándose el trabajo. Y a la derecha, la bandeja de aprobación. Aquí nada sale sin que alguien de tu equipo diga sí."
 
 **Agente 1 · Brief**
 [Toca el 1]
-"Todo empieza con el correo de la línea que pide la campaña. El agente revisa el brief contra los 7 campos que necesita tu equipo. Mira estos dos en amarillo: faltaba la fecha de salida y el aprobador. El agente los pide una sola vez, no cuatro, y se acaba el ping pong. Con el brief completo reparte el trabajo a cada equipo con su fecha y escribe los textos base, para que todos arranquen del mismo mensaje. Editorial aprueba y sigue."
+"Arrancamos donde arranca todo: el correo de la línea pidiendo la campaña. El agente revisa ese brief contra los 7 datos que tu equipo necesita. Mira los dos en amarillo: faltaban la fecha de salida y quién aprueba. El agente los pide de una vez, en una sola vuelta. Se acabó el ir y venir de correos. Con el brief completo, reparte el trabajo a cada equipo con su fecha y escribe los textos base. Todos arrancan del mismo mensaje. Editorial aprueba, y seguimos."
 
 **Agente 2 · Piezas**
 [Toca el 2]
-"Este es el que más impacto tiene para ti. Me contaste que el equipo produce cerca de 1.250 piezas al mes. Aquí el agente arma la pieza principal, la cabeza de toda la campaña, por capas: fondo, titular, logo de la Cámara, llamado a la acción, y la revisa contra el manual de marca: paleta, tipografía, zona de protección del logo y texto legal. De esa pieza salen 8 formatos en segundos: post, historia, pantalla, banner, LinkedIn, cabezote de correo, WhatsApp y evento. Y abajo ves a los equipos sacando sus piezas de la biblioteca. El diseñador ya no empieza desde cero: ajusta y aprueba. Las campañas complejas siguen con tu equipo y la agencia."
+"Y aquí está lo que más te va a mover la aguja, Andrés. Tú me dijiste que el equipo saca cerca de 1.250 piezas al mes. Mira: el agente arma la pieza principal, la cabeza de toda la campaña, capa por capa. Fondo, titular, logo de la Cámara, llamado a la acción. Y antes de soltarla, la revisa contra tu manual de marca: colores, letra, espacio del logo y texto legal. De esa pieza salen 8 formatos en segundos. Y abajo ves a los equipos sacando lo que necesitan de la biblioteca. Tu diseñador ya no empieza de cero: ajusta y aprueba. Lo complejo sigue con tu equipo y con la agencia, como debe ser."
 
 **Agente 3 · Mercadeo relacional**
 [Toca el 3]
-"Con las piezas aprobadas, el agente toma la base de la campaña y la segmenta. Mira cómo se pintan los grupos: empleados de empresas afiliadas, afiliados, asistentes a eventos y empresas de deporte y salud. Los registros sin autorización vigente quedan por fuera, como manda la ley de datos. Luego escribe una versión por segmento y por canal: correo, WhatsApp y SMS. Y queda en borrador. El envío lo dispara una persona del equipo."
+"Con las piezas aprobadas, pasamos a la base de datos. El agente la divide en grupos: empleados de empresas afiliadas, afiliados, asistentes a eventos y empresas de deporte y salud. Y fíjate en esto: los registros que no tienen autorización vigente quedan por fuera. Cumplimos la ley de datos sin que nadie tenga que acordarse. Después escribe un mensaje para cada grupo y cada canal: correo, WhatsApp y SMS. Todo queda en borrador. El botón de enviar lo sigue apretando una persona."
 
 **Agente 4 · Mercadeo digital**
 [Toca el 4]
-"Aquí se arma la parrilla de la semana: red, día, hora y pieza. Y a la derecha ves cómo se vería la misma publicación en LinkedIn, en Instagram y en Facebook. La imagen es la misma, pero el texto cambia en cada red: en LinkedIn va más formal, en Instagram más corto y cercano. Ese ajuste lo hace el agente, no una persona copiando y pegando. El equipo revisa y publica."
+"Ahora las redes. El agente arma el calendario de la semana: qué se publica, en qué red, qué día y a qué hora. Y a la derecha ves la misma publicación en LinkedIn, Instagram y Facebook. Misma imagen, texto distinto. En LinkedIn más formal, en Instagram más corto y cercano. Eso hoy lo hace alguien copiando, pegando y reescribiendo. Aquí ya llega listo para revisar y publicar."
 
 **Agente 5 · Prensa**
 [Toca el 5]
-"Y el último, el que más alivia a una sola persona: el agente redacta el comunicado con estructura de prensa, usando solo datos aprobados. Si una cifra o una cita no está en la fuente, no la escribe. Además deja lista la base de medios por tipo y el kit de rueda de prensa con sus cuatro archivos."
+"Y cerramos con prensa, que muchas veces depende de una sola persona. El agente redacta el comunicado con estructura de prensa y solo con datos aprobados. Si una cifra o una cita no está en la fuente, no la inventa, no la escribe. Y deja lista la base de medios y el kit de rueda de prensa."
 
 **Cierre de la diapositiva**
 [Deja que termine o toca Seguir hasta que aparezca "Campaña lista"]
-"De un solo brief salió la campaña completa: brief, textos base, 8 formatos, versiones por segmento, parrilla y comunicado con kit, con 5 aprobaciones humanas. Esto es una campaña. En los 2 meses, cada persona de tus 4 equipos aprende a hacer esto con sus propias campañas. Ese es el alcance."
+"Ahí está, Andrés. De un solo brief salió la campaña completa, y tu equipo aprobó cada paso: 5 aprobaciones. Y esto es una sola campaña. En estos 2 meses, cada persona de tus 4 equipos aprende a hacer esto con sus propias campañas. Ese es el alcance de lo que te estoy proponiendo."
 
-Si pregunta si esto ya existe: "Es una simulación con datos de ejemplo para que veas el recorrido. Los agentes reales se construyen con tu equipo, con tus datos y tu manual, durante la mentoría. El primero queda en vivo en la semana 3."
+Si pregunta si esto ya existe: "Lo que ves es una simulación con datos de ejemplo, para que veas el recorrido completo. Los agentes reales los construimos con tu equipo, con tus datos y con tu manual. Y el primero queda funcionando en la semana 3."
 
 ## Simulador
 
