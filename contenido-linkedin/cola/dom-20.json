@@ -1,21 +1,21 @@
 {
-  "id": "dom-20",
-  "estado": "aprobado",
-  "aprobado_por": "Sandra",
-  "aprobado_el": "2026-12-14 17:25",
-  "programado_bogota": "2026-12-20 17:00",
-  "primer_comentario": "Si tu respuesta fue \"prospectar\", te tengo una pregunta adicional: ¿ya revisaste cómo prospecta hoy tu equipo? La mayoría de las veces el proceso está roto, le meten IA y lo único que logran es amplificar el caos.",
-  "payload": {
-    "author": "urn:li:person:tsJbwdb3B2",
-    "commentary": "Imagina que en enero llega a tu equipo comercial un nuevo integrante.\n\nNo pide sueldo, no se cansa y trabaja a las 3 de la mañana. Es un agente de IA.\n\nPero solo puede hacer una cosa. ¿Cuál le pondrías a hacer?\n\n⭕ Prospectar y calificar cuentas\n⭕ Hacer el seguimiento para que ningún negocio se enfríe\n⭕ Armar las propuestas después de cada reunión\n⭕ Mantener el CRM al día\n\nRespóndeme con una palabra. La respuesta dice mucho de dónde se le va el tiempo a tu equipo.\n\n{hashtag|\\#|Ventas} {hashtag|\\#|AgentesDeIA} {hashtag|\\#|IAM} {hashtag|\\#|IAMIntelligent} {hashtag|\\#|IAMInfluence} {hashtag|\\#|IAMCommercial} {hashtag|\\#|IAMSocial} {hashtag|\\#|IAMAmbassadors}",
-    "visibility": "PUBLIC",
-    "distribution": {
-      "feedDistribution": "MAIN_FEED",
-      "targetEntities": [],
-      "thirdPartyDistributionChannels": []
-    },
-    "lifecycleState": "PUBLISHED",
-    "isReshareDisabledByAuthor": false
+ "id": "dom-20",
+ "estado": "aprobado",
+ "aprobado_por": "Sandra",
+ "aprobado_el": "2026-12-14 17:25",
+ "programado_bogota": "2026-12-20 17:00",
+ "primer_comentario": "Si tu respuesta fue \"prospectar\", te tengo una pregunta adicional: ¿ya revisaste cómo prospecta hoy tu equipo? La mayoría de las veces el proceso está roto, le meten IA y lo único que logran es amplificar el caos.",
+ "payload": {
+  "author": "urn:li:person:tsJbwdb3B2",
+  "commentary": "Imagina que en enero llega a tu equipo comercial un nuevo integrante.\n\nNo pide sueldo, no se cansa y trabaja a las 3 de la mañana. Es un agente de IA.\n\nPero solo puede hacer una cosa. ¿Cuál le pondrías a hacer?\n\n⭕ Prospectar y calificar cuentas\n⭕ Hacer el seguimiento para que ningún negocio se enfríe\n⭕ Armar las propuestas después de cada reunión\n⭕ Mantener el CRM al día\n\nRespóndeme con una palabra. La respuesta dice mucho de dónde se le va el tiempo a tu equipo.\n\n{hashtag|\\#|Ventas} {hashtag|\\#|AgentesDeIA} {hashtag|\\#|IAM} {hashtag|\\#|IAMIntelligent} {hashtag|\\#|IAMInfluence} {hashtag|\\#|IAMCommercial} {hashtag|\\#|IAMSocial} {hashtag|\\#|IAMAmbassadors} {hashtag|\\#|GobernanzaDeIA}",
+  "visibility": "PUBLIC",
+  "distribution": {
+   "feedDistribution": "MAIN_FEED",
+   "targetEntities": [],
+   "thirdPartyDistributionChannels": []
   },
-  "nota": "Texto reemplazado el 14 dic a pedido de Sandra (darle la vuelta). Espera su sí. | Aprobado por Sandra 2026-12-14 17:25"
+  "lifecycleState": "PUBLISHED",
+  "isReshareDisabledByAuthor": false
+ },
+ "nota": "Texto reemplazado el 14 dic a pedido de Sandra (darle la vuelta). Espera su sí. | Aprobado por Sandra 2026-12-14 17:25 | 15 dic: Sandra pidió agregar #GobernanzaDeIA (regla 73)."
 }

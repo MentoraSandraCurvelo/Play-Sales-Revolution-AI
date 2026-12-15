@@ -392,3 +392,6 @@ Cada vez que en el 📌 ACUMULADO SANDRA quede algo por pegar en Chrome, se escr
 
 ## Regla 72 (15 dic 2026, Sandra): la regla 10-20-70 de BCG en todo lo de IA
 En propuestas, mensajes de prospección, posts y comentarios de IA empresarial se usa la regla 10-20-70 de BCG (Boston Consulting Group): el esfuerzo de un proyecto de IA va 10 % a los algoritmos, 20 % a la tecnología y los datos y 70 % a las personas y los procesos. Se presenta siempre como "la regla 10-20-70 de BCG" o "BCG lo plantea así", nunca como "un estudio demostró", porque es una regla práctica de BCG y no una medición. Fuentes: bcg.com, "Five Rules for Fixing AI in Business" (2022) y la página de servicios de IA de BCG. No se le ponen frases textuales a BCG ni a personas de BCG.
+
+## Regla 73 (15 dic 2026, Sandra): hashtag #GobernanzaDeIA
+Todo post de Sandra que hable de IA lleva el hashtag #GobernanzaDeIA, además de los que ya lleva. No se pone en posts que no son de IA (por ejemplo, embajadores o social selling puro). Objetivo: que al buscar "gobernanza" en LinkedIn aparezcan sus publicaciones de IA. Los posts viejos se editan con Chrome desde la página de LinkedIn (la API no permitió leer los posts publicados el 15 dic).

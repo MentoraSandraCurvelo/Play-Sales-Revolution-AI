@@ -12,7 +12,7 @@
  "urn": null,
  "payload": {
   "author": "urn:li:person:tsJbwdb3B2",
-  "commentary": "El 90 % de una implementación de IA no es tecnología.\n\nNo lo digo yo. Lo plantea Boston Consulting Group con su regla 10-20-70:\n\n⭕ 10 % son los algoritmos.\n⭕ 20 % es la tecnología y los datos.\n⭕ 70 % son las personas y los procesos.\n\nY aun así, cuando le propongo a una empresa llevar la IA a sus equipos, la respuesta más común es: \"eso háblalo con tecnología\".\n\nEs como contratar a un arquitecto y mandarlo a hablar con el que vende los ladrillos.\n\nEl 70 % del trabajo es:\nmedir cuántas horas se le van hoy al equipo,\nmapear cómo funciona de verdad el proceso,\ny definir qué decide la persona y qué ejecuta la IA.\n\nEso no lo lidera sistemas. Lo lidera el dueño del proceso.\n\nTecnología es clave, pero entra cuando ya sabes qué vas a automatizar. No antes.\n\nGerentes: ¿en qué porcentaje de esa regla está hoy su proyecto de IA?\n\n{hashtag|\\#|IAEmpresarial} {hashtag|\\#|AgentesIA} {hashtag|\\#|Gerencia} {hashtag|\\#|Procesos} {hashtag|\\#|IAM}",
+  "commentary": "El 90 % de una implementación de IA no es tecnología.\n\nNo lo digo yo. Lo plantea Boston Consulting Group con su regla 10-20-70:\n\n⭕ 10 % son los algoritmos.\n⭕ 20 % es la tecnología y los datos.\n⭕ 70 % son las personas y los procesos.\n\nY aun así, cuando le propongo a una empresa llevar la IA a sus equipos, la respuesta más común es: \"eso háblalo con tecnología\".\n\nEs como contratar a un arquitecto y mandarlo a hablar con el que vende los ladrillos.\n\nEl 70 % del trabajo es:\nmedir cuántas horas se le van hoy al equipo,\nmapear cómo funciona de verdad el proceso,\ny definir qué decide la persona y qué ejecuta la IA.\n\nEso no lo lidera sistemas. Lo lidera el dueño del proceso.\n\nTecnología es clave, pero entra cuando ya sabes qué vas a automatizar. No antes.\n\nGerentes: ¿en qué porcentaje de esa regla está hoy su proyecto de IA?\n\n{hashtag|\\#|IAEmpresarial} {hashtag|\\#|AgentesIA} {hashtag|\\#|Gerencia} {hashtag|\\#|Procesos} {hashtag|\\#|IAM} {hashtag|\\#|GobernanzaDeIA}",
   "visibility": "PUBLIC",
   "distribution": {
    "feedDistribution": "MAIN_FEED",
@@ -22,5 +22,5 @@
   "lifecycleState": "PUBLISHED",
   "isReshareDisabledByAuthor": false
  },
- "nota": "15 dic: campaña procesos vs. tecnología, golpe 2 (regla 72, BCG 10-20-70). Texto, pieza y primer comentario aprobados por Sandra el 15 dic."
+ "nota": "15 dic: campaña procesos vs. tecnología, golpe 2 (regla 72, BCG 10-20-70). Texto, pieza y primer comentario aprobados por Sandra el 15 dic. | 15 dic: Sandra pidió agregar #GobernanzaDeIA (regla 73)."
 }
