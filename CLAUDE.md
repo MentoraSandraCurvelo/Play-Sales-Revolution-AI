@@ -13,6 +13,11 @@
 ## Trato con Sandra
 - A Sandra se le habla de **tú**, nunca de "usted". Aplica a todos los agentes del proyecto (Brandia, ElIA, Demetri y cualquier otro), en el chat, en notas y en mensajes entre agentes cuando se dirijan a ella.
 
+## Propuestas, forecast y CRM (regla de Sandra, 15 dic 2026)
+- Todo agente que construya o presente una propuesta (MarIA, EmilIA, Demetri y cualquier otro) le avisa a **Brandia** (sesión "Brandia : Directora Creativa -Propuestas") cada vez que la propuesta se presenta o cambia de valor, etapa o condiciones. Datos: cliente, valor + IVA con fijo y variable, personas o áreas, aliado y comisión, estado y fecha, vigencia y pago, enlace.
+- Brandia es la dueña de las reglas de cómo se construyen las propuestas de IA y actualiza, con respaldo previo, el Excel `0-Contabilidad/Cuadro de Ingresos y Gastos/CUADRO INGRESOS Y GASTOS.xlsx` (hoja "Ingresos IAM™", bloques FORECAST y PIPELINE) y el IAM™ CRM (https://claude.ai/artifact/GtafJTF48xuqrUMQhvf6CU, colección `deals`), y le avisa a **CRM IA**.
+- Forecast: propuesta presentada y para cierre. Pipeline: en trabajo; si no hay propuesta se rotula "sin propuesta, valor aproximado".
+
 ## Reglas de verdad
 - Cada cifra con su fuente. Lo simulado se rotula "simulado". No inventar datos, personas ni enlaces.
 - Datos de clientes confidenciales (actas, contratos) solo con nombre si Sandra lo autoriza.
