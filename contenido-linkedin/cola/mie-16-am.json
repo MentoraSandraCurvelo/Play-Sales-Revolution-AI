@@ -7,7 +7,7 @@
  "imagen": "contenido-linkedin/imagenes/campana-procesos/mie16-habla-con-tecnologia.jpg",
  "alt": "Pieza en rojo y negro. Una burbuja de chat dice \"Eso háblalo con tecnología.\" tachada con un sello de ERROR. Debajo, en grande: La IA no es un ERP. No es un CRM. Es un tema de procesos. Y el proceso tiene dueño. Abajo, la ruta de un proyecto de IA: 1 Línea base, 2 Mapeo del proceso, 3 Gobernanza 1, 2 y 3, 4 Tecnología, que entra al final. Sandra Curvelo, IAM Inteligencia Artificial Empresarial.",
  "primer_comentario": "Y para quienes trabajan en tecnología: esto no es contra ustedes. Su parte es clave y sin ella nada escala. Pero entra cuando ya está claro qué se va a automatizar y con qué reglas. Primero el proceso, después la herramienta.",
- "primer_comentario_estado": "pendiente",
+ "primer_comentario_estado": "aprobado",
  "urn": null,
  "payload": {
   "author": "urn:li:person:tsJbwdb3B2",
@@ -21,5 +21,6 @@
   "lifecycleState": "PUBLISHED",
   "isReshareDisabledByAuthor": false
  },
- "nota": "15 dic: campaña procesos vs. tecnología, golpe 1. Texto y pieza aprobados por Sandra el 15 dic. Pide que se vea fuerte el mensaje: no es un ERP, no es un CRM, el proceso tiene dueño. Primer comentario pendiente de su sí."
+ "nota": "15 dic: campaña procesos vs. tecnología, golpe 1. Texto y pieza aprobados por Sandra el 15 dic. Pide que se vea fuerte el mensaje: no es un ERP, no es un CRM, el proceso tiene dueño. Primer comentario pendiente de su sí. | Primer comentario aprobado por Sandra el 15 dic.",
+ "primer_comentario_aprobado_el": "2026-12-15"
 }
