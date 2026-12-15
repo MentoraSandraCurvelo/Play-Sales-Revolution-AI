@@ -6,3 +6,4 @@
 - Reglas: no nombrar Alcaldía de Valledupar ni MetLife; ningún dato de clientes; único emoji ⭕ (pedido de Demetri para esta pieza).
 - Texto: caption.txt, pendiente del sí de Sandra. Fecha propuesta: mar 15 dic, 6:30 p. m.
 - PUBLICADO por Sandra el lun 14 dic (no el mar 15). Medir 24 h: mar 15.
+- 15 dic: Sandra confirma que TikTok NO reclamó la música (Pixabay). Sin problema.
