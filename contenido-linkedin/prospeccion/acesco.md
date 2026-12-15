@@ -2,7 +2,7 @@
 
 - Origen: conversación de Sandra con Luis Felipe (Acesco) en LinkedIn. Él la remitió a Luis (lcamargo@acesco.com).
 - 11 dic 2026, 12:37 p. m.: Sandra envió el correo "⭕️Sistema agéntico en procesos de Acesco, conversación con Luis Felipe" con fechas mié 16 10:00 a. m. o jue 17 10:30 a. m.
-- 15 dic 2026: Sandra aprobó el recordatorio con nueva fecha (mié 16 2:00 p. m. o jue 17 10:30 a. m.). Quedó como borrador de respuesta en Outlook; no se pudo enviar por API porque el hilo lleva imágenes de la firma. Lo envía Sandra desde Outlook.
+- 15 dic 2026: recordatorio corregido (las fechas mié 16 2:00 p. m. y jue 17 10:30 a. m. se ocuparon). Nuevo borrador en Outlook: vie 18 10:00 a. m. o lun 21 10:00 a. m. Lo envía Sandra desde Outlook (el hilo lleva imágenes de la firma).
 - Seguimiento: revisar respuesta el jue 17 dic en la mañana.
 
 ## Mensaje para Luis Felipe (LinkedIn)

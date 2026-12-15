@@ -1,0 +1,27 @@
+{
+ "id": "vie-18-recap",
+ "estado": "pendiente",
+ "aprobado_por": null,
+ "aprobado_el": null,
+ "programado_bogota": "2026-12-18 07:30",
+ "archivo_video": "contenido-linkedin/recap-2026/recap-2026-v7.mp4",
+ "titulo_video": "IAM™ Recap 2026",
+ "portada": "contenido-linkedin/recap-2026/v7/portada-recap-2026.jpg",
+ "urn": null,
+ "video": null,
+ "payload": {
+  "author": "urn:li:person:tsJbwdb3B2",
+  "commentary": "2026 no lo medí en tarimas. Lo medí en horas devueltas a los equipos.\n\nEste fue el año en que la inteligencia artificial empresarial dejó de ser una conferencia y se volvió un proceso: línea base, mapeo del proceso real, niveles 1, 2 y 3, y agentes que ejecutan con reglas y control.\n\nAuditorios, salas de juntas, talleres, paneles y mentorías. En cada espacio la misma pregunta: ¿cuántas horas se le van hoy a tu equipo en tareas que se repiten?\n\nGracias a cada empresa y a cada líder que se atrevió a medir antes de automatizar.\n\n2027 viene con más agentes y menos excusas.\n\n⭕ ¿Qué fue lo que más te enseñó este año?\n\n{hashtag|\\#|IAEmpresarial} {hashtag|\\#|AgentesIA} {hashtag|\\#|InteligenciaArtificial} {hashtag|\\#|IAM} {hashtag|\\#|IAMIntelligence}",
+  "visibility": "PUBLIC",
+  "distribution": {
+   "feedDistribution": "MAIN_FEED",
+   "targetEntities": [],
+   "thirdPartyDistributionChannels": []
+  },
+  "lifecycleState": "PUBLISHED",
+  "isReshareDisabledByAuthor": false
+ },
+ "primer_comentario": "Si en 2027 quieres que tu equipo comercial entre en enero vendiendo con agentes de IA y no planeando, escríbeme por mensaje y lo conversamos.",
+ "primer_comentario_estado": "pendiente",
+ "nota": "15 dic: fecha confirmada por Sandra (vie 18, 7:30 a. m.). Video v7 aprobado el 14 dic. Falta el sí de Sandra al texto y al primer comentario."
+}
