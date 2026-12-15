@@ -389,3 +389,6 @@ Cada vez que en el 📌 ACUMULADO SANDRA quede algo por pegar en Chrome, se escr
 - Clientes: máximo 1 comentario por semana a Comfacesar y 1 a Drummond, siempre con el sí de Sandra antes de publicar.
 - Bruno: Sandra le pidió pausar las invitaciones (98 pendientes en la semana del 7 al 13 dic).
 - El cambio en la rutina de las 3:05 p. m. necesita la aprobación de Sandra desde el MacBook Air (2). Prompt nuevo: contenido-linkedin/rutinas/rutina-305pm-v2.txt
+
+## Regla 72 (15 dic 2026, Sandra): la regla 10-20-70 de BCG en todo lo de IA
+En propuestas, mensajes de prospección, posts y comentarios de IA empresarial se usa la regla 10-20-70 de BCG (Boston Consulting Group): el esfuerzo de un proyecto de IA va 10 % a los algoritmos, 20 % a la tecnología y los datos y 70 % a las personas y los procesos. Se presenta siempre como "la regla 10-20-70 de BCG" o "BCG lo plantea así", nunca como "un estudio demostró", porque es una regla práctica de BCG y no una medición. Fuentes: bcg.com, "Five Rules for Fixing AI in Business" (2022) y la página de servicios de IA de BCG. No se le ponen frases textuales a BCG ni a personas de BCG.
