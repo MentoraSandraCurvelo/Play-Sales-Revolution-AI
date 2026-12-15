@@ -1,0 +1,7 @@
+@font-face{font-family:I;src:url(/usr/share/fonts/opentype/inter/Inter-Regular.otf)}
+@font-face{font-family:IB;src:url(/usr/share/fonts/opentype/inter/Inter-Bold.otf)}
+@font-face{font-family:IX;src:url(/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:#141414;color:#fff;font-family:I;overflow:hidden;position:relative}
+.brand{position:absolute;left:90px;right:90px;bottom:64px;display:flex;justify-content:space-between;align-items:center;font-family:IB;font-size:26px;letter-spacing:.08em}
+.brand small{font-family:I;font-size:22px;opacity:.65;letter-spacing:.02em}
