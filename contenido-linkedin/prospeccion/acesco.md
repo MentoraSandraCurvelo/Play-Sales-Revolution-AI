@@ -6,7 +6,7 @@
 - Seguimiento: revisar respuesta el jue 17 dic en la mañana.
 
 ## Mensaje de respaldo para Luis Felipe (LinkedIn), solo si Luis no contesta
-Pendiente del sí de Sandra antes de enviarlo.
+APROBADO por Sandra el 15 dic 2026. Se envía solo si Luis no ha respondido al jue 17 dic 8:10 a. m.
 
 > Luis Felipe, gracias otra vez por conectarme con Luis. Le escribí el jueves 11 con la propuesta de los 3 niveles y todavía no logramos cuadrar la hora; me imagino que diciembre lo tiene a mil.
 >
