@@ -1330,8 +1330,8 @@ td.n .pc{display:inline-block;font:italic 400 14px/1.2 var(--body);color:#71717A
     var SX=[
       {team:'Brief y editorial',ag:'Agente de brief',lv:'N2',who:'Editorial',what:'Brief completo, reparto y 4 textos base',n:5,
        ba:'Antes: el brief va y vuelve hasta estar completo · Con el agente: completo, repartido y con textos base en una sola vuelta'},
-      {team:'Diseño y publicidad',ag:'Agente de piezas',lv:'N2',who:'Diseño y publicidad',what:'1 pieza madre en 8 formatos, dentro del manual',n:8,
-       ba:'Antes: cada formato se diseña desde cero, ≈1.250 piezas al mes · Con el agente: una pieza madre se vuelve 8 formatos y el diseñador solo ajusta'},
+      {team:'Diseño y publicidad',ag:'Agente de piezas',lv:'N2',who:'Diseño y publicidad',what:'1 pieza principal en 8 formatos, dentro del manual',n:8,
+       ba:'Antes: cada formato se diseña desde cero, ≈1.250 piezas al mes · Con el agente: una pieza principal se vuelve 8 formatos y el diseñador solo ajusta'},
       {team:'Mercadeo relacional',ag:'Agente de segmentación',lv:'N2',who:'Mercadeo relacional',what:'4 segmentos, 3 canales, envío en borrador',n:4,
        ba:'Antes: segmentar y escribir cada versión a mano · Con el agente: una versión por segmento y canal, lista para aprobar el mismo día'},
       {team:'Mercadeo digital',ag:'Agente de parrilla',lv:'N2',who:'Mercadeo digital',what:'Parrilla de la semana y copy propio por red',n:5,
@@ -1353,14 +1353,14 @@ td.n .pc{display:inline-block;font:italic 400 14px/1.2 var(--body);color:#71717A
           '<div>'+I('<div class="mail"><div class="mh"><span class="mdot"></span><b>Nuevo brief</b><i>08:02</i></div><p><b>De:</b> Línea de eventos <em>(ejemplo)</em></p><p><b>Asunto:</b> Campaña media maratón de los empresarios</p><p class="mb">Necesitamos correo a afiliados, piezas para redes y un comunicado para abrir inscripciones.</p><div class="att"><span>Brief.pdf</span><span>Datos del evento.xlsx</span></div></div>')+
           '<ul class="sx-chk">'+f.map(function(x){ return '<li class="sx-i'+(x[1]===2?' ask':'')+'">'+x[0]+(x[1]===2?' <b>· pedido a la línea en 1 vuelta</b>':'')+'</li>'; }).join('')+'</ul></div>'+
           '<div><p class="sx-k">Reparto automático con fecha</p>'+
-          [['Editorial','Textos base','hoy'],['Diseño y publicidad','Pieza madre y formatos','mañana'],['Mercadeo relacional','Envío segmentado','jueves'],['Mercadeo digital','Parrilla de redes','jueves'],['Prensa','Comunicado y kit','viernes']].map(function(r){ return I('<span class="sx-route"><b>'+r[0]+'</b><span>'+r[1]+'</span><i>'+r[2]+'</i></span>'); }).join('')+
+          [['Editorial','Textos base','hoy'],['Diseño y publicidad','Pieza principal y formatos','mañana'],['Mercadeo relacional','Envío segmentado','jueves'],['Mercadeo digital','Parrilla de redes','jueves'],['Prensa','Comunicado y kit','viernes']].map(function(r){ return I('<span class="sx-route"><b>'+r[0]+'</b><span>'+r[1]+'</span><i>'+r[2]+'</i></span>'); }).join('')+
           '<p class="sx-k" style="margin-top:10px">Textos base para todos</p><div class="tb">'+
           [['Asunto','Tu equipo corre con la Cámara'],['Titular','La media maratón de los empresarios'],['Copy','Corre por una ciudad que emprende'],['Llamado','Inscríbete antes del cierre']].map(function(r){ return I('<span><i>'+r[0]+'</i>'+r[1]+'</span>'); }).join('')+
           '</div></div></div>';
       }
       if(i===1){
         return '<div class="g2 pzg">'+
-          '<div><p class="sx-k">1 · La pieza madre se arma dentro del manual</p><div class="mother">'+
+          '<div><p class="sx-k">1 · La pieza principal se arma dentro del manual</p><div class="mother">'+
             I('<div class="ly bg"></div>','l1')+I('<span class="ly k21b">21K</span>','l2')+I('<div class="ly tt"><b>La media maratón de los empresarios</b><span>Inscribe a tu equipo</span></div>','l3')+I('<img class="ly lg" src="'+LW+'" alt="Logo de la Cámara de Comercio de Bogotá">','l4')+
           '</div><div class="rules">'+['Paleta del manual','Tipografía','Zona de protección del logo','Texto legal'].map(function(t){ return I('<span class="sx-ok">'+t+'</span>'); }).join('')+'</div></div>'+
           '<div><p class="sx-k">2 · Se vuelve 8 formatos en segundos</p><div class="fmts">'+
@@ -1368,7 +1368,7 @@ td.n .pc{display:inline-block;font:italic 400 14px/1.2 var(--body);color:#71717A
           '</div><p class="sx-k" style="margin-top:10px">3 · Los equipos sacan sus piezas de la biblioteca</p><div class="dl">'+
             [['MR','Mercadeo relacional','descargó el cabezote de correo'],['MD','Mercadeo digital','descargó post, historia y LinkedIn'],['PR','Prensa','descargó la pieza de evento']].map(function(r){ return I('<span><b class="av">'+r[0]+'</b><span><b>'+r[1]+'</b> '+r[2]+'</span></span>'); }).join('')+
           '</div></div></div>'+
-          I('<div class="scale"><span class="big" data-to="1250">0</span><span>piezas al mes hoy en Diseño y publicidad <em>(dato de la reunión)</em>. Las sencillas parten de una pieza madre; las campañas complejas siguen con el equipo y la agencia.</span></div>');
+          I('<div class="scale"><span class="big" data-to="1250">0</span><span>piezas al mes hoy en Diseño y publicidad <em>(dato de la reunión)</em>. Las sencillas parten de una pieza principal; las campañas complejas siguen con el equipo y la agencia.</span></div>');
       }
       if(i===2){
         var dots=''; for(var d=0;d<60;d++){ var sg=d<24?'a':d<40?'b':d<52?'c':d<58?'d':'x'; dots+='<i class="'+sg+'" style="--d:'+(d*18)+'ms"></i>'; }
@@ -1401,7 +1401,7 @@ td.n .pc{display:inline-block;font:italic 400 14px/1.2 var(--body);color:#71717A
     }
     function fin(){
       return '<div class="fin"><p class="sx-k">Lo que salió de una sola campaña, con 5 aprobaciones humanas</p><div class="fg">'+
-        [['1','brief completo en una vuelta'],['4','textos base para todos los equipos'],['8','formatos desde una pieza madre'],['4','versiones por segmento y canal'],['5','publicaciones en la parrilla'],['1','comunicado con kit de prensa']].map(function(r){ return I('<div><b data-to="'+r[0]+'">0</b><span>'+r[1]+'</span></div>'); }).join('')+
+        [['1','brief completo en una vuelta'],['4','textos base para todos los equipos'],['8','formatos desde una pieza principal'],['4','versiones por segmento y canal'],['5','publicaciones en la parrilla'],['1','comunicado con kit de prensa']].map(function(r){ return I('<div><b data-to="'+r[0]+'">0</b><span>'+r[1]+'</span></div>'); }).join('')+
         '</div>'+I('<p class="fl">Esto es <b>una</b> campaña. Hoy el equipo produce ≈1.250 piezas al mes. En los 2 meses, cada persona de los 4 equipos aprende a hacer esto con sus propias campañas, para que ese volumen deje de depender de diseñar cada pieza desde cero.</p>')+'</div>';
     }
     var relay=root.querySelector('#sxRelay'), stage=root.querySelector('#sxOut'), inbox=root.querySelector('#sxInbox'),

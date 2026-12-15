@@ -14,7 +14,7 @@ Lectura en voz alta. Entre corchetes va lo que haces en pantalla.
 
 **Agente 2 · Piezas**
 [Toca el 2]
-"Este es el que más impacto tiene para ti. Me contaste que el equipo produce cerca de 1.250 piezas al mes. Aquí el agente arma una pieza madre por capas: fondo, titular, logo de la Cámara, llamado a la acción, y la revisa contra el manual de marca: paleta, tipografía, zona de protección del logo y texto legal. De esa pieza salen 8 formatos en segundos: post, historia, pantalla, banner, LinkedIn, cabezote de correo, WhatsApp y evento. Y abajo ves a los equipos sacando sus piezas de la biblioteca. El diseñador ya no empieza desde cero: ajusta y aprueba. Las campañas complejas siguen con tu equipo y la agencia."
+"Este es el que más impacto tiene para ti. Me contaste que el equipo produce cerca de 1.250 piezas al mes. Aquí el agente arma la pieza principal, la cabeza de toda la campaña, por capas: fondo, titular, logo de la Cámara, llamado a la acción, y la revisa contra el manual de marca: paleta, tipografía, zona de protección del logo y texto legal. De esa pieza salen 8 formatos en segundos: post, historia, pantalla, banner, LinkedIn, cabezote de correo, WhatsApp y evento. Y abajo ves a los equipos sacando sus piezas de la biblioteca. El diseñador ya no empieza desde cero: ajusta y aprueba. Las campañas complejas siguen con tu equipo y la agencia."
 
 **Agente 3 · Mercadeo relacional**
 [Toca el 3]
