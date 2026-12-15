@@ -16,3 +16,4 @@ Fuente: VTT "⭕️Ultracem _ Julián Vásquez _ Reunión Presencial _ Barranqui
 - 4 dic: propuesta de 1 página lista (propuesta-1-pagina-ultracem.pdf). VTT movido en Dropbox a 3-Clientes/3. Pipeline/Ultracem. Recordatorio mié 9 dic 8:00 a. m. (puente festivo).
 - 4 dic: Sandra APROBÓ la propuesta de 1 página.
 - 9 dic: PDF actualizado a '1 hora por Teams' (regla 66). Recordatorio de WhatsApp a Julián mostrado a Sandra.
+- 15 dic: Sandra siente que Julián perdió el impulso (varios mensajes sin respuesta). Claude propone WhatsApp para retomar en enero con Iveth y tecnología, con salida fácil si cambiaron las prioridades. Pendiente que Sandra lo envíe.
