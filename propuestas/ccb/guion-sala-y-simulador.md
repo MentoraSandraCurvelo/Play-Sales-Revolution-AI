@@ -22,7 +22,7 @@ Lectura en voz alta. Entre corchetes va lo que haces en pantalla.
 
 **Agente 4 · Mercadeo digital**
 [Toca el 4]
-"Aquí se arma la parrilla de la semana: red, día, hora y pieza. Y fíjate en los celulares: cada red tiene su propio copy, porque no es lo mismo LinkedIn que una historia de Instagram. El equipo revisa y publica."
+"Aquí se arma la parrilla de la semana: red, día, hora y pieza. Y a la derecha ves cómo se vería la misma publicación en LinkedIn, en Instagram y en Facebook. La imagen es la misma, pero el texto cambia en cada red: en LinkedIn va más formal, en Instagram más corto y cercano. Ese ajuste lo hace el agente, no una persona copiando y pegando. El equipo revisa y publica."
 
 **Agente 5 · Prensa**
 [Toca el 5]
