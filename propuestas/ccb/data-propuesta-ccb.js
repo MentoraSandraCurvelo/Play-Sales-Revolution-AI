@@ -62,7 +62,7 @@
     document.querySelectorAll('#simulador .ctl button').forEach(function(b){ b.addEventListener('click',function(){
       var k=b.getAttribute('data-k'), d=+b.getAttribute('data-d');
       bump='';
-      if(k==='a'){ st.a=cl(st.a+d,3,6); st.p=cl(st.p,st.a*3,cap(st.a)); }
+      if(k==='a'){ st.a=cl(st.a+d,3,6); st.p=Math.round(st.a*7.5); }
       if(k==='p'){ var np=st.p+d;
         if(np>cap(st.a) && st.a<6){ st.a++; bump='Con '+np+' personas se pasa la tolerancia de '+cap(st.a-1)+': se abre un equipo más, +$12.000.000.'; }
         st.p=cl(np,st.a*3,cap(st.a)); }
