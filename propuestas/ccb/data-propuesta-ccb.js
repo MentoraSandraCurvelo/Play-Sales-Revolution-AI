@@ -36,7 +36,8 @@
           ['PRENSA'],['Comunicados de prensa','Prensa',5,4,8,62,+3],['Ruedas de prensa y medios','Prensa',4,1,2,41,+1]];
   function SIM(){
     var FIJO=28300000, AREA=12000000, B={a:4,p:30,g:5,t:50}, st={a:4,p:30,g:5,t:50};
-    function cap(a){ return Math.round(a*7.5)+4; }
+    function base(a){ return 30+(a-4)*7; }
+    function cap(a){ return base(a)+4; }
     var bump='';
     function pe(n){ return '$'+Math.round(n).toLocaleString('es-CO'); }
     function $(i){ return document.getElementById(i); }
@@ -53,7 +54,7 @@
       if(st.g>5) av='Con '+st.g+' agentes el precio es el mismo: los agentes adicionales no cuestan más.';
       else if(bump) av=bump;
       else if(st.p>=cap(st.a) && st.a===6) av='Tope de la propuesta: '+cap(6)+' personas en 6 equipos.';
-      else if(st.p>Math.round(st.a*7.5)) av='Dentro de la tolerancia: hasta '+cap(st.a)+' personas por el mismo valor. Con la persona '+(cap(st.a)+1)+' se abre otro equipo.';
+      else if(st.p>base(st.a)) av='Dentro de la tolerancia: hasta '+cap(st.a)+' personas por el mismo valor. Con la persona '+(cap(st.a)+1)+' se abre otro equipo.';
       else if(st.a===6) av='Tope de la propuesta: 6 equipos.'; else if(st.a===3) av='Piso de la propuesta: 3 equipos.';
       else if(st.a>4) av='Por encima de los 4 equipos de Comunicaciones.'; else if(st.a<4) av='Con menos equipos baja solo el variable: el componente fijo se mantiene en $28.300.000.';
       $('sAv').textContent=av;
@@ -62,7 +63,7 @@
     document.querySelectorAll('#simulador .ctl button').forEach(function(b){ b.addEventListener('click',function(){
       var k=b.getAttribute('data-k'), d=+b.getAttribute('data-d');
       bump='';
-      if(k==='a'){ st.a=cl(st.a+d,3,6); st.p=Math.round(st.a*7.5); }
+      if(k==='a'){ st.a=cl(st.a+d,3,6); st.p=base(st.a); }
       if(k==='p'){ var np=st.p+d;
         if(np>cap(st.a) && st.a<6){ st.a++; bump='Con '+np+' personas se pasa la tolerancia de '+cap(st.a-1)+': se abre un equipo más, +$12.000.000.'; }
         st.p=cl(np,st.a*3,cap(st.a)); }
