@@ -10,7 +10,7 @@ Lectura en voz alta. Entre corchetes va lo que haces en pantalla.
 
 **Agente 1 · Brief**
 [Toca el 1]
-"Arrancamos donde arranca todo: el correo de la línea pidiendo la campaña. El agente revisa ese brief contra los 7 datos que tu equipo necesita. Mira los dos en amarillo: faltaban la fecha de salida y quién aprueba. El agente los pide de una vez, en una sola vuelta. Se acabó el ir y venir de correos. Con el brief completo, reparte el trabajo a cada equipo con su fecha y escribe los textos base. Todos arrancan del mismo mensaje. Editorial aprueba, y seguimos."
+"Primero llega la solicitud: el correo de la línea que pide la campaña. El agente revisa ese brief contra los 7 datos que tu equipo necesita. Mira los dos en amarillo: faltaban la fecha de salida y quién aprueba. El agente los pide de una vez, en una sola vuelta. Se acabó el ir y venir de correos. Con el brief completo, reparte el trabajo a cada equipo con su fecha y escribe los textos base. Todos arrancan del mismo mensaje. Editorial aprueba, y seguimos."
 
 **Agente 2 · Piezas**
 [Toca el 2]
