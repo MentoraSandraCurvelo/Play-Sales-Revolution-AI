@@ -19,3 +19,18 @@ Perfil: 452 seguidores (447 el 9 nov), 3.677 me gusta, 32 videos.
 | La IA sin rodeos (Claude) | 4902 |
 | Las empresas que entienden la IA como sistema | 6227 |
 | Casos de éxito | 11.9K |
+
+## Reporte de Chrome (TikTok Studio), mar 15 dic 2026 ~5:00 p. m.
+| Dato | Recap 2026 | 4 formas |
+|---|---|---|
+| Publicado | 14/12 11:41 | 2/12 08:51 (miércoles) |
+| Duración | 1:00 | 0:55 |
+| Visualizaciones | 135 | 163 (corte 14/12) |
+| Tiempo promedio | 3.71 s | 3.52 s |
+| Vieron completo | 0.8% | 1% |
+| Me gusta | 3 | 5 |
+| Comentarios / compartidos / guardados / seguidores | 0 / 0 / 0 / 0 | 0 / 0 / 0 / 0 |
+| La mayoría se fue en | 0:01 | 0:02 |
+| Para ti | 92.4% | 89.6% |
+Recap: sin aviso de música ni derechos; audio "sonido original"; público.
+Lectura: TikTok sí los muestra (90% viene de Para ti), pero la gente se va en el segundo 1 a 2. Los 2 abren con un título o pantalla fija, sin Sandra hablando. Los que mejor van (Panel 570, Humo 549, 5 ajustes 541) abren con Sandra hablando a cámara.
