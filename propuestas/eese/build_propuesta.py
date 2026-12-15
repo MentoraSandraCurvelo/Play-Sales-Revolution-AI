@@ -425,7 +425,7 @@ S.append(section('dark reveal', '''  <div style="padding:26px 28px 6px"><h2 styl
     </div>
   </div>
   <div class="ichips"><span>≈ $307.000 + IVA por sesión</span><span>Todo queda en EESE</span><span>Diciembre y estabilización sin costo</span><span>50% en diciembre · 50% el 16 de febrero</span></div>
-  <p class="src" style="padding:10px 28px 20px"><b style="color:#fff">Vigencia de la propuesta: hasta el 31 de diciembre de 2026.</b></p>'''))
+  <p class="src" style="padding:10px 28px 20px"><b style="color:#fff">Vigencia de la propuesta: hasta el 10 de enero de 2027.</b></p>'''))
 
 # 15 De dónde sale
 S.append(section('reveal anim', '  ' + bar('De dónde sale el valor: del total a la sesión') + '''
@@ -500,7 +500,7 @@ S.append(section('dark reveal', '  ' + bar('Qué se decide ahora: tres cosas, en
       <div class="card k"><span class="big">02</span><p><b>La firma y el anticipo en diciembre</b></p><p>50% a la firma del contrato para reservar las fechas y arrancar con la dirección.</p></div>
       <div class="card k"><span class="big">03</span><p><b>La fecha del kickoff</b></p><p>Presencial o virtual, antes de las vacaciones del equipo, para sensibilizar a todos.</p></div>
     </div>
-    <p class="roi" style="margin:0"><b>Inversión:</b> $33.800.000 + IVA · 50% a la firma en diciembre y 50% el 16 de febrero de 2027 con el Acta de Avance firmada por Karen · Vigencia hasta el 31 de diciembre de 2026.</p>
+    <p class="roi" style="margin:0"><b>Inversión:</b> $33.800.000 + IVA · 50% a la firma en diciembre y 50% el 16 de febrero de 2027 con el Acta de Avance firmada por Karen · Vigencia hasta el 10 de enero de 2027.</p>
   </div>"""))
 
 # 17 Cierre
@@ -526,7 +526,7 @@ S.append(section('dark reveal', '''  <div class="close">
       <div class="cc"><span>WhatsApp <b>+57 316 532 7227</b></span><span><b>sandracurvelo@iamlatam.co</b></span><span><b>iamlatam.co</b></span></div>
     </div>
   </div>
-  <div class="foot"><img src="{{GLOBITO}}" alt="">Propuesta vigente hasta el 31 de diciembre de 2026 · Sandra Curvelo · Founder &amp; CSO, IAM™ · linkedin.com/in/sandra-curvelo-iam · iamlatam.co</div>'''))
+  <div class="foot"><img src="{{GLOBITO}}" alt="">Propuesta vigente hasta el 10 de enero de 2027 · Sandra Curvelo · Founder &amp; CSO, IAM™ · linkedin.com/in/sandra-curvelo-iam · iamlatam.co</div>'''))
 S[-1] = S[-1].replace('<span class="pageno"></span>', '<span class="pageno" style="color:#fff"></span>')
 
 
