@@ -395,3 +395,5 @@ En propuestas, mensajes de prospección, posts y comentarios de IA empresarial s
 
 ## Regla 73 (15 dic 2026, Sandra): hashtag #GobernanzaDeIA
 Todo post de Sandra que hable de IA lleva el hashtag #GobernanzaDeIA, además de los que ya lleva. No se pone en posts que no son de IA (por ejemplo, embajadores o social selling puro). Objetivo: que al buscar "gobernanza" en LinkedIn aparezcan sus publicaciones de IA. Los posts viejos se editan con Chrome desde la página de LinkedIn (la API no permitió leer los posts publicados el 15 dic).
+
+- (16 dic 2026, Sandra) NO se editan posts viejos para agregar el hashtag (riesgo de que LinkedIn lo lea como actividad rara). Solo aplica de aquí en adelante. El prompt de Chrome de editar 10 posts queda CANCELADO.
