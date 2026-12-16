@@ -397,3 +397,5 @@ En propuestas, mensajes de prospección, posts y comentarios de IA empresarial s
 Todo post de Sandra que hable de IA lleva el hashtag #GobernanzaDeIA, además de los que ya lleva. No se pone en posts que no son de IA (por ejemplo, embajadores o social selling puro). Objetivo: que al buscar "gobernanza" en LinkedIn aparezcan sus publicaciones de IA. Los posts viejos se editan con Chrome desde la página de LinkedIn (la API no permitió leer los posts publicados el 15 dic).
 
 - (16 dic 2026, Sandra) NO se editan posts viejos para agregar el hashtag (riesgo de que LinkedIn lo lea como actividad rara). Solo aplica de aquí en adelante. El prompt de Chrome de editar 10 posts queda CANCELADO.
+
+- (16 dic 2026) Chrome alcanzó a correr el prompt antes de la cancelación: agregó #GobernanzaDeIA a 6 posts viejos (7536046056682192896, 7536408446787665922, 7530610278892437504, 7538219172447846401, 7538002004770705408, 7537517891684962304); 7525899303865892864 y 7528073720507236352 ya lo tenían. Los posts 7535796733512134656 y ugcPost 7533260178981441536 NO se editan. Los posts 1, 2 y 5 quedan con #GobernanzaIA y #GobernanzaDeIA; no se tocan más.

@@ -1,0 +1,25 @@
+{
+  "id": "error-07",
+  "estado": "borrador",
+  "aprobado_por": null,
+  "aprobado_el": null,
+  "programado_bogota": "2026-12-25 15:00",
+  "imagen": "contenido-linkedin/imagenes/serie-error/error-07.jpg",
+  "alt": "Pancarta roja y negra de la serie ERROR número 7 de Sandra Curvelo. Arriba la palabra ERROR en grande. Frase equivocada tachada: \"Ya hicimos un curso de IA.\" Curso de IA terminado. El proceso sigue igual. IAM Inteligencia Artificial Empresarial.",
+  "primer_comentario": null,
+  "primer_comentario_estado": null,
+  "urn": null,
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "⭕ SERIE ERROR #07\n\n\"Ya hicimos un curso de IA.\"\n\nUn curso no cambia un proceso. Un proceso rediseñado sí.\n\nBCG lo plantea así con su regla 10-20-70: el 10 % del valor de la IA está en los algoritmos, el 20 % en la tecnología y el 70 % en las personas y los procesos.\n\nUn curso entrena a las personas, y eso suma. Pero si el proceso sigue igual, el lunes todos vuelven a trabajar como antes.\n\nLa gobernanza convierte lo aprendido en una forma nueva de trabajar.\n\n¿Qué cambió en tu empresa después del último curso de IA?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
+  },
+  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí."
+}

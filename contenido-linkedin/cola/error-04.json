@@ -1,0 +1,25 @@
+{
+  "id": "error-04",
+  "estado": "borrador",
+  "aprobado_por": null,
+  "aprobado_el": null,
+  "programado_bogota": "2026-12-22 15:00",
+  "imagen": "contenido-linkedin/imagenes/serie-error/error-04.jpg",
+  "alt": "Pancarta roja y negra de la serie ERROR número 4 de Sandra Curvelo. Arriba la palabra ERROR en grande. Frase equivocada tachada: \"Ya estamos usando IA.\" Ya usamos IA. Nadie sabe cuántas horas ahorra. IAM Inteligencia Artificial Empresarial.",
+  "primer_comentario": null,
+  "primer_comentario_estado": null,
+  "urn": null,
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "⭕ SERIE ERROR #04\n\n\"Ya estamos usando IA.\"\n\n¿Cuántas horas ahorran? Si no lo mides, solo lo estás probando.\n\nUsar IA no es lo mismo que ganar con IA. Un gimnasio lleno de gente que no se pesa nunca sabe si está funcionando.\n\nLo primero es la línea base: cuántas horas se le van hoy a cada área en tareas que se repiten. Sin ese número no hay forma de demostrar el retorno ni de defender el presupuesto.\n\nMedir también es gobernanza.\n\n¿Tu empresa puede decir hoy cuántas horas le ahorra la IA cada mes?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
+  },
+  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí."
+}

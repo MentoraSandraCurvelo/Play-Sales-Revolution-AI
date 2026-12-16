@@ -1,0 +1,25 @@
+{
+  "id": "error-08",
+  "estado": "borrador",
+  "aprobado_por": null,
+  "aprobado_el": null,
+  "programado_bogota": "2026-12-26 15:00",
+  "imagen": "contenido-linkedin/imagenes/serie-error/error-08.jpg",
+  "alt": "Pancarta roja y negra de la serie ERROR número 8 de Sandra Curvelo. Arriba la palabra ERROR en grande. Frase equivocada tachada: \"No tenemos tiempo para medir.\" Sin línea base. Sin forma de probar el ahorro. IAM Inteligencia Artificial Empresarial.",
+  "primer_comentario": null,
+  "primer_comentario_estado": null,
+  "urn": null,
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "⭕ SERIE ERROR #08\n\n\"No tenemos tiempo para medir.\"\n\nSi no mides antes, nunca vas a poder demostrar el ahorro.\n\nEs como empezar una dieta sin pesarte: en 3 meses te sientes mejor, pero no puedes probarlo, y cuando llega el comité de presupuesto nadie te cree.\n\nMedir la línea base toma poco comparado con lo que cuesta no tenerla. Es lo que convierte la IA de un gasto en una inversión.\n\nSin medición no hay gobernanza. Solo hay fe.\n\n¿Tu empresa midió las horas antes de implementar IA?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
+  },
+  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "error-01",
+  "estado": "borrador",
+  "aprobado_por": null,
+  "aprobado_el": null,
+  "programado_bogota": "2026-12-17 15:00",
+  "imagen": "contenido-linkedin/imagenes/serie-error/error-01.jpg",
+  "alt": "Pancarta roja y negra de la serie ERROR número 1 de Sandra Curvelo. Arriba la palabra ERROR en grande. Frase equivocada tachada: \"Ya compramos licencias de ChatGPT para todos.\" Licencias de ChatGPT para todos. Cero procesos rediseñados. IAM Inteligencia Artificial Empresarial.",
+  "primer_comentario": null,
+  "primer_comentario_estado": null,
+  "urn": null,
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "⭕ SERIE ERROR #01\n\n\"Ya compramos licencias de ChatGPT para todos.\"\n\nComprar licencias no es tener un proyecto de IA.\n\nEs como comprarle un carro último modelo a cada vendedor sin decirle a dónde tiene que ir. Gastaste, pero la venta no se movió.\n\nLa pregunta no es cuántas licencias tienes. Es qué proceso cambió, cuántas horas liberó y quién responde por ese resultado.\n\nEso es gobernanza: saber qué hace la IA, para qué y con qué reglas.\n\n¿En tu empresa alguien sabe cuántas licencias de IA se están pagando hoy?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
+  },
+  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí."
+}

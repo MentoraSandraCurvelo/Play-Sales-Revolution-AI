@@ -1,0 +1,25 @@
+{
+  "id": "error-05",
+  "estado": "borrador",
+  "aprobado_por": null,
+  "aprobado_el": null,
+  "programado_bogota": "2026-12-23 15:00",
+  "imagen": "contenido-linkedin/imagenes/serie-error/error-05.jpg",
+  "alt": "Pancarta roja y negra de la serie ERROR número 5 de Sandra Curvelo. Arriba la palabra ERROR en grande. Frase equivocada tachada: \"Que cada quien use la IA que quiera.\" Cada quien usa la IA que quiere. La información sale. IAM Inteligencia Artificial Empresarial.",
+  "primer_comentario": null,
+  "primer_comentario_estado": null,
+  "urn": null,
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "⭕ SERIE ERROR #05\n\n\"Que cada quien use la IA que quiera.\"\n\nSin gobernanza, tu información sale por la puerta de atrás.\n\nUn vendedor pega una propuesta en su cuenta personal. Otro sube la base de clientes para que la IA la ordene. Nadie lo hizo con mala intención, pero la información de la empresa ya salió.\n\nEs como dejar que cada empleado saque copias de las llaves de la oficina.\n\nGobernanza no es prohibir. Es definir qué se usa, con qué datos y bajo qué reglas.\n\n¿Tu empresa tiene reglas claras sobre qué información se puede poner en una IA?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
+  },
+  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí."
+}
