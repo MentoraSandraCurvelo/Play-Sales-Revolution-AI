@@ -1,26 +1,27 @@
 {
- "id": "mie-16-am",
- "estado": "aprobado",
- "aprobado_por": "Sandra",
- "aprobado_el": "2026-12-15",
- "programado_bogota": "2026-12-16 07:30",
- "imagen": "contenido-linkedin/imagenes/campana-procesos/mie16-habla-con-tecnologia.jpg",
- "alt": "Pieza en rojo y negro. Una burbuja de chat dice \"Eso háblalo con tecnología.\" tachada con un sello de ERROR. Debajo, en grande: La IA no es un ERP. No es un CRM. Es un tema de procesos. Y el proceso tiene dueño. Abajo, la ruta de un proyecto de IA: 1 Línea base, 2 Mapeo del proceso, 3 Gobernanza 1, 2 y 3, 4 Tecnología, que entra al final. Sandra Curvelo, IAM Inteligencia Artificial Empresarial.",
- "primer_comentario": "Y para quienes trabajan en tecnología: esto no es contra ustedes. Su parte es clave y sin ella nada escala. Pero entra cuando ya está claro qué se va a automatizar y con qué reglas. Primero el proceso, después la herramienta.",
- "primer_comentario_estado": "aprobado",
- "urn": null,
- "payload": {
-  "author": "urn:li:person:tsJbwdb3B2",
-  "commentary": "\"Eso háblalo con tecnología.\"\n\nEs la frase que más escucho cuando le propongo a un gerente llevar la IA a su empresa.\n\nY es el error más caro que están cometiendo los dueños y gerentes en Colombia.\n\nLa IA empresarial no es un ERP. No es un CRM. No es un software que se compra, se instala y se le entrega a sistemas.\n\nEs un tema de procesos. Y el proceso tiene dueño: el gerente comercial, el de operaciones, el financiero. No el de TI.\n\nAsí se ve un proyecto de IA bien hecho:\n\n⭕ Primero, la línea base: cuántas horas se le van hoy al equipo en tareas que se repiten.\n⭕ Después, el mapeo: cómo funciona el proceso en la realidad, no en el manual.\n⭕ Luego, la gobernanza: qué decide la persona, qué prepara la IA y qué ejecuta un agente. Nivel 1, 2 y 3.\n⭕ Y casi al final de la primera fase entra tecnología: licencias, accesos, seguridad.\n\nLa gobernanza nace en el proceso, no en el servidor.\n\nCuando le entregas la IA a tecnología, le estás entregando el volante a quien no conoce la ruta. Sabe cómo funciona el carro, pero no sabe a dónde tiene que llegar la venta.\n\nPor eso tantos proyectos de IA se quedan en piloto: se compró la herramienta, pero nadie rediseñó el trabajo.\n\nDueños y gerentes: la IA no se delega. Se lidera.\n\n¿En tu empresa, quién es el dueño de la IA: tecnología o el dueño del proceso?\n\n{hashtag|\\#|IAEmpresarial} {hashtag|\\#|AgentesIA} {hashtag|\\#|Gerencia} {hashtag|\\#|Procesos} {hashtag|\\#|IAM} {hashtag|\\#|GobernanzaDeIA}",
-  "visibility": "PUBLIC",
-  "distribution": {
-   "feedDistribution": "MAIN_FEED",
-   "targetEntities": [],
-   "thirdPartyDistributionChannels": []
+  "id": "mie-16-am",
+  "estado": "publicado",
+  "aprobado_por": "Sandra",
+  "aprobado_el": "2026-12-15",
+  "programado_bogota": "2026-12-16 07:30",
+  "imagen": "contenido-linkedin/imagenes/campana-procesos/mie16-habla-con-tecnologia.jpg",
+  "alt": "Pieza en rojo y negro. Una burbuja de chat dice \"Eso háblalo con tecnología.\" tachada con un sello de ERROR. Debajo, en grande: La IA no es un ERP. No es un CRM. Es un tema de procesos. Y el proceso tiene dueño. Abajo, la ruta de un proyecto de IA: 1 Línea base, 2 Mapeo del proceso, 3 Gobernanza 1, 2 y 3, 4 Tecnología, que entra al final. Sandra Curvelo, IAM Inteligencia Artificial Empresarial.",
+  "primer_comentario": "Y para quienes trabajan en tecnología: esto no es contra ustedes. Su parte es clave y sin ella nada escala. Pero entra cuando ya está claro qué se va a automatizar y con qué reglas. Primero el proceso, después la herramienta.",
+  "primer_comentario_estado": "aprobado",
+  "urn": "urn:li:share:7538944245987057665",
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "\"Eso háblalo con tecnología.\"\n\nEs la frase que más escucho cuando le propongo a un gerente llevar la IA a su empresa.\n\nY es el error más caro que están cometiendo los dueños y gerentes en Colombia.\n\nLa IA empresarial no es un ERP. No es un CRM. No es un software que se compra, se instala y se le entrega a sistemas.\n\nEs un tema de procesos. Y el proceso tiene dueño: el gerente comercial, el de operaciones, el financiero. No el de TI.\n\nAsí se ve un proyecto de IA bien hecho:\n\n⭕ Primero, la línea base: cuántas horas se le van hoy al equipo en tareas que se repiten.\n⭕ Después, el mapeo: cómo funciona el proceso en la realidad, no en el manual.\n⭕ Luego, la gobernanza: qué decide la persona, qué prepara la IA y qué ejecuta un agente. Nivel 1, 2 y 3.\n⭕ Y casi al final de la primera fase entra tecnología: licencias, accesos, seguridad.\n\nLa gobernanza nace en el proceso, no en el servidor.\n\nCuando le entregas la IA a tecnología, le estás entregando el volante a quien no conoce la ruta. Sabe cómo funciona el carro, pero no sabe a dónde tiene que llegar la venta.\n\nPor eso tantos proyectos de IA se quedan en piloto: se compró la herramienta, pero nadie rediseñó el trabajo.\n\nDueños y gerentes: la IA no se delega. Se lidera.\n\n¿En tu empresa, quién es el dueño de la IA: tecnología o el dueño del proceso?\n\n{hashtag|\\#|IAEmpresarial} {hashtag|\\#|AgentesIA} {hashtag|\\#|Gerencia} {hashtag|\\#|Procesos} {hashtag|\\#|IAM} {hashtag|\\#|GobernanzaDeIA}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
   },
-  "lifecycleState": "PUBLISHED",
-  "isReshareDisabledByAuthor": false
- },
- "nota": "15 dic: campaña procesos vs. tecnología, golpe 1. Texto y pieza aprobados por Sandra el 15 dic. Pide que se vea fuerte el mensaje: no es un ERP, no es un CRM, el proceso tiene dueño. Primer comentario pendiente de su sí. | Primer comentario aprobado por Sandra el 15 dic. | 15 dic: Sandra pidió agregar #GobernanzaDeIA (regla 73).",
- "primer_comentario_aprobado_el": "2026-12-15"
+  "nota": "15 dic: campaña procesos vs. tecnología, golpe 1. Texto y pieza aprobados por Sandra el 15 dic. Pide que se vea fuerte el mensaje: no es un ERP, no es un CRM, el proceso tiene dueño. Primer comentario pendiente de su sí. | Primer comentario aprobado por Sandra el 15 dic. | 15 dic: Sandra pidió agregar #GobernanzaDeIA (regla 73).",
+  "primer_comentario_aprobado_el": "2026-12-15",
+  "publicado_utc": "2026-12-16T12:32:55+00:00"
 }
