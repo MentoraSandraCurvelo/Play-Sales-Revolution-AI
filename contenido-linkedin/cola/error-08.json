@@ -1,8 +1,8 @@
 {
   "id": "error-08",
-  "estado": "borrador",
-  "aprobado_por": null,
-  "aprobado_el": null,
+  "estado": "aprobado",
+  "aprobado_por": "Sandra",
+  "aprobado_el": "2026-12-17",
   "programado_bogota": "2026-12-26 15:00",
   "imagen": "contenido-linkedin/imagenes/serie-error/error-08.jpg",
   "alt": "Pancarta roja y negra de la serie ERROR número 8 de Sandra Curvelo. Arriba la palabra ERROR en grande. Frase equivocada tachada: \"No tenemos tiempo para medir.\" Sin línea base. Sin forma de probar el ahorro. IAM Inteligencia Artificial Empresarial.",
@@ -21,5 +21,5 @@
     "lifecycleState": "PUBLISHED",
     "isReshareDisabledByAuthor": false
   },
-  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí."
+  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí. | Texto aprobado por Sandra 2026-12-17 07:53."
 }
