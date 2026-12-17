@@ -13,3 +13,8 @@ APROBADO por Sandra el 15 dic 2026 (versión 2: procesos y gerencia, no tecnolog
 > Te comparto algo que quizás no quedó claro en nuestra conversación: esto no es un proyecto de tecnología. No tocamos ningún sistema de información ni cambiamos el ERP. Es un trabajo de procesos y de gerencia: medimos cuántas horas se le van hoy al equipo en tareas que se repiten, dibujamos el proceso como funciona en la realidad, y definimos qué decide la persona y qué ejecuta la IA, con reglas y control por niveles.
 >
 > Por eso la conversación de fondo es con quien responde por los resultados del proceso, más que con quien administra los sistemas. ¿Tiene sentido que lo veamos tú y yo, o con quien lidere el área piloto, en una sesión de 1 hora? Si prefieres, lo retomamos en enero.
+
+## 17 dic 2026, 8:10 a. m. (seguimiento automático)
+- Outlook: el recordatorio a Luis salió el lun 15 dic a las 5:27 p. m. (vie 18 o lun 21, 10:00 a. m.). Sin respuesta de nadie de @acesco.com a esta hora.
+- Pendiente: que Sandra confirme si Chrome envió el mié 16 el mensaje a Luis Felipe y si respondió.
+- Siguiente paso propuesto: si nadie responde antes del vie 18 a las 10:00 a. m., no insistir en diciembre; retomar la 2.ª semana de enero.
