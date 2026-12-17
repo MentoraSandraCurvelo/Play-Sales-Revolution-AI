@@ -1,0 +1,23 @@
+# Plan semana 9 · lun 21 al dom 27 dic 2026 (PROPUESTA, estado: pendiente)
+Preparado el jue 17 dic 2026, 1:40 p. m. (hora Bogotá). Nada se programa sin el sí de Sandra.
+Semana de Navidad: ritmo más liviano. La serie ERROR (3:00 p. m.) ya está aprobada y lleva el peso de la semana.
+Festivo: vie 25 dic (Navidad). Moderación: sin Comfacesar esta semana.
+
+| Día | Hora | Pieza | Estado | Falta |
+|---|---|---|---|---|
+| Lun 21 | 7:30 | "El 70 %" (regla 10-20-70 de BCG) | aprobado | nada |
+| Lun 21 | 15:00 | ERROR #03 "Que eso lo lidere tecnología" | aprobado | nada |
+| Mar 22 | 7:30 | PROPUESTA: "Diciembre en finanzas: el cierre que se come las vacaciones" (horas del cierre contable, conciliaciones; proceso antes que herramienta) | pendiente | sí al tema, texto y pieza |
+| Mar 22 | 15:00 | ERROR #04 "Ya estamos usando IA" | aprobado | nada |
+| Mié 23 | 7:30 | PROPUESTA sector público (2 al mes): "En lo público, la IA también empieza por el proceso" (sin nombrar entidades) | pendiente | sí al tema, texto y pieza |
+| Mié 23 | 15:00 | ERROR #05 "Que cada quien use la IA que quiera" | aprobado | nada |
+| Jue 24 | 7:30 | Newsletter ed. 4 (carta al Niño Dios del gerente), borrador del 10 dic | borrador | decidir: jue 24 o jue 7 ene; portada e imágenes por hacer |
+| Jue 24 | 15:00 | ERROR #06 "Primero la gobernanza lista" | aprobado | nada |
+| Vie 25 | 7:30 | PROPUESTA: sin post (Navidad) | pendiente | sí de Sandra |
+| Vie 25 | 15:00 | ERROR #07 "Ya hicimos un curso de IA" | aprobado | nada |
+| Sáb 26 | 9:00 | PROPUESTA: sin post (sale ERROR #08 a las 3:00 p. m.) | pendiente | sí de Sandra |
+| Sáb 26 | 15:00 | ERROR #08 "No tenemos tiempo para medir" | aprobado | nada |
+| Dom 27 | 17:00 | PROPUESTA: cierre de la serie: "8 errores, 1 solo origen" (resumen de la serie y pregunta: ¿cuál de los 8 viste en tu empresa?) | pendiente | sí al tema y texto |
+
+Primeros comentarios: la serie ERROR no tiene; proponer 1 por post si Sandra quiere.
+Etiquetas (regla 32): solo el post de sector público podría llevar 3 a 5 organizaciones; proponer cuáles con el texto.
