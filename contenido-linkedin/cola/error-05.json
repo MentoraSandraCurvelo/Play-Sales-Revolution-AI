@@ -11,7 +11,7 @@
   "urn": null,
   "payload": {
     "author": "urn:li:person:tsJbwdb3B2",
-    "commentary": "⭕ SERIE ERROR #05\n\n\"Que cada quien use la IA que quiera.\"\n\nSin gobernanza, tu información sale por la puerta de atrás.\n\nUn vendedor pega una propuesta en su cuenta personal. Otro sube la base de clientes para que la IA la ordene. Nadie lo hizo con mala intención, pero la información de la empresa ya salió.\n\nEs como dejar que cada empleado saque copias de las llaves de la oficina.\n\nGobernanza no es prohibir. Es definir qué se usa, con qué datos y bajo qué reglas.\n\n¿Tu empresa tiene reglas claras sobre qué información se puede poner en una IA?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
+    "commentary": "⭕ SERIE ERROR #05\n\n\"Que cada quien use la IA que quiera.\"\n\nSin gobernanza, tu información sale por la puerta de atrás.\n\nAlguien de finanzas pega los estados financieros en su cuenta personal. Alguien de compras sube la lista de proveedores y precios para que la IA la compare. Nadie lo hizo con mala intención, pero la información de la empresa ya salió.\n\nEs como dejar que cada empleado saque copias de las llaves de la oficina.\n\nGobernanza no es prohibir. Es definir qué se usa, con qué datos y bajo qué reglas.\n\n¿Tu empresa tiene reglas claras sobre qué información se puede poner en una IA?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
     "visibility": "PUBLIC",
     "distribution": {
       "feedDistribution": "MAIN_FEED",
@@ -21,5 +21,5 @@
     "lifecycleState": "PUBLISHED",
     "isReshareDisabledByAuthor": false
   },
-  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí. | Texto aprobado por Sandra 2026-12-17 07:53."
+  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí. | Texto aprobado por Sandra 2026-12-17 07:53. | 17 dic: Sandra pidió que no todo sea ventas; se agregaron ejemplos de finanzas, compras, inventario y tesorería."
 }

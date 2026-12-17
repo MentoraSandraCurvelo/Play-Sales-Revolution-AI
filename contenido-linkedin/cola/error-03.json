@@ -11,7 +11,7 @@
   "urn": null,
   "payload": {
     "author": "urn:li:person:tsJbwdb3B2",
-    "commentary": "⭕ SERIE ERROR #03\n\n\"Que eso lo lidere tecnología.\"\n\nLa IA la lidera el dueño del proceso. Tecnología entra después.\n\nTecnología sabe cómo funciona el motor. El dueño del proceso sabe a dónde tiene que llegar el carro: cuánto se vende, cuánto se demora una propuesta, dónde se pierde el cliente.\n\nTecnología es clave para escalar, con licencias, accesos y seguridad. Pero si le entregas el liderazgo, le entregas el volante a quien no conoce la ruta.\n\nLa gobernanza de IA nace en el proceso, no en el servidor.\n\n¿En tu empresa, quién lidera la IA: tecnología o el dueño del proceso?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
+    "commentary": "⭕ SERIE ERROR #03\n\n\"Que eso lo lidere tecnología.\"\n\nLa IA la lidera el dueño del proceso. Tecnología entra después.\n\nTecnología sabe cómo funciona el motor. El dueño del proceso sabe a dónde tiene que llegar el carro: cuántos días toma el cierre contable, cuánto inventario se queda quieto en bodega, cuánto se demora una orden de compra, dónde se pierde un cliente.\n\nTecnología es clave para escalar, con licencias, accesos y seguridad. Pero si le entregas el liderazgo, le entregas el volante a quien no conoce la ruta.\n\nLa gobernanza de IA nace en el proceso, no en el servidor.\n\n¿En tu empresa, quién lidera la IA: tecnología o el dueño del proceso?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
     "visibility": "PUBLIC",
     "distribution": {
       "feedDistribution": "MAIN_FEED",
@@ -21,5 +21,5 @@
     "lifecycleState": "PUBLISHED",
     "isReshareDisabledByAuthor": false
   },
-  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí. | Texto aprobado por Sandra 2026-12-17 07:53."
+  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí. | Texto aprobado por Sandra 2026-12-17 07:53. | 17 dic: Sandra pidió que no todo sea ventas; se agregaron ejemplos de finanzas, compras, inventario y tesorería."
 }

@@ -11,7 +11,7 @@
   "urn": null,
   "payload": {
     "author": "urn:li:person:tsJbwdb3B2",
-    "commentary": "⭕ SERIE ERROR #02\n\n\"Ahora vamos a comprar Claude. Y Gemini.\"\n\n3 herramientas sin inventario no es estrategia. Es desorden.\n\nCada área compra la suya, nadie sabe quién tiene acceso a qué, y la información de clientes, precios y contratos termina repartida en 3 plataformas que nadie controla.\n\nEs como tener 3 bodegas sin kárdex: algo se va a perder y nadie se va a dar cuenta.\n\nAntes de la siguiente licencia, haz el inventario. La gobernanza de IA empieza por saber qué tienes.\n\n¿Cuántas herramientas de IA se usan hoy en tu empresa? ¿Alguien tiene la lista?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
+    "commentary": "⭕ SERIE ERROR #02\n\n\"Ahora vamos a comprar Claude. Y Gemini.\"\n\n3 herramientas sin inventario no es estrategia. Es desorden.\n\nCada área compra la suya, nadie sabe quién tiene acceso a qué, y la información de clientes, proveedores, flujo de caja y contratos termina repartida en 3 plataformas que nadie controla.\n\nEs como tener 3 bodegas sin kárdex: algo se va a perder y nadie se va a dar cuenta.\n\nAntes de la siguiente licencia, haz el inventario. La gobernanza de IA empieza por saber qué tienes.\n\n¿Cuántas herramientas de IA se usan hoy en tu empresa? ¿Alguien tiene la lista?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
     "visibility": "PUBLIC",
     "distribution": {
       "feedDistribution": "MAIN_FEED",
@@ -21,5 +21,5 @@
     "lifecycleState": "PUBLISHED",
     "isReshareDisabledByAuthor": false
   },
-  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí. | Texto aprobado por Sandra 2026-12-17 07:53."
+  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí. | Texto aprobado por Sandra 2026-12-17 07:53. | 17 dic: Sandra pidió que no todo sea ventas; se agregaron ejemplos de finanzas, compras, inventario y tesorería."
 }

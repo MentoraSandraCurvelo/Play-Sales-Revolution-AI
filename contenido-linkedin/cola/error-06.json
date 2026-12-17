@@ -11,7 +11,7 @@
   "urn": null,
   "payload": {
     "author": "urn:li:person:tsJbwdb3B2",
-    "commentary": "⭕ SERIE ERROR #06\n\n\"Primero compramos la herramienta y después vemos.\"\n\nPrimero el proceso. La herramienta es lo último.\n\nNadie compra la maquinaria antes de diseñar la planta. Pero con la IA pasa todos los días: se compra la plataforma y después se busca en qué usarla.\n\nEl orden que funciona: medir, mapear el proceso real, definir qué decide la persona y qué ejecuta la IA. Ahí sí, la herramienta.\n\nLa gobernanza va antes de la compra, no después.\n\n¿Qué compró primero tu empresa: la herramienta o el proceso rediseñado?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
+    "commentary": "⭕ SERIE ERROR #06\n\n\"Primero compramos la herramienta y después vemos.\"\n\nPrimero el proceso. La herramienta es lo último.\n\nNadie compra la maquinaria antes de diseñar la planta. Pero con la IA pasa todos los días: se compra la plataforma y después se busca en qué usarla.\n\nEl orden que funciona: medir, mapear el proceso real (por ejemplo, cómo se aprueba hoy un pago en tesorería), definir qué decide la persona y qué ejecuta la IA. Ahí sí, la herramienta.\n\nLa gobernanza va antes de la compra, no después.\n\n¿Qué compró primero tu empresa: la herramienta o el proceso rediseñado?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
     "visibility": "PUBLIC",
     "distribution": {
       "feedDistribution": "MAIN_FEED",
@@ -21,5 +21,5 @@
     "lifecycleState": "PUBLISHED",
     "isReshareDisabledByAuthor": false
   },
-  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí. | Texto aprobado por Sandra 2026-12-17 07:53."
+  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí. | Texto aprobado por Sandra 2026-12-17 07:53. | 17 dic: Sandra pidió que no todo sea ventas; se agregaron ejemplos de finanzas, compras, inventario y tesorería."
 }
