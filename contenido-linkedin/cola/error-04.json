@@ -11,7 +11,7 @@
   "urn": null,
   "payload": {
     "author": "urn:li:person:tsJbwdb3B2",
-    "commentary": "⭕ SERIE ERROR #04\n\n\"Ya estamos usando IA.\"\n\n¿Cuántas horas ahorran? Si no lo mides, solo lo estás probando.\n\nUsar IA no es lo mismo que ganar con IA. Un gimnasio lleno de gente que no se pesa nunca sabe si está funcionando.\n\nLo primero es la línea base: cuántas horas se le van hoy a cada área en tareas que se repiten. Sin ese número no hay forma de demostrar el retorno ni de defender el presupuesto.\n\nMedir también es gobernanza.\n\n¿Tu empresa puede decir hoy cuántas horas le ahorra la IA cada mes?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
+    "commentary": "⭕ SERIE ERROR #04\n\n\"Ya estamos usando IA.\"\n\n¿Cuántas horas ahorran? Si no lo mides, solo lo estás probando.\n\nUsar IA no es lo mismo que ganar con IA. Un gimnasio lleno de gente que no se pesa, nunca sabe si está funcionando.\n\nLo primero es la línea base: cuántas horas se le van hoy a cada área en tareas que se repiten. Sin ese número no hay forma de demostrar el retorno ni de defender el presupuesto.\n\nMedir también es gobernanza.\n\n¿Tu empresa puede decir hoy cuántas horas le ahorra la IA cada mes?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
     "visibility": "PUBLIC",
     "distribution": {
       "feedDistribution": "MAIN_FEED",
@@ -21,5 +21,5 @@
     "lifecycleState": "PUBLISHED",
     "isReshareDisabledByAuthor": false
   },
-  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí. | Texto aprobado por Sandra 2026-12-17 07:53."
+  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí. | Texto aprobado por Sandra 2026-12-17 07:53. | 17 dic: Sandra pidió coma en 'que no se pesa, nunca sabe'."
 }
