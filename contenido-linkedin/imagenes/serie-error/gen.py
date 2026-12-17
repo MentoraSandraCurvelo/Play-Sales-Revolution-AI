@@ -4,7 +4,7 @@ E=[
 ("Que eso lo lidere tecnología.","La IA la lidera el dueño del proceso. Tecnología entra después."),
 ("Ya estamos usando IA.","¿Cuántas horas ahorran? Si no lo mides, solo lo estás probando."),
 ("Que cada quien use la IA que quiera.","Sin gobernanza, tu información sale por la puerta de atrás."),
-("Primero compramos la herramienta y después vemos.","Primero el proceso. La herramienta es lo último."),
+("Primero hay que tener la gobernanza lista. Después implementamos la IA.","¿Gobernar qué, si todavía no sabes qué estás midiendo?"),
 ("Ya hicimos un curso de IA.","Un curso no cambia un proceso. Un proceso rediseñado sí."),
 ("No tenemos tiempo para medir.","Si no mides antes, nunca vas a poder demostrar el ahorro."),
 ]

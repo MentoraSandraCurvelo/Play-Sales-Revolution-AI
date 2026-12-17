@@ -1,17 +1,17 @@
 {
   "id": "error-06",
-  "estado": "aprobado",
-  "aprobado_por": "Sandra",
-  "aprobado_el": "2026-12-17",
+  "estado": "borrador",
+  "aprobado_por": null,
+  "aprobado_el": null,
   "programado_bogota": "2026-12-24 15:00",
   "imagen": "contenido-linkedin/imagenes/serie-error/error-06.jpg",
-  "alt": "Pancarta roja y negra de la serie ERROR número 6 de Sandra Curvelo. Arriba la palabra ERROR en grande. Frase equivocada tachada: \"Primero compramos la herramienta y después vemos.\" Se compró la herramienta. Nadie diseñó el proceso. IAM Inteligencia Artificial Empresarial.",
+  "alt": "Pancarta roja y negra de la serie ERROR número 6 de Sandra Curvelo. Arriba la palabra ERROR en grande. Frase equivocada tachada: \"Primero hay que tener la gobernanza lista. Después implementamos la IA.\" Corrección en un recuadro blanco: ¿Gobernar qué, si todavía no sabes qué estás midiendo? IAM Inteligencia Artificial Empresarial.",
   "primer_comentario": null,
   "primer_comentario_estado": null,
   "urn": null,
   "payload": {
     "author": "urn:li:person:tsJbwdb3B2",
-    "commentary": "⭕ SERIE ERROR #06\n\n\"Primero compramos la herramienta y después vemos.\"\n\nPrimero el proceso. La herramienta es lo último.\n\nNadie compra la maquinaria antes de diseñar la planta. Pero con la IA pasa todos los días: se compra la plataforma y después se busca en qué usarla.\n\nEl orden que funciona: medir, mapear el proceso real (por ejemplo, cómo se aprueba hoy un pago en tesorería), definir qué decide la persona y qué ejecuta la IA. Ahí sí, la herramienta.\n\nLa gobernanza va antes de la compra, no después.\n\n¿Qué compró primero tu empresa: la herramienta o el proceso rediseñado?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
+    "commentary": "⭕ SERIE ERROR #06\n\n\"Primero hay que tener la gobernanza lista. Después implementamos la IA.\"\n\n¿Gobernar qué, si todavía no sabes qué estás midiendo?\n\nMuchas empresas se quedan meses escribiendo políticas de IA para procesos que nunca han medido. Es como redactar el reglamento de una planta que todavía no se ha construido.\n\nEl orden que funciona arranca con una fase 1 de adopción y recuperación: el equipo usa la IA en tareas concretas y medimos cuántas horas recupera cada área. Las conciliaciones de tesorería, las cotizaciones de compras, el cierre contable, el conteo de inventario.\n\nCon esos datos en la mano entra la gobernanza: qué decide la persona, qué prepara la IA y qué ejecuta un agente. Nivel 1, 2 y 3.\n\nLa gobernanza no es el punto de partida. Es lo que convierte una prueba que funcionó en una forma de trabajar.\n\n¿Tu empresa está escribiendo reglas o midiendo resultados?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
     "visibility": "PUBLIC",
     "distribution": {
       "feedDistribution": "MAIN_FEED",
@@ -21,5 +21,5 @@
     "lifecycleState": "PUBLISHED",
     "isReshareDisabledByAuthor": false
   },
-  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí. | Texto aprobado por Sandra 2026-12-17 07:53. | 17 dic: Sandra pidió que no todo sea ventas; se agregaron ejemplos de finanzas, compras, inventario y tesorería."
+  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí. | Texto aprobado por Sandra 2026-12-17 07:53. | 17 dic: Sandra pidió que no todo sea ventas; se agregaron ejemplos de finanzas, compras, inventario y tesorería. | 17 dic: Sandra pidió el error de 'gobernanza antes de implementar'; reemplaza al #06 anterior (primero la herramienta). Texto nuevo en borrador, pendiente de su sí."
 }
