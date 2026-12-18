@@ -1,6 +1,6 @@
 {
   "id": "error-01",
-  "estado": "aprobado",
+  "estado": "publicado",
   "aprobado_por": "Sandra",
   "aprobado_el": "2026-12-17",
   "programado_bogota": "2026-12-17 15:00",
@@ -8,7 +8,7 @@
   "alt": "Pancarta roja y negra de la serie ERROR número 1 de Sandra Curvelo. Arriba la palabra ERROR en grande. Frase equivocada tachada: \"Ya compramos licencias de ChatGPT para todos.\" Licencias de ChatGPT para todos. Cero procesos rediseñados. IAM Inteligencia Artificial Empresarial.",
   "primer_comentario": null,
   "primer_comentario_estado": null,
-  "urn": null,
+  "urn": "urn:li:share:7539420582338007041",
   "payload": {
     "author": "urn:li:person:tsJbwdb3B2",
     "commentary": "⭕ SERIE ERROR #01\n\n\"Ya compramos licencias de ChatGPT para todos.\"\n\nComprar licencias no es tener un proyecto de IA.\n\nEs como comprarle un carro último modelo a cada empleado sin decirle a dónde tiene que ir. Gastaste, pero la empresa no se movió.\n\nLa pregunta no es cuántas licencias tienes. Es qué proceso cambió. ¿Finanzas cierra el mes más rápido? ¿Compras cotiza en menos tiempo? ¿Tesorería concilia sin copiar y pegar? ¿Cuántas horas se liberaron y quién responde por ese resultado?\n\nEso es gobernanza: saber qué hace la IA, para qué y con qué reglas.\n\n¿En tu empresa alguien sabe cuántas licencias de IA se están pagando hoy?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
@@ -21,5 +21,6 @@
     "lifecycleState": "PUBLISHED",
     "isReshareDisabledByAuthor": false
   },
-  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí. | Texto aprobado por Sandra 2026-12-17 07:53. | 17 dic: Sandra pidió que no todo sea ventas; se agregaron ejemplos de finanzas, compras, inventario y tesorería."
+  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí. | Texto aprobado por Sandra 2026-12-17 07:53. | 17 dic: Sandra pidió que no todo sea ventas; se agregaron ejemplos de finanzas, compras, inventario y tesorería.",
+  "publicado_utc": "2026-12-17T20:05:42+00:00"
 }
