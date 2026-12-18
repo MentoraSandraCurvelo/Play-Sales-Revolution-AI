@@ -1,28 +1,29 @@
 {
- "id": "vie-18-recap",
- "estado": "aprobado",
- "aprobado_por": "Sandra",
- "aprobado_el": "2026-12-15",
- "programado_bogota": "2026-12-18 07:30",
- "archivo_video": "contenido-linkedin/recap-2026/recap-2026-v7.mp4",
- "titulo_video": "IAM™ Recap 2026",
- "portada": "contenido-linkedin/recap-2026/v7/portada-recap-2026.jpg",
- "urn": null,
- "video": null,
- "payload": {
-  "author": "urn:li:person:tsJbwdb3B2",
-  "commentary": "En 2026 dejé de hablar de inteligencia artificial.\nEmpecé a medirla.\n\nEste fue el año en que la IA empresarial dejó de ser una conferencia y se volvió un proceso: línea base, mapeo del proceso real, niveles 1, 2 y 3, y agentes que ejecutan con reglas y control.\n\nAuditorios, salas de juntas, talleres, paneles y mentorías. En cada espacio la misma pregunta: ¿cuántas horas se le van hoy a tu equipo en tareas que se repiten?\n\nGracias a cada empresa y a cada líder que se atrevió a medir antes de automatizar.\n\n2027 viene con más agentes y menos excusas.\n\n⭕ ¿Qué fue lo que más te enseñó este año?\n\n{hashtag|\\#|IAEmpresarial} {hashtag|\\#|AgentesIA} {hashtag|\\#|InteligenciaArtificial} {hashtag|\\#|IAM} {hashtag|\\#|IAMIntelligence} {hashtag|\\#|GobernanzaDeIA}",
-  "visibility": "PUBLIC",
-  "distribution": {
-   "feedDistribution": "MAIN_FEED",
-   "targetEntities": [],
-   "thirdPartyDistributionChannels": []
+  "id": "vie-18-recap",
+  "estado": "publicado",
+  "aprobado_por": "Sandra",
+  "aprobado_el": "2026-12-15",
+  "programado_bogota": "2026-12-18 07:30",
+  "archivo_video": "contenido-linkedin/recap-2026/recap-2026-v7.mp4",
+  "titulo_video": "IAM™ Recap 2026",
+  "portada": "contenido-linkedin/recap-2026/v7/portada-recap-2026.jpg",
+  "urn": "urn:li:ugcPost:7539668683439136768",
+  "video": "urn:li:video:D4E10AQE4KoDAueeKkQ",
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "En 2026 dejé de hablar de inteligencia artificial.\nEmpecé a medirla.\n\nEste fue el año en que la IA empresarial dejó de ser una conferencia y se volvió un proceso: línea base, mapeo del proceso real, niveles 1, 2 y 3, y agentes que ejecutan con reglas y control.\n\nAuditorios, salas de juntas, talleres, paneles y mentorías. En cada espacio la misma pregunta: ¿cuántas horas se le van hoy a tu equipo en tareas que se repiten?\n\nGracias a cada empresa y a cada líder que se atrevió a medir antes de automatizar.\n\n2027 viene con más agentes y menos excusas.\n\n⭕ ¿Qué fue lo que más te enseñó este año?\n\n{hashtag|\\#|IAEmpresarial} {hashtag|\\#|AgentesIA} {hashtag|\\#|InteligenciaArtificial} {hashtag|\\#|IAM} {hashtag|\\#|IAMIntelligence} {hashtag|\\#|GobernanzaDeIA}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
   },
-  "lifecycleState": "PUBLISHED",
-  "isReshareDisabledByAuthor": false
- },
- "primer_comentario": "Y si tu empresa ya decidió que 2027 es el año de la IA, un consejo: no empieces por la herramienta. Empieza por medir cuántas horas se le van hoy a cada área. Lo demás viene después.",
- "primer_comentario_estado": "aprobado",
- "nota": "15 dic: fecha confirmada por Sandra (vie 18, 7:30 a. m.). Video v7 aprobado el 14 dic. Falta el sí de Sandra al texto y al primer comentario. | 15 dic: Sandra aprobó texto con intro A y primer comentario enfocado en empresa. | 15 dic: Sandra pidió agregar #GobernanzaDeIA (regla 73).",
- "primer_comentario_aprobado_el": "2026-12-15"
+  "primer_comentario": "Y si tu empresa ya decidió que 2027 es el año de la IA, un consejo: no empieces por la herramienta. Empieza por medir cuántas horas se le van hoy a cada área. Lo demás viene después.",
+  "primer_comentario_estado": "aprobado",
+  "nota": "15 dic: fecha confirmada por Sandra (vie 18, 7:30 a. m.). Video v7 aprobado el 14 dic. Falta el sí de Sandra al texto y al primer comentario. | 15 dic: Sandra aprobó texto con intro A y primer comentario enfocado en empresa. | 15 dic: Sandra pidió agregar #GobernanzaDeIA (regla 73).",
+  "primer_comentario_aprobado_el": "2026-12-15",
+  "publicado_utc": "2026-12-18T12:31:34+00:00"
 }
