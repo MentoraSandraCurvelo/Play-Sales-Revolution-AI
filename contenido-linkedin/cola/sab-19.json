@@ -1,21 +1,23 @@
 {
- "id": "sab-19",
- "estado": "aprobado",
- "aprobado_por": "Sandra",
- "aprobado_el": "2026-12-10",
- "programado_bogota": "2026-12-19 09:00",
- "primer_comentario": "Decidir es más difícil que comprar. Por eso casi todas las empresas empiezan por comprar.",
- "payload": {
-  "author": "urn:li:person:tsJbwdb3B2",
-  "commentary": "Una lección de este año que me costó aprender:\n\nLa herramienta nunca fue el problema.\n\nEl problema era que nadie había decidido para qué la íbamos a usar.\n\nCuando una empresa decide primero y compra después, la IA deja de ser una promesa y se vuelve un resultado.\n\n¿Qué decisión tomarías hoy para que tu 2027 sea distinto?\n\n{hashtag|\\#|Liderazgo} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|IAM} {hashtag|\\#|IAMIntelligent} {hashtag|\\#|IAMInfluence} {hashtag|\\#|IAMCommercial} {hashtag|\\#|IAMSocial} {hashtag|\\#|IAMAmbassadors} {hashtag|\\#|GobernanzaDeIA}",
-  "visibility": "PUBLIC",
-  "distribution": {
-   "feedDistribution": "MAIN_FEED",
-   "targetEntities": [],
-   "thirdPartyDistributionChannels": []
+  "id": "sab-19",
+  "estado": "publicado",
+  "aprobado_por": "Sandra",
+  "aprobado_el": "2026-12-10",
+  "programado_bogota": "2026-12-19 09:00",
+  "primer_comentario": "Decidir es más difícil que comprar. Por eso casi todas las empresas empiezan por comprar.",
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "Una lección de este año que me costó aprender:\n\nLa herramienta nunca fue el problema.\n\nEl problema era que nadie había decidido para qué la íbamos a usar.\n\nCuando una empresa decide primero y compra después, la IA deja de ser una promesa y se vuelve un resultado.\n\n¿Qué decisión tomarías hoy para que tu 2027 sea distinto?\n\n{hashtag|\\#|Liderazgo} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|IAM} {hashtag|\\#|IAMIntelligent} {hashtag|\\#|IAMInfluence} {hashtag|\\#|IAMCommercial} {hashtag|\\#|IAMSocial} {hashtag|\\#|IAMAmbassadors} {hashtag|\\#|GobernanzaDeIA}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
   },
-  "lifecycleState": "PUBLISHED",
-  "isReshareDisabledByAuthor": false
- },
- "nota": " | 15 dic: Sandra pidió agregar #GobernanzaDeIA (regla 73)."
+  "nota": " | 15 dic: Sandra pidió agregar #GobernanzaDeIA (regla 73).",
+  "urn": "urn:li:share:7540054563328921600",
+  "publicado_utc": "2026-12-19T14:04:55+00:00"
 }
