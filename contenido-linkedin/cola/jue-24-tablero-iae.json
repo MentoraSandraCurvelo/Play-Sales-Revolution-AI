@@ -1,0 +1,29 @@
+{
+  "id": "jue-24-tablero-iae",
+  "estado": "borrador",
+  "aprobado_por": null,
+  "aprobado_el": null,
+  "programado_bogota": "2026-12-24 07:30",
+  "imagen": null,
+  "archivo_video": "contenido-linkedin/videos/tablero-iae/tablero-iae.mp4",
+  "portada": "contenido-linkedin/videos/tablero-iae/tablero-iae-portada.jpg",
+  "titulo_video": "IAE™: no mide licencias, mide lo que la IA te devuelve",
+  "video": null,
+  "alt": "Video del tablero IAE, Índice de Inteligencia Artificial Empresarial, con datos de ejemplo: IAE general 67 sobre 100, +26 puntos desde la línea base; 12 procesos mapeados, 9 con dueño, 7 con línea base y en IA, 186 horas recuperadas al mes; tabla por área (finanzas, compras, inventario, tesorería, ventas) con nivel de IA y horas; evolución del índice de la semana 1 a la 9. Cierre: Comprar IA no es usar IA.",
+  "primer_comentario": null,
+  "primer_comentario_estado": null,
+  "urn": null,
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "Comprar IA no es usar IA.\n\nY usar IA tampoco es lo mismo que recuperar horas.\n\nLa mayoría de las empresas que conozco pueden decirte cuántas licencias pagan. Muy pocas pueden decirte cuántas horas les devuelve la IA cada mes, área por área.\n\nPor eso creamos el IAE™, el Índice de Inteligencia Artificial Empresarial. No mide licencias. Mide lo que la IA te devuelve.\n\nAsí se ve el tablero:\n\n⭕ Cuántos procesos están mapeados y cuántos tienen dueño.\n⭕ Cuántos tienen línea base, porque sin línea base no hay forma de probar el ahorro.\n⭕ En qué nivel de IA está cada área: nivel 1, la persona decide; nivel 2, la IA prepara y la persona revisa; nivel 3, un agente ejecuta con reglas.\n⭕ Cuántas horas recupera cada área al mes.\n⭕ Cómo evoluciona el índice semana a semana.\n\nEs como el tablero de un avión. El piloto no vuela mirando el motor, vuela mirando los instrumentos. Un gerente tampoco debería gobernar la IA por intuición.\n\nLa regla 10-20-70 de BCG lo plantea así: el 70 % del esfuerzo está en las personas y los procesos. Este tablero mide justamente ese 70 %.\n\nLos datos del video son de ejemplo, con áreas y cifras ficticias, para mostrar cómo se lee.\n\n¿Tu empresa sabe hoy cuántas horas le devuelve la IA cada mes?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Productividad} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
+  },
+  "nota": "21 dic: Sandra pidió publicar solo el tablero IAE animado esta semana. Propuesto jue 24 7:30 a. m. Video y texto pendientes de su sí. Antes de publicar: subir el video con subir_video.py."
+}

@@ -1,0 +1,77 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Tablero IAE</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800;900&family=Outfit:wght@400;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#fff;color:#141414;font-family:"Outfit",Arial,sans-serif}
+.pf{font-family:"Playfair Display",Georgia,serif;font-weight:900}
+.eb{font:700 22px "Outfit";letter-spacing:3px;color:#d4141c;text-transform:uppercase}
+.wrap{position:absolute;inset:0;padding:60px 64px}
+.fade{opacity:0;transform:translateY(18px);transition:all .7s}.fade.on{opacity:1;transform:none}
+h1{font:900 64px/1.04 "Playfair Display",Georgia,serif;margin-top:12px}
+.top{display:grid;grid-template-columns:380px 1fr;gap:22px;margin-top:34px}
+.big{background:#141414;color:#fff;border-radius:16px;padding:26px 28px}
+.big .n{font:900 150px/1 "Playfair Display",serif}.big .n span{font-size:44px;color:#999}
+.big .l{font-size:20px;color:#ccc;margin-top:4px}
+.big .d{display:inline-block;margin-top:14px;background:#d4141c;color:#fff;font-weight:700;font-size:19px;padding:5px 14px;border-radius:6px;opacity:0;transition:opacity .5s}.big .d.on{opacity:1}
+.kp{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.k{border:2px solid #141414;border-radius:14px;padding:16px 18px}.k .n{font:900 62px/1 "Playfair Display",serif}.k .l{font-size:18px;color:#444;margin-top:4px}
+.k.r{background:#d4141c;border-color:#d4141c;color:#fff}.k.r .l{color:#fff}
+table{width:100%;border-collapse:collapse;margin-top:30px;font-size:24px}
+th{font-size:15px;letter-spacing:2px;text-transform:uppercase;color:#777;text-align:left;padding:8px 10px;border-bottom:3px solid #141414}
+td{padding:15px 10px;border-bottom:1px solid #e3e3e3;vertical-align:middle}
+tr.row{opacity:0;transform:translateX(-60px);transition:all .6s}tr.row.on{opacity:1;transform:none}
+.lv{display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;border-radius:7px;font-weight:700;font-size:17px;margin-right:4px;background:#eee;color:#aaa;transition:all .4s}
+.lv.on1{background:#141414;color:#fff}.lv.on2{background:#7a0a0f;color:#fff}.lv.on3{background:#d4141c;color:#fff}
+.bar{height:16px;background:#eee;border-radius:8px;overflow:hidden;width:170px;display:inline-block;vertical-align:middle;margin-right:10px}
+.bar i{display:block;height:100%;width:0;background:#d4141c;transition:width 1.4s ease}
+.hn{font-weight:700;display:inline-block;width:40px}
+.ev{margin-top:34px;opacity:0;transition:opacity .6s}.ev.on{opacity:1}.ev .bars{display:flex;align-items:flex-end;gap:14px;height:170px;margin-top:14px;border-bottom:3px solid #141414}.ev .b{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}.ev .b i{display:block;width:100%;height:0;background:#141414;border-radius:6px 6px 0 0;transition:height .9s ease}.ev .b:last-child i{background:#d4141c}.ev .b span{font-size:16px;font-weight:700;margin-bottom:6px;opacity:0;transition:opacity .4s}.ev .w{display:flex;gap:14px;margin-top:8px}.ev .w div{flex:1;text-align:center;font-size:14px;color:#777}
+.foot{position:absolute;left:64px;right:64px;bottom:44px;display:flex;justify-content:space-between;font-size:17px;color:#777}
+.end{position:absolute;inset:0;background:#141414;color:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 80px;gap:26px;opacity:0;transition:opacity .8s}.end.on{opacity:1}
+</style></head><body>
+<div class="wrap">
+<div class="fade" id="t"><div class="eb">IAE™ · Índice de Inteligencia Artificial Empresarial</div>
+<h1>No mide licencias.<br><span style="color:#d4141c">Mide lo que la IA te devuelve.</span></h1></div>
+<div class="top fade" id="tp">
+<div class="big"><div class="n"><span id="iae" style="font-size:inherit;color:#fff">41</span><span> / 100</span></div><div class="l">IAE™ general de la empresa</div><div class="d" id="dl">▲ +26 puntos desde la línea base</div></div>
+<div class="kp">
+<div class="k"><div class="n" data-to="12">0</div><div class="l">procesos mapeados</div></div>
+<div class="k"><div class="n" data-to="9">0</div><div class="l">con dueño</div></div>
+<div class="k"><div class="n" data-to="7">0</div><div class="l">con línea base y en IA</div></div>
+<div class="k r"><div class="n" data-to="186">0</div><div class="l">horas recuperadas al mes</div></div>
+</div></div>
+<table id="tb">
+<tr><th>Área</th><th>Procesos</th><th>Dueño</th><th>Nivel de IA</th><th>Horas / mes</th></tr>
+<tr class="row"><td><b>Finanzas</b></td><td>3</td><td>3</td><td data-l="2"><span class="lv">1</span><span class="lv">2</span><span class="lv">3</span></td><td><span class="bar"><i data-w="96"></i></span><span class="hn">52</span></td></tr>
+<tr class="row"><td><b>Compras</b></td><td>2</td><td>2</td><td data-l="1"><span class="lv">1</span><span class="lv">2</span><span class="lv">3</span></td><td><span class="bar"><i data-w="44"></i></span><span class="hn">24</span></td></tr>
+<tr class="row"><td><b>Inventario</b></td><td>2</td><td>1</td><td data-l="1"><span class="lv">1</span><span class="lv">2</span><span class="lv">3</span></td><td><span class="bar"><i data-w="33"></i></span><span class="hn">18</span></td></tr>
+<tr class="row"><td><b>Tesorería</b></td><td>2</td><td>1</td><td data-l="3"><span class="lv">1</span><span class="lv">2</span><span class="lv">3</span></td><td><span class="bar"><i data-w="70"></i></span><span class="hn">38</span></td></tr>
+<tr class="row"><td><b>Ventas</b></td><td>3</td><td>2</td><td data-l="1"><span class="lv">1</span><span class="lv">2</span><span class="lv">3</span></td><td><span class="bar"><i data-w="100"></i></span><span class="hn">54</span></td></tr>
+</table>
+<div class="ev" id="ev"><div class="eb" style="font-size:17px;color:#141414">Evolución del IAE™ · semana 1 a semana 9</div><div class="bars"><div class="b"><span>41</span><i data-h="27"></i></div><div class="b"><span>44</span><i data-h="35"></i></div><div class="b"><span>47</span><i data-h="42"></i></div><div class="b"><span>50</span><i data-h="50"></i></div><div class="b"><span>54</span><i data-h="60"></i></div><div class="b"><span>57</span><i data-h="67"></i></div><div class="b"><span>61</span><i data-h="77"></i></div><div class="b"><span>64</span><i data-h="85"></i></div><div class="b"><span>67</span><i data-h="92"></i></div></div><div class="w"><div>S1</div><div>S2</div><div>S3</div><div>S4</div><div>S5</div><div>S6</div><div>S7</div><div>S8</div><div>S9</div></div></div>
+<div class="foot fade" id="ft"><span>Datos de ejemplo · áreas y cifras ficticias</span><span>Sandra Curvelo · IAM™</span></div>
+</div>
+<div class="end" id="end">
+<div class="eb">IAE™</div>
+<div class="pf" style="font-size:78px;line-height:1.05">Comprar IA<br>no es usar IA.</div>
+<div style="font-size:32px;color:#ccc;line-height:1.4">El IAE™ mide, proceso por proceso, cuántas horas te devuelve la IA. Así el dueño gobierna con datos, no con opiniones.</div>
+<div style="font-size:22px;color:#888">Sandra Curvelo · IAM™ Inteligencia Artificial Empresarial · #GobernanzaDeIA</div>
+</div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+function count(el,from,to,ms){const t0=performance.now();(function f(){const k=Math.min(1,(performance.now()-t0)/ms);el.textContent=Math.round(from+(to-from)*k*(2-k));if(k<1)requestAnimationFrame(f)})()}
+window.run=function(){
+ setTimeout(()=>$('#t').classList.add('on'),200);
+ setTimeout(()=>$('#tp').classList.add('on'),1200);
+ setTimeout(()=>{$$('.k .n').forEach((n,i)=>setTimeout(()=>count(n,0,+n.dataset.to,1600),i*350))},1800);
+ setTimeout(()=>{$$('tr.row').forEach((r,i)=>setTimeout(()=>{r.classList.add('on');
+   const td=r.querySelector('td[data-l]'),L=+td.dataset.l,s=td.querySelectorAll('.lv');
+   for(let j=0;j<L;j++)setTimeout(()=>s[j].classList.add('on'+(j+1)),500+j*350);
+   const b=r.querySelector('.bar i');setTimeout(()=>b.style.width=b.dataset.w+'%',400)},i*700))},3800);
+ setTimeout(()=>{count($('#iae'),41,67,2600);$('#ev').classList.add('on');$$('.ev .b').forEach((b,i)=>setTimeout(()=>{b.querySelector('i').style.height=b.querySelector('i').dataset.h+'%';b.querySelector('span').style.opacity=1},i*280))},7800);
+ setTimeout(()=>$('#dl').classList.add('on'),10400);
+ setTimeout(()=>$('#ft').classList.add('on'),10800);
+ setTimeout(()=>$('#end').classList.add('on'),15500);
+ setTimeout(()=>window.done=true,21000);
+}
+</script></body></html>
