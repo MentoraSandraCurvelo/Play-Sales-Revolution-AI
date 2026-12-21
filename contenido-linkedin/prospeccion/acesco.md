@@ -18,3 +18,8 @@ APROBADO por Sandra el 15 dic 2026 (versión 2: procesos y gerencia, no tecnolog
 - Outlook: el recordatorio a Luis salió el lun 15 dic a las 5:27 p. m. (vie 18 o lun 21, 10:00 a. m.). Sin respuesta de nadie de @acesco.com a esta hora.
 - Pendiente: que Sandra confirme si Chrome envió el mié 16 el mensaje a Luis Felipe y si respondió.
 - Siguiente paso propuesto: si nadie responde antes del vie 18 a las 10:00 a. m., no insistir en diciembre; retomar la 2.ª semana de enero.
+
+## 21 dic 2026 (reporte de Chrome, solo lectura)
+- El mensaje de LinkedIn NO salió. Chrome reporta que quien remitió a Sandra con Luis aparece como Felipe Gonzalez Garza, Presidente Ejecutivo de Acesco (no "Luis Felipe"). Último mensaje de Sandra a él: 11 dic.
+- Error en el texto aprobado: decía "el jueves 11"; el 11 dic 2026 fue viernes. El correo a Luis (lcamargo@acesco.com) sí salió el vie 11 dic a las 12:37 p. m. según Outlook.
+- Mensaje EN PAUSA en la Cola de Chrome hasta que Sandra confirme el nombre y apruebe la versión nueva. Propuesta: enviarlo la 2.ª semana de enero.
