@@ -1,0 +1,25 @@
+{
+  "id": "mie-23-publico",
+  "estado": "borrador",
+  "aprobado_por": null,
+  "aprobado_el": null,
+  "programado_bogota": "2026-12-23 07:30",
+  "imagen": "contenido-linkedin/imagenes/sector-publico-proceso/publico-proceso.jpg",
+  "alt": "Pancarta negra y roja de Sandra Curvelo. Título: En lo público, la IA también empieza por el proceso. Tabla con proceso, dueño y nivel de IA: respuesta a PQRSD, atención al ciudadano, nivel 2; estudios previos, contratación, nivel 2; informes de supervisión, supervisor del contrato, nivel 2; decisiones sobre derechos, servidor público, nivel 1. Frase: La IA prepara, el servidor público revisa y firma. Recuadros: 70 % del esfuerzo está en las personas y los procesos, la regla 10-20-70 de BCG; el IAE mide las horas que la IA le devuelve a cada dependencia.",
+  "primer_comentario": "Una aclaración que siempre hago con las entidades: los datos se trabajan anonimizados y cumpliendo la Ley 1581 de 2012 de protección de datos personales. Ninguna respuesta al ciudadano sale sin la revisión y la firma de un servidor público.",
+  "primer_comentario_estado": "borrador",
+  "urn": null,
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "En una entidad pública, la primera pregunta sobre IA suele ser la misma que en una empresa:\n\n\"¿Qué herramienta compramos?\"\n\nY la respuesta también es la misma: esa no es la primera pregunta.\n\nEn lo público hay una ventaja que muchas empresas no tienen. El dueño del proceso casi siempre existe en el papel: el manual de funciones dice quién responde. Lo que casi nunca existe es el proceso dibujado como funciona en la realidad, con sus correos de ida y vuelta, sus firmas pendientes y sus archivos paralelos.\n\nAhí empieza la IA:\n\n⭕ Respuesta a PQRSD: la IA clasifica, calcula el plazo y propone el borrador. Atención al ciudadano revisa y responde.\n⭕ Estudios previos: la IA arma el primer borrador con la información del área. Contratación ajusta y aprueba.\n⭕ Informes de supervisión: la IA cruza soportes contra obligaciones. El supervisor revisa y firma.\n⭕ Decisiones sobre derechos del ciudadano: ninguna sale sin la firma de un servidor público.\n\nEs como una carrera de relevos entre dependencias. La IA no corre la carrera. Evita que el testigo se caiga en cada entrega.\n\nLa regla 10-20-70 de BCG lo plantea así: el 70 % del esfuerzo está en las personas y los procesos. En lo público pesa todavía más, porque cada hora que se recupera es una hora que vuelve al ciudadano.\n\nPor eso medimos con el IAE™, el Índice de Inteligencia Artificial Empresarial: no cuenta licencias, cuenta las horas que la IA le devuelve a cada dependencia.\n\nLa gobernanza de la IA en lo público no se escribe en un documento antes de empezar. Se define proceso por proceso, con su dueño y con datos.\n\nSi trabajas en una entidad pública: ¿qué proceso de tu dependencia se come más horas cada semana?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|SectorPublico} {hashtag|\\#|GobiernoDigital} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|IAM}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
+  },
+  "nota": "21 dic: post de sector público de la semana 9 (tema aprobado por Sandra). Sin nombrar entidades (nunca la Alcaldía de Valledupar). Sin cifras de clientes. Borrador pendiente de su sí. ERROR #05 sale ese día a las 3:00 p. m."
+}
