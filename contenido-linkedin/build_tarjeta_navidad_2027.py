@@ -87,7 +87,8 @@ TREE = (
     '<rect x="188" y="292" width="24" height="22" rx="3" fill="#C00000"/>'
     '</svg>')
 
-HTML = f"""<!doctype html>
+def render(KICK, MSG, WISH):
+  return f"""<!doctype html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -106,7 +107,7 @@ body{{min-height:100vh;display:flex;align-items:center;justify-content:center;pa
   box-shadow:0 30px 70px -30px rgba(0,0,0,.45);display:flex;flex-direction:column;position:relative}}
 /* banda negra */
 .top{{position:relative;background:radial-gradient(120% 90% at 50% 0%,#1d1d1f 0%,var(--negro) 62%);
-  color:#fff;height:372px;overflow:hidden;display:flex;flex-direction:column;align-items:center}}
+  color:#fff;height:372px;flex-shrink:0;overflow:hidden;display:flex;flex-direction:column;align-items:center}}
 .brand{{position:absolute;top:18px;left:20px;display:flex;align-items:center;gap:8px;z-index:3}}
 .brand img{{width:30px;height:auto}}
 .brand b{{font-family:var(--head);font-weight:700;font-size:19px;letter-spacing:.5px}}
@@ -159,9 +160,9 @@ html.png .mid{{padding-bottom:0}}html.png .card{{width:540px;height:675px;border
     <div class="h1">Feliz <span>Navidad</span></div>
   </section>
   <section class="mid">
-    <div class="k">Gracias por este 2026</div>
-    <p class="msg">Gracias por abrirnos las puertas de tu empresa y de tu equipo, por creer en una nueva forma de trabajar y por construir con nosotros cada logro de este año. <b>Lo mejor que nos dejó 2026 fuiste tú.</b></p>
-    <p class="wish">Que 2027 llegue con salud, unión <span>y grandes sueños cumplidos.</span></p>
+    <div class="k">{KICK}</div>
+    <p class="msg">{MSG}</p>
+    <p class="wish">{WISH}</p>
   </section>
   <footer class="sig">
     <img class="ph" src="{FOTO}" alt="Sandra Curvelo">
@@ -174,5 +175,20 @@ html.png .mid{{padding-bottom:0}}html.png .card{{width:540px;height:675px;border
 </body>
 </html>
 """
-OUT.write_text(HTML, encoding="utf-8")
-print("ok", OUT, len(HTML))
+VARIANTES = {
+    # Base instalada: clientes con proyecto ejecutado o en curso
+    "tarjeta-navidad-2027.html": (
+        "Gracias por este 2026",
+        "Gracias por abrirnos las puertas de tu empresa y de tu equipo, por creer en una nueva forma de trabajar y por construir con nosotros cada logro de este año. <b>Lo mejor que nos dejó 2026 fuiste tú.</b>",
+        "Que 2027 llegue con salud, unión <span>y grandes sueños cumplidos.</span>"),
+    # Cotizaciones sobre la mesa: aun no son clientes, gratitud por el tiempo y la conversacion
+    "tarjeta-navidad-2027-conversaciones.html": (
+        "Gracias por tu confianza",
+        "Gracias por tu tiempo, por escucharnos y por abrirnos un espacio en tu agenda este año. <b>Cada conversación contigo nos dejó ideas y ganas de seguir creando.</b>",
+        "Que 2027 llegue con salud, unión <span>y grandes planes cumplidos.</span>"),
+}
+for name, (k, m, w) in VARIANTES.items():
+    out = ROOT / "contenido-linkedin" / name
+    html = render(k, m, w)
+    out.write_text(html, encoding="utf-8")
+    print("ok", out, len(html))
