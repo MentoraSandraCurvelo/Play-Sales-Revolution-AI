@@ -9,7 +9,7 @@ Guía: newsletter/guia-procesos-con-dueno.html y .pdf ("Mapa de procesos con due
 Fuentes y verificación (21 dic 2026): regla 10-20-70 de BCG verificada en bcg.com (el 70 % para personas y procesos es igual en todas sus publicaciones; el orden del 10 y el 20 cambia entre artículos, por eso el texto solo usa el 70 %). Link de apoyo: https://www.bcg.com/publications/2026/scaling-ai-requires-new-processes-not-just-new-tools. No se citan funciones ni planes de herramientas. Sin cifras de clientes (regla 47). Sin citas textuales atribuidas a BCG (regla 72).
 ---
 ## Título
-Lo que nadie te dice de la IA: esto no es un proyecto de tecnología
+Lo que nadie te dice de la IA: en tu empresa, no es un proyecto de tecnología
 
 ## Texto
 Casi todas las conversaciones sobre IA en una empresa empiezan con la misma pregunta:

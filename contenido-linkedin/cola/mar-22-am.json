@@ -1,0 +1,25 @@
+{
+  "id": "mar-22-am",
+  "estado": "borrador",
+  "aprobado_por": null,
+  "aprobado_el": null,
+  "programado_bogota": "2026-12-22 07:30",
+  "imagen": "contenido-linkedin/imagenes/era-ejecucion/era-ejecucion.jpg",
+  "alt": "Pancarta negra y roja de Sandra Curvelo. Título: Se acabó la era de hablar de IA. Empieza la era de la ejecución. Dos columnas: IA personal, es generativa, te ayuda a ti; IA empresarial, es agéntica, trabaja dentro de un proceso, horas recuperadas por área, tiene un dueño que responde. Abajo: la regla 10-20-70 de BCG, el 70 % del esfuerzo está en las personas y los procesos.",
+  "primer_comentario": "La fuente de la regla 10-20-70 es Boston Consulting Group, que la plantea en sus publicaciones sobre IA: https://www.bcg.com/publications/2026/scaling-ai-requires-new-processes-not-just-new-tools",
+  "primer_comentario_estado": "borrador",
+  "urn": null,
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "Se acabó la era de hablar de IA.\n\nLlevamos años de charlas, webinars, conferencias y cursos de inteligencia artificial. Ya no más. Ahora empieza la era de la ejecución.\n\nY para ejecutar, lo primero es dejar de meter todo en la misma bolsa. La IA tiene 2 contextos completamente diferentes:\n\n⭕ La IA personal es generativa. Te ayuda a ti: escribir un correo, resumir un documento, preparar una presentación. La decides tú y se nota en tu día.\n\n⭕ La IA empresarial es agéntica. Trabaja dentro de un proceso: concilia la tesorería, compara las cotizaciones de compras, cruza el inventario, prepara las cuentas por pagar. Se mide en horas recuperadas por área y tiene un dueño que responde por lo que sale.\n\nEs como la diferencia entre manejar tu carro y administrar una flota de camiones. Los 2 tienen motor, pero el carro lo gobiernas tú y la flota necesita rutas, reglas y responsables.\n\nEl error que más veo: llevar a la empresa la lógica de la IA personal. Comprar licencias, dar un curso y esperar que \"la gente la use\".\n\nLa regla 10-20-70 de BCG lo plantea así: el 70 % del esfuerzo está en las personas y los procesos. Por eso la IA empresarial no es un proyecto de tecnología.\n\nSaber usar un chat de IA no es lo mismo que tener tu área de compras trabajando con agentes.\n\n¿Tu empresa sigue en la era de las charlas o ya pasó a la ejecución?\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|AgentesDeIA} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
+  },
+  "nota": "21 dic: idea de Sandra (se acabó la era de hablar de IA; IA empresarial agéntica vs IA personal generativa). Borrador pendiente de su sí. Propuesto para mar 22 dic 7:30 a. m. (ERROR #04 sale ese día a las 3:00 p. m.)."
+}
