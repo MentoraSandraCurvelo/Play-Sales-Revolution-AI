@@ -24,7 +24,7 @@ Etiquetas (regla 32): solo el post de sector público podría llevar 3 a 5 organ
 
 ## Actualización lun 21 dic 2026, 10:40 a. m. (Sandra)
 - Mar 22 7:30: el tema de cierre contable se cambió por "Se acabó la era de hablar de IA" (cola/mar-22-am.json), APROBADO.
-- Jue 24 7:30: newsletter pasa al jue 7 ene. En su lugar, post de Navidad (cola/jue-24-navidad.json), BORRADOR con imagen, pendiente del sí de Sandra.
+- Jue 24 7:30: newsletter pasa al jue 7 ene. En su lugar, post de Navidad (cola/jue-24-navidad.json), APROBADO (pieza y texto, 21 dic).
 - Mié 23 7:30: sector público, tema aprobado; falta texto y pieza.
 - Dom 27 17:00: cierre de la serie ERROR, tema aprobado; falta texto y pieza.
 - Vie 25 y sáb 26 en la mañana: sin post (aprobado).

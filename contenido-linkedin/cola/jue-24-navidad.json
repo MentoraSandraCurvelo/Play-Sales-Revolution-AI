@@ -1,8 +1,8 @@
 {
   "id": "jue-24-navidad",
-  "estado": "borrador",
-  "aprobado_por": null,
-  "aprobado_el": null,
+  "estado": "aprobado",
+  "aprobado_por": "Sandra",
+  "aprobado_el": "2026-12-21",
   "programado_bogota": "2026-12-24 07:30",
   "imagen": "contenido-linkedin/imagenes/navidad/navidad-2026.jpg",
   "alt": "Tarjeta navideña negra. En el centro de arriba cuelga, como una bola de Navidad, el logo rojo de burbuja con comillas de Sandra Curvelo con un gorro de Papá Noel. A los lados, adornos en forma de círculo rojo, blanco y vinotinto colgando, copos de nieve y un gorro rojo de Papá Noel sobre la letra F del título Feliz Navidad. Frase: Que las horas que nos devuelve la IA sean para quienes más queremos. Gracias por un año de procesos, de personas y de conversaciones que valieron la pena. Abajo, un arbolito hecho de círculos rojos y blancos con una estrella roja, y 2 regalos rojo y blanco. Sandra Curvelo, IAM Inteligencia Artificial Empresarial.",
@@ -21,6 +21,6 @@
     "lifecycleState": "PUBLISHED",
     "isReshareDisabledByAuthor": false
   },
-  "nota": "21 dic: Sandra pidió un post de Navidad 'bien bonito'. Propuesto jue 24 dic (Nochebuena) 7:30 a. m.; ERROR #06 sale ese día a las 3:00 p. m. Borrador pendiente de su sí. | 21 dic: Sandra pidió colores de Navidad (verde, rojo, dorado, negro); pieza rehecha. Excepción de paleta pedida por ella. | 21 dic: Sandra no quiso la versión verde y dorada (la vio infantil). Volvemos a la paleta corporativa con arbolito, gorro de Papá Noel, regalos y copos. | 21 dic: Sandra aprobó el diseño (\"me encanta\") y pidió el logo colgando como bolita con gorrito: hecho. Falta que confirme el texto. | 21 dic: PIEZA GRÁFICA APROBADA por Sandra (logo a la derecha, Navidad 2026 más arriba). Texto pendiente de su sí.",
+  "nota": "21 dic: Sandra pidió un post de Navidad 'bien bonito'. Propuesto jue 24 dic (Nochebuena) 7:30 a. m.; ERROR #06 sale ese día a las 3:00 p. m. Borrador pendiente de su sí. | 21 dic: Sandra pidió colores de Navidad (verde, rojo, dorado, negro); pieza rehecha. Excepción de paleta pedida por ella. | 21 dic: Sandra no quiso la versión verde y dorada (la vio infantil). Volvemos a la paleta corporativa con arbolito, gorro de Papá Noel, regalos y copos. | 21 dic: Sandra aprobó el diseño (\"me encanta\") y pidió el logo colgando como bolita con gorrito: hecho. Falta que confirme el texto. | 21 dic: PIEZA GRÁFICA APROBADA por Sandra (logo a la derecha, Navidad 2026 más arriba). Texto pendiente de su sí. | 21 dic: TEXTO APROBADO por Sandra (intro actual). Listo para jue 24 7:30 a. m. Sin primer comentario.",
   "imagen_aprobada": true
 }
