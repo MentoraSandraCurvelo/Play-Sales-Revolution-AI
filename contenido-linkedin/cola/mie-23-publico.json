@@ -1,13 +1,13 @@
 {
   "id": "mie-23-publico",
-  "estado": "borrador",
-  "aprobado_por": null,
-  "aprobado_el": null,
+  "estado": "aprobado",
+  "aprobado_por": "Sandra",
+  "aprobado_el": "2026-12-21",
   "programado_bogota": "2026-12-29 07:30",
   "imagen": "contenido-linkedin/imagenes/sector-publico-proceso/publico-proceso.jpg",
   "alt": "Pancarta negra y roja de Sandra Curvelo. Título: En lo público, la IA también empieza por el proceso. Tabla con proceso, dueño y nivel de IA: respuesta a PQRSD, atención al ciudadano, nivel 2; estudios previos, contratación, nivel 2; informes de supervisión, supervisor del contrato, nivel 2; decisiones sobre derechos, servidor público, nivel 1. Frase: La IA prepara, el servidor público revisa y firma. Recuadros: 70 % del esfuerzo está en las personas y los procesos, la regla 10-20-70 de BCG; el IAE mide las horas que la IA le devuelve a cada dependencia.",
   "primer_comentario": "Una aclaración que siempre hago con las entidades: los datos se trabajan anonimizados y cumpliendo la Ley 1581 de 2012 de protección de datos personales. Ninguna respuesta al ciudadano sale sin la revisión y la firma de un servidor público.",
-  "primer_comentario_estado": "borrador",
+  "primer_comentario_estado": "aprobado",
   "urn": null,
   "payload": {
     "author": "urn:li:person:tsJbwdb3B2",
@@ -21,5 +21,5 @@
     "lifecycleState": "PUBLISHED",
     "isReshareDisabledByAuthor": false
   },
-  "nota": "21 dic: post de sector público de la semana 9 (tema aprobado por Sandra). Sin nombrar entidades (nunca la Alcaldía de Valledupar). Sin cifras de clientes. Borrador pendiente de su sí. ERROR #05 sale ese día a las 3:00 p. m. | 21 dic: se mueve al mar 29 dic 7:30 a. m. porque Navidad toma el mié 23. Sigue en borrador."
+  "nota": "21 dic: post de sector público de la semana 9 (tema aprobado por Sandra). Sin nombrar entidades (nunca la Alcaldía de Valledupar). Sin cifras de clientes. Borrador pendiente de su sí. ERROR #05 sale ese día a las 3:00 p. m. | 21 dic: se mueve al mar 29 dic 7:30 a. m. porque Navidad toma el mié 23. Sigue en borrador. | 21 dic: APROBADO por Sandra (pieza, texto y primer comentario). Sale mar 29 dic 7:30 a. m., sin etiquetas."
 }
