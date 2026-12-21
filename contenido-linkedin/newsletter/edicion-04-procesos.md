@@ -7,6 +7,7 @@ Imágenes dentro del artículo (regla 15): ed04p-img1-duenos.jpg (fondo blanco),
 Video 2 (sección 5): ed04p-poc-cemento.mp4, prueba de concepto anónima de despachos de concreto (sector cemento, sin nombre de empresa, sin ciudades, datos y tiempos simulados; basada en el guion de POC del 1 dic). Pedido de Sandra 21 dic.
 Video en la mitad: ed04p-video-proceso.mp4 (del proceso al agente, en 5 pasos; colores azul y amarillo por pedido de Sandra; carátula propia ed04p-video-poster.jpg; incluye escena del IAE™ con cifras de ejemplo marcadas como ficticias)
 Guía: newsletter/guia-procesos-con-dueno.html y .pdf ("Mapa de procesos con dueño"), palabra clave DUEÑO. Si Sandra prefiere cierre con pregunta y sin guía, se quita el bloque.
+Anécdota confirmada por Sandra el 21 dic 2026: "Yo siempre respondo con otra: ¿Quién es el dueño de ese proceso? Casi siempre hay un silencio." Le pasa de verdad; se deja tal cual.
 Fuentes y verificación (21 dic 2026): regla 10-20-70 de BCG verificada en bcg.com (el 70 % para personas y procesos es igual en todas sus publicaciones; el orden del 10 y el 20 cambia entre artículos, por eso el texto solo usa el 70 %). Link de apoyo: https://www.bcg.com/publications/2026/scaling-ai-requires-new-processes-not-just-new-tools. No se citan funciones ni planes de herramientas. Sin cifras de clientes (regla 47). Sin citas textuales atribuidas a BCG (regla 72).
 ---
 ## Título
