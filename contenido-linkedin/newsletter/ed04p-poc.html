@@ -1,0 +1,135 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>POC despachos</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800;900&family=Outfit:wght@400;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1280px;height:720px;overflow:hidden;background:#f4f4f4;color:#141414;font-family:"Outfit",Arial,sans-serif}
+.sc{position:absolute;inset:0;opacity:0;transition:opacity .6s}.sc.on{opacity:1}
+.eb{font:700 15px "Outfit";letter-spacing:3px;color:#d4141c;text-transform:uppercase}
+h1{font:900 54px/1.05 "Playfair Display",Georgia,serif}h2{font:900 34px/1.1 "Playfair Display",Georgia,serif}
+.tag{display:inline-block;background:#141414;color:#fff;font-size:14px;font-weight:700;padding:4px 12px;border-radius:6px}
+/* escena 1: título */
+#s1{background:#141414;color:#fff;padding:0 90px;display:flex;flex-direction:column;justify-content:center;gap:20px}
+#s1 p{font-size:24px;color:#bbb;max-width:900px;line-height:1.4}
+/* escena 2: mapa del proceso */
+#s2{padding:46px 60px}
+.map{display:flex;gap:12px;margin-top:26px}
+.stp{flex:1;background:#fff;border:2px solid #ddd;border-radius:12px;padding:16px;opacity:.25;transform:translateY(12px);transition:all .5s}
+.stp.on{opacity:1;transform:none;border-color:#141414}
+.stp .n{font:700 13px "Outfit";letter-spacing:2px;color:#d4141c}.stp .t{font-size:19px;font-weight:700;margin:6px 0 10px;min-height:48px}
+.stp .r{font-size:14px;color:#555;line-height:1.5}.stp .r b{color:#141414}
+.lv{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;padding:3px 10px;border-radius:5px;color:#fff}
+.l1{background:#141414}.l2{background:#7a0a0f}.l3{background:#d4141c}
+.owner{margin-top:22px;display:flex;gap:16px;font-size:18px}
+.owner div{background:#fff;border-left:6px solid #d4141c;padding:12px 18px;border-radius:6px;flex:1}
+/* escena 3: pantalla en vivo */
+#s3{padding:26px 34px;display:grid;grid-template-columns:1fr 360px;gap:20px}
+.bar{grid-column:1/3;display:flex;justify-content:space-between;align-items:center;background:#141414;color:#fff;border-radius:10px;padding:12px 18px}
+.bar b{font-size:18px}.bar span{font-size:13px;color:#bbb}
+.live{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:13px;color:#fff;background:#d4141c;padding:4px 10px;border-radius:99px}
+.live i{width:8px;height:8px;border-radius:50%;background:#fff;animation:bl 1s infinite}@keyframes bl{50%{opacity:.2}}
+.panel{background:#fff;border-radius:10px;padding:16px 18px;box-shadow:0 1px 0 #ddd}
+.lanes{display:flex;flex-direction:column;gap:9px;margin-bottom:14px}
+.lane{position:relative;height:26px;background:#f0f0f0;border-radius:6px;font-size:12px;color:#777;padding:5px 10px}
+.mx{position:absolute;top:3px;left:8px;width:36px;height:20px;border-radius:5px;background:#141414;color:#fff;font-size:11px;text-align:center;line-height:20px;transition:left 6s linear}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#888;text-align:left;padding:6px 8px;border-bottom:2px solid #141414}
+td{padding:10px 8px;border-bottom:1px solid #eee;vertical-align:middle}
+.st{display:inline-block;font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;background:#eee;color:#888;white-space:nowrap}
+.st.p{background:#fff3cd;color:#7a5a00}.st.ok{background:#141414;color:#fff}.st.w{background:#d4141c;color:#fff}
+.log{font-size:13.5px;line-height:1.45;display:flex;flex-direction:column;gap:9px;height:476px;overflow:hidden}
+.log div{border-left:3px solid #ccc;padding-left:10px;opacity:0;transform:translateY(6px);transition:all .4s}.log div.on{opacity:1;transform:none}
+.log div.r{border-color:#d4141c}.log b{display:block;font-size:11px;letter-spacing:1px;color:#888;text-transform:uppercase}
+.btn{display:inline-block;margin-top:6px;background:#d4141c;color:#fff;font-weight:700;font-size:13px;padding:5px 14px;border-radius:6px;transition:all .3s}
+.btn.done{background:#141414}
+.cursor{position:absolute;width:22px;height:22px;border-radius:50%;border:3px solid #d4141c;background:#d4141c44;left:1100px;top:700px;transition:all 1.2s ease;z-index:9;opacity:0}
+.note{position:absolute;bottom:10px;left:34px;font-size:12px;color:#888}
+/* escena 4: resultado */
+#s4{background:#141414;color:#fff;padding:0 90px;display:flex;flex-direction:column;justify-content:center;gap:24px}
+.res{display:flex;gap:18px}.res div{flex:1;border:2px solid #444;border-radius:12px;padding:20px}.res b{display:block;font:900 52px/1 "Playfair Display",serif;margin-bottom:8px}.res .red{background:#d4141c;border-color:#d4141c}
+#s4 p{font-size:15px;color:#999}
+</style></head><body>
+
+<div class="sc" id="s1">
+<div class="eb">Prueba de concepto en vivo · sector cemento y concreto</div>
+<h1>Así se ve un proceso<br>con dueño y con un agente.</h1>
+<p>Primero mapeamos el proceso. Después lo ponemos a funcionar. Caso típico del sector, con datos simulados.</p>
+<div><span class="tag">Proceso: programación diaria de despachos de concreto</span></div>
+</div>
+
+<div class="sc" id="s2">
+<div class="eb">Paso 1 · Así se mapea el proceso</div>
+<h2>Programación diaria de despachos: 5 pasos, 1 dueño.</h2>
+<div class="map" id="map">
+<div class="stp"><div class="n">PASO 1</div><div class="t">Recibir los pedidos del día</div><div class="r"><b>Hoy:</b> llegan por correo, llamada y WhatsApp.</div><span class="lv l2">Nivel 2 · la IA consolida</span></div>
+<div class="stp"><div class="n">PASO 2</div><div class="t">Asignar mixers por planta</div><div class="r"><b>Hoy:</b> se cuadra a mano en un Excel.</div><span class="lv l2">Nivel 2 · la IA propone</span></div>
+<div class="stp"><div class="n">PASO 3</div><div class="t">Resolver faltantes</div><div class="r"><b>Hoy:</b> llamadas entre plantas.</div><span class="lv l1">Nivel 1 · la persona decide</span></div>
+<div class="stp"><div class="n">PASO 4</div><div class="t">Reprogramar cambios de obra</div><div class="r"><b>Hoy:</b> se avisa uno por uno.</div><span class="lv l3">Nivel 3 · el agente ejecuta con reglas</span></div>
+<div class="stp"><div class="n">PASO 5</div><div class="t">Programar ensayos de resistencia</div><div class="r"><b>Hoy:</b> se olvidan con frecuencia.</div><span class="lv l3">Nivel 3 · el agente ejecuta con reglas</span></div>
+</div>
+<div class="owner"><div><b>Dueño del proceso:</b> jefe de despachos. Responde por que cada obra reciba su concreto a tiempo.</div><div><b>Línea base:</b> horas diarias que hoy toma cuadrar la programación. Se mide en la semana 1.</div></div>
+</div>
+
+<div class="sc" id="s3">
+<div class="bar"><div><b>Agente de despachos</b> &nbsp;<span>Empresa de cemento y concreto · datos simulados</span></div><div class="live"><i></i>EN VIVO</div></div>
+<div class="panel">
+<div class="lanes">
+<div class="lane">Planta Norte → Obra 1<div class="mx" id="m1">M-04</div></div>
+<div class="lane">Planta Centro → Obra 2<div class="mx" id="m2">M-11</div></div>
+<div class="lane">Planta Sur → Obra 3<div class="mx" id="m3">M-17</div></div>
+</div>
+<table><tr><th>Obra (simulada)</th><th>Pedido</th><th>Mixers</th><th>Estado</th></tr>
+<tr><td><b>Obra 1</b> · vivienda VIS</td><td>48 m³ · 3.000 psi · 6:30 a. m.</td><td id="x1">por asignar</td><td><span class="st" id="e1">En cola</span></td></tr>
+<tr><td><b>Obra 2</b> · puente vial</td><td>120 m³ · 4.000 psi · 5:00 a. m.</td><td id="x2">por asignar</td><td><span class="st" id="e2">En cola</span></td></tr>
+<tr><td><b>Obra 3</b> · centro comercial</td><td>35 m³ · 3.500 psi · 2:00 p. m.</td><td id="x3">por asignar</td><td><span class="st" id="e3">En cola</span></td></tr>
+<tr><td><b>Obra 4</b> · placa</td><td>18 m³ · 3.000 psi · <span id="h4">9:00 a. m.</span></td><td id="x4">por asignar</td><td><span class="st" id="e4">En cola</span></td></tr>
+</table></div>
+<div class="panel"><div class="eb" style="margin-bottom:10px">Bitácora del agente</div>
+<div class="log" id="log">
+<div><b>5:02 a. m.</b>Consolidé 4 pedidos de 3 canales en una sola vista.</div>
+<div><b>5:03 a. m.</b>Obra 1: 6 mixers de Planta Norte. Programado.</div>
+<div class="r"><b>5:03 a. m.</b>Obra 2 necesita 12 mixers y Planta Centro tiene 10. Propongo mover 2 desde Planta Norte después de las 9:00 a. m.<br><span class="btn" id="ap">Aprobar</span></div>
+<div><b>5:05 a. m.</b>Obra 3: 4 mixers de Planta Sur. Programado.</div>
+<div class="r"><b>7:40 a. m.</b>Obra 4 corrió la placa para las 11:00 a. m. Reprogramé y avisé al conductor y al residente de obra.</div>
+<div><b>7:41 a. m.</b>Ensayos de resistencia a 7 y 28 días programados para los 4 despachos.</div>
+</div></div>
+<div class="cursor" id="cur"></div>
+<div class="note">Datos simulados. Tiempos de demostración: la línea base real se mide con el equipo.</div>
+</div>
+
+<div class="sc" id="s4">
+<div class="eb">Lo que se mide</div>
+<h1>La IA propone.<br>El dueño del proceso decide.</h1>
+<div class="res">
+<div><b>2 h</b>al día cuadrando mixers y obras, antes</div>
+<div class="red"><b>20 min</b>de revisión, con el agente</div>
+<div><b>0</b>sistemas cambiados: trabaja con los archivos que ya existen</div>
+</div>
+<p>Tiempos de antes y después: supuestos de demostración. En un programa real se reemplazan por la línea base medida con el equipo.</p>
+</div>
+
+<script>
+function show(id){document.querySelectorAll('.sc').forEach(s=>s.classList.remove('on'));document.getElementById(id).classList.add('on')}
+const $=id=>document.getElementById(id);
+function st(id,cls,txt){const e=$(id);e.className='st '+cls;e.textContent=txt}
+const L=()=>[...$('log').children];
+window.run=function(){
+ show('s1');
+ setTimeout(()=>show('s2'),4500);
+ setTimeout(()=>[...$('map').children].forEach((d,i)=>setTimeout(()=>d.classList.add('on'),i*1300)),5300);
+ setTimeout(()=>show('s3'),16500);
+ const t0=17200,q=[
+  [0,()=>{['e1','e2','e3','e4'].forEach(e=>st(e,'p','Procesando…'));L()[0].classList.add('on')}],
+  [1600,()=>{st('e1','ok','Programado');$('x1').textContent='6 · Planta Norte';L()[1].classList.add('on');$('m1').style.left='88%'}],
+  [3200,()=>{st('e2','w','Faltan 2 mixers');$('x2').textContent='10 · Planta Centro';L()[2].classList.add('on')}],
+  [4600,()=>{st('e3','ok','Programado');$('x3').textContent='4 · Planta Sur';L()[3].classList.add('on');$('m3').style.left='88%'}],
+  [5400,()=>{const c=$('cur');c.style.opacity=1;c.style.left='1010px';c.style.top='300px'}],
+  [7000,()=>{$('ap').classList.add('done');$('ap').textContent='Aprobado por el jefe de despachos';st('e2','ok','Programado');$('x2').textContent='10 + 2 de Planta Norte';$('m2').style.left='88%';$('cur').style.opacity=0}],
+  [8800,()=>{st('e4','w','Cambio de obra');$('h4').textContent='cambió a 11:00 a. m.'}],
+  [10000,()=>{st('e4','ok','Reprogramado');$('x4').textContent='2 · Planta Norte';L()[4].classList.add('on')}],
+  [11400,()=>L()[5].classList.add('on')]
+ ];
+ q.forEach(([t,f])=>setTimeout(f,t0+t));
+ setTimeout(()=>show('s4'),t0+15500);
+ setTimeout(()=>window.done=true,t0+22000);
+}
+</script></body></html>

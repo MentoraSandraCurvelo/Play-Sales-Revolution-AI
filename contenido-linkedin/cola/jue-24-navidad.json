@@ -1,0 +1,25 @@
+{
+  "id": "jue-24-navidad",
+  "estado": "borrador",
+  "aprobado_por": null,
+  "aprobado_el": null,
+  "programado_bogota": "2026-12-24 07:30",
+  "imagen": "contenido-linkedin/imagenes/navidad/navidad-2026.jpg",
+  "alt": "Pancarta negra con adornos navideños en forma de círculo rojo, blanco y vinotinto. Texto: Navidad 2026. Feliz Navidad. Que las horas que nos devuelve la IA sean para quienes más queremos. Gracias por un año de procesos, de personas y de conversaciones que valieron la pena. Sandra Curvelo, IAM Inteligencia Artificial Empresarial.",
+  "primer_comentario": null,
+  "primer_comentario_estado": null,
+  "urn": null,
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "Este año aprendí algo que no está en ningún informe de inteligencia artificial:\n\nLa IA no cambia una empresa. La cambian las personas que deciden hacer las cosas distinto.\n\nPor eso hoy no te voy a hablar de agentes ni de procesos. Hoy te quiero dar las gracias.\n\n⭕ A los gerentes que se atrevieron a medir antes de comprar.\n⭕ A los líderes de área que dibujaron su proceso como es en la realidad, no como dice el manual.\n⭕ A los equipos que descubrieron que la IA no les quitaba el trabajo, les devolvía tiempo.\n⭕ A ti, que me lees, comentas y compartes cada semana aquí en LinkedIn.\n\nTodo el año hablamos de recuperar horas. Esta Navidad te propongo la mejor inversión de esas horas: la mesa con tu familia, la conversación sin afán, el abrazo sin mirar el celular.\n\nEs el único negocio donde el retorno no lo mide ni el IAE™. Y aun así, es el que más rinde.\n\nFeliz Navidad. Que 2027 sea el año de la ejecución, con salud, propósito y mucha gente buena alrededor.\n\n¿Qué vas a hacer con las horas que te regale esta Navidad?\n\n{hashtag|\\#|FelizNavidad} {hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Liderazgo} {hashtag|\\#|IAM}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
+  },
+  "nota": "21 dic: Sandra pidió un post de Navidad 'bien bonito'. Propuesto jue 24 dic (Nochebuena) 7:30 a. m.; ERROR #06 sale ese día a las 3:00 p. m. Borrador pendiente de su sí."
+}

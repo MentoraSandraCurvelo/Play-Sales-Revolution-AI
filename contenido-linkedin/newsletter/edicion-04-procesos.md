@@ -4,6 +4,7 @@ Fecha propuesta: jue 7 ene 2027, 7:30 a. m. (reemplaza el tema de Gemini y Googl
 Público: gerentes generales, presidentes, vicepresidentes no técnicos, directores comerciales, de marketing y de comunicación. Nunca TI.
 Portada: newsletter/ed04p-banner.jpg (cambiada el 21 dic por pedido de Sandra: foto IMG_8584 de Dropbox /2-Contenido/Andina conferencia NINI, Sandra de negro con micrófono de diadema en el Diplomado en Liderazgo y Gobernanza de Areandina; recorte en newsletter/ed04p-sandra-andina.jpg)
 Imágenes dentro del artículo (regla 15): ed04p-img1-duenos.jpg (fondo blanco), ed04p-img2-noerp.jpg (fondo rojo), ed04p-img3-fases.jpg (fondo negro), ed04p-img4-iae.jpg (tablero IAE™ con datos de ejemplo, agregado el 21 dic por pedido de Sandra)
+Video 2 (sección 5): ed04p-poc-cemento.mp4, prueba de concepto anónima de despachos de concreto (sector cemento, sin nombre de empresa, sin ciudades, datos y tiempos simulados; basada en el guion de POC del 1 dic). Pedido de Sandra 21 dic.
 Video en la mitad: ed04p-video-proceso.mp4 (del proceso al agente, en 5 pasos; colores azul y amarillo por pedido de Sandra; carátula propia ed04p-video-poster.jpg; incluye escena del IAE™ con cifras de ejemplo marcadas como ficticias)
 Guía: newsletter/guia-procesos-con-dueno.html y .pdf ("Mapa de procesos con dueño"), palabra clave DUEÑO. Si Sandra prefiere cierre con pregunta y sin guía, se quita el bloque.
 Fuentes y verificación (21 dic 2026): regla 10-20-70 de BCG verificada en bcg.com (el 70 % para personas y procesos es igual en todas sus publicaciones; el orden del 10 y el 20 cambia entre artículos, por eso el texto solo usa el 70 %). Link de apoyo: https://www.bcg.com/publications/2026/scaling-ai-requires-new-processes-not-just-new-tools. No se citan funciones ni planes de herramientas. Sin cifras de clientes (regla 47). Sin citas textuales atribuidas a BCG (regla 72).
@@ -92,6 +93,18 @@ El orden que funciona tiene 2 fases:
 ¿Y cómo se mide? Con el **IAE™, el Índice de Inteligencia Artificial Empresarial.** No mide licencias: **mide lo que la IA te devuelve en productividad.** En un tablero se ve, área por área, cuántos procesos están mapeados, cuántos tienen dueño, cuántos tienen línea base, en qué nivel de IA está cada uno y cuántas horas recupera al mes. Ese tablero es el que le permite al dueño gobernar con datos y no con opiniones.
 
 [IMAGEN 4: ed04p-img4-iae.jpg · "IAE™: no mide licencias, mide lo que la IA te devuelve" · datos de ejemplo, cifras ficticias]
+
+---
+## 5. Así se ve en vivo: **una prueba de concepto de una empresa de cemento y concreto**
+Todo esto suena bien en el papel. Por eso te quiero mostrar cómo se ve funcionando. Es un caso típico del sector cemento y concreto, con datos simulados: no es la operación real de ninguna empresa.
+
+El proceso: **la programación diaria de despachos de concreto.** Cada día alguien decide qué obra recibe cuántos metros cúbicos, a qué hora y con cuántos mixers de qué planta. Y cada día una obra corre la hora o pide más volumen.
+
+Primero lo mapeamos: 5 pasos, 1 dueño (el jefe de despachos) y, en cada paso, el nivel de IA que le corresponde. Después lo pusimos a funcionar: el agente consolida los pedidos, asigna los mixers, detecta que a una obra le faltan 2, **propone** moverlos desde otra planta y **espera que el jefe de despachos apruebe.** Cuando una obra cambia la hora, reprograma y avisa.
+
+Fíjate en lo que no pasa: no se cambia ningún sistema y la IA no decide sola lo que importa. **La IA propone. El dueño del proceso decide.**
+
+[VIDEO 2: ed04p-poc-cemento.mp4 · "Prueba de concepto en vivo: despachos de concreto" · datos simulados, tiempos de demostración]
 
 ---
 ## Prompts para empezar esta semana
