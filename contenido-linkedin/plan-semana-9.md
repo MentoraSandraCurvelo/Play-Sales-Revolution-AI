@@ -27,6 +27,7 @@ Etiquetas (regla 32): solo el post de sector público podría llevar 3 a 5 organ
 - Jue 24 7:30: newsletter pasa al jue 7 ene. En su lugar, post de Navidad (cola/jue-24-navidad.json), APROBADO (pieza y texto, 21 dic).
 - Mié 23 7:30: sector público, tema aprobado; falta texto y pieza.
 - Dom 27 17:00: cierre de la serie ERROR, tema aprobado; falta texto y pieza.
+- 21 dic: cierre ERROR en borrador (cola/error-cierre.json, pieza imagenes/serie-error/error-cierre.jpg), pendiente del sí de Sandra.
 - Vie 25 y sáb 26 en la mañana: sin post (aprobado).
 - 21 dic (decisión de Claude, Sandra se la delegó): Navidad se adelanta al MIÉ 23 7:30 a. m. (aprobado). El post de sector público pasa al MAR 29 dic 7:30 a. m. (borrador). Jue 24 en la mañana queda sin post; ERROR #06 sale a las 3:00 p. m.
 - 21 dic: post de sector público APROBADO (pieza, texto y primer comentario) para el mar 29 dic 7:30 a. m.

@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../campana-procesos/base.css"><style>
+body{background:#141414}
+.n{position:absolute;left:90px;top:84px;font-family:IB;font-size:28px;letter-spacing:.16em;opacity:.7}
+.t{position:absolute;left:84px;top:130px;font-family:IX;font-size:112px;line-height:.95;letter-spacing:-.045em}
+.t b{color:#d4141c}
+.g{position:absolute;left:90px;right:90px;top:400px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.c{display:flex;align-items:center;gap:16px;background:#1f1f1f;border:1px solid #2e2e2e;border-radius:10px;padding:18px 20px;font-family:IB;font-size:27px;line-height:1.15}
+.c i{font-style:normal;font-family:IX;font-size:22px;color:#d4141c;min-width:34px}
+.c svg{width:30px;height:30px;flex:none;margin-left:auto}
+.f{position:absolute;left:0;right:0;top:850px;height:110px}
+.o{position:absolute;left:90px;right:90px;top:960px;background:#fff;color:#141414;border-left:18px solid #d4141c;border-radius:10px;padding:30px 36px}
+.o small{display:block;font-family:IB;font-size:24px;letter-spacing:.14em;color:#d4141c;margin-bottom:10px}
+.o div{font-family:IX;font-size:46px;line-height:1.12;letter-spacing:-.02em}
+</style></head><body>
+<div class="n">⭕ SERIE ERROR · CIERRE</div>
+<div class="t">8 errores.<br><b>1 solo origen.</b></div>
+<div class="g" id="g"></div>
+<svg class="f" viewBox="0 0 1080 110"><path d="M200 6 L540 92 L880 6" fill="none" stroke="#d4141c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/><circle cx="540" cy="92" r="12" fill="#d4141c"/></svg>
+<div class="o"><small>EL ORIGEN</small><div>Empezar por la herramienta y no por el proceso con dueño.</div></div>
+<div class="brand"><span>SANDRA CURVEL⭕</span><small>IAM™ · Inteligencia Artificial Empresarial</small></div>
+<script>
+const L=["Comprar licencias para todos","Sumar IA sin inventario","Que lo lidere tecnología","Usar IA sin medir horas","Cada quien con su IA","Gobernar antes de medir","Creer que un curso basta","No tener tiempo para medir"];
+const x='<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="#d4141c" stroke-width="10"/><path d="M32 32L68 68M68 32L32 68" stroke="#fff" stroke-width="10" stroke-linecap="round"/></svg>';
+document.getElementById('g').innerHTML=L.map((t,i)=>`<div class="c"><i>0${i+1}</i><span>${t}</span>${x}</div>`).join('');
+</script>
+</body></html>
