@@ -2,7 +2,7 @@
 Estado: BORRADOR para aprobación de Sandra (preparado el lun 21 dic 2026). Tema pedido por Sandra el 21 dic: la IA no es un proyecto de tecnología, es de personas y procesos, y los procesos tienen dueño.
 Fecha propuesta: jue 7 ene 2027, 7:30 a. m. (reemplaza el tema de Gemini y Google de esa fecha, que pasa a la edición siguiente). El borrador "carta al Niño Dios" (edicion-04.md) queda aparte para que Sandra decida.
 Público: gerentes generales, presidentes, vicepresidentes no técnicos, directores comerciales, de marketing y de comunicación. Nunca TI.
-Portada: newsletter/ed04p-banner.jpg (foto real de Sandra, recorte ed03-sandra.png, traje rojo IAM™)
+Portada: newsletter/ed04p-banner.jpg (cambiada el 21 dic por pedido de Sandra: foto IMG_8584 de Dropbox /2-Contenido/Andina conferencia NINI, Sandra de negro con micrófono de diadema en el Diplomado en Liderazgo y Gobernanza de Areandina; recorte en newsletter/ed04p-sandra-andina.jpg)
 Imágenes dentro del artículo (regla 15): ed04p-img1-duenos.jpg (fondo blanco), ed04p-img2-noerp.jpg (fondo rojo), ed04p-img3-fases.jpg (fondo negro)
 Video en la mitad: ed04p-video-proceso.mp4 (del proceso al agente, en 5 pasos, sin cifras)
 Guía: newsletter/guia-procesos-con-dueno.html y .pdf ("Mapa de procesos con dueño"), palabra clave DUEÑO. Si Sandra prefiere cierre con pregunta y sin guía, se quita el bloque.

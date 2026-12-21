@@ -23,3 +23,39 @@ APROBADO por Sandra el 15 dic 2026 (versión 2: procesos y gerencia, no tecnolog
 - El mensaje de LinkedIn NO salió. Chrome reporta que quien remitió a Sandra con Luis aparece como Felipe Gonzalez Garza, Presidente Ejecutivo de Acesco (no "Luis Felipe"). Último mensaje de Sandra a él: 11 dic.
 - Error en el texto aprobado: decía "el jueves 11"; el 11 dic 2026 fue viernes. El correo a Luis (lcamargo@acesco.com) sí salió el vie 11 dic a las 12:37 p. m. según Outlook.
 - Mensaje EN PAUSA en la Cola de Chrome hasta que Sandra confirme el nombre y apruebe la versión nueva. Propuesta: enviarlo la 2.ª semana de enero.
+
+## 21 dic 2026 · Conversación completa con Felipe (pantallazos de Sandra)
+- Quien remitió es Felipe Gonzalez Garza, Presidente Ejecutivo de Acesco (linkedin.com/in/felipe-gonzalez-garza-5067809). "Luis Felipe" era un error de nuestros registros.
+- 26 nov: Sandra le escribió (café en Barranquilla 1 o 2 dic). 10 dic: Felipe la remite con Luis Camargo, líder de TI (lcamargo@acesco.com). 11 dic 7:54 a. m.: Sandra le explica que no es un proyecto de sistemas y le pide quién lidera procesos u operaciones.
+- Mié 16 dic 2:51 p. m.: Felipe responde que le parece bien, que se asegurará con Luis de pensar a quién más invitar a la reunión, que hay oportunidades en muchos frentes y escogerán uno con potencial. "Conversa con Luis que yo hablaré con él." SÍ QUIERE LA REUNIÓN.
+- El mensaje en pausa de la Cola de Chrome queda DESCARTADO (estaba dirigido a "Luis Felipe" y ya no aplica).
+
+## Borradores 21 dic 2026 (PENDIENTES de aprobación de Sandra)
+
+### 1. Respuesta a Felipe (LinkedIn, la pega Sandra)
+Felipe, mil gracias. Me encanta que lo veas así: arrancar por un frente con potencial es justo como funciona mejor.
+
+Ya le escribí a Luis y le vuelvo a escribir hoy para cuadrar la reunión. Mi propuesta es hacerla la segunda semana de enero, con Luis y con quien ustedes escojan del frente piloto, para que todos lleguen con el año ya arrancado.
+
+Que tengas unas felices fiestas. Un abrazo.
+
+### 2. Segundo toque a Luis Camargo (correo desde Outlook, responder en el mismo hilo)
+Asunto: RE: ⭕️Sistema agéntico en procesos de Acesco, conversación con Luis Felipe  [ojo: el asunto original dice "Luis Felipe"; si se puede, enviar con asunto nuevo: "⭕ Acesco: reunión de 1 hora en enero, por indicación de Felipe Gonzalez"]
+
+Luis, buen día.
+
+Felipe me contó que hablaría contigo para que pensemos juntos a quién más invitar a la reunión y escojamos un frente piloto con potencial.
+
+Para que sea fácil: es una sesión de 1 hora por Teams. No tocamos ningún sistema de Acesco; revisamos un proceso, cuántas horas se le van hoy al equipo y qué parte podría preparar la IA. Tu mirada es clave para que todo quede bien gobernado desde el principio.
+
+Te propongo el martes 12 de enero a las 10:00 a. m. o el miércoles 13 de enero a las 3:00 p. m. Si te queda mejor otro horario, me dices y lo ajusto.
+
+Un saludo,
+Sandra Curvelo
+Founder & CSO IAM™
+
+### 3. Toque a Luis Camargo en LinkedIn (si no es conexión: invitación con nota, máximo 300 caracteres)
+Luis, buen día. Felipe Gonzalez me conectó contigo para conversar sobre IA en procesos de Acesco. Te escribí al correo con 2 fechas en enero. Quedo atenta.
+(Son 171 caracteres. Antes de enviarla, Chrome debe confirmar el perfil correcto de Luis Camargo en Acesco.)
+
+Fechas verificadas libres en Outlook el 21 dic: mar 12 ene 10:00 a. m. y mié 13 ene 3:00 p. m.
