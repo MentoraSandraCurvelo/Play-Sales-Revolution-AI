@@ -1,14 +1,14 @@
 {
   "id": "jue-24-tablero-iae",
-  "estado": "borrador",
-  "aprobado_por": null,
-  "aprobado_el": null,
+  "estado": "aprobado",
+  "aprobado_por": "Sandra",
+  "aprobado_el": "2026-12-21",
   "programado_bogota": "2026-12-24 07:30",
   "imagen": null,
   "archivo_video": "contenido-linkedin/videos/tablero-iae/tablero-iae.mp4",
   "portada": "contenido-linkedin/videos/tablero-iae/tablero-iae-portada.jpg",
   "titulo_video": "IAE™: no mide licencias, mide lo que la IA te devuelve",
-  "video": null,
+  "video": "urn:li:video:D4E10AQGp5SReoIC2Sw",
   "alt": "Video del tablero IAE, Índice de Inteligencia Artificial Empresarial, con datos de ejemplo: IAE general 67 sobre 100, +26 puntos desde la línea base; 12 procesos mapeados, 9 con dueño, 7 con línea base y en IA, 186 horas recuperadas al mes; tabla por área (finanzas, compras, inventario, tesorería, ventas) con nivel de IA y horas; evolución del índice de la semana 1 a la 9. Cierre: Comprar IA no es usar IA.",
   "primer_comentario": null,
   "primer_comentario_estado": null,
@@ -25,5 +25,6 @@
     "lifecycleState": "PUBLISHED",
     "isReshareDisabledByAuthor": false
   },
-  "nota": "21 dic: Sandra pidió publicar solo el tablero IAE animado esta semana. Propuesto jue 24 7:30 a. m. Video y texto pendientes de su sí. Antes de publicar: subir el video con subir_video.py."
+  "nota": "21 dic: Sandra pidió publicar solo el tablero IAE animado esta semana. Propuesto jue 24 7:30 a. m. Video y texto pendientes de su sí. Antes de publicar: subir el video con subir_video.py. | 21 dic: APROBADO por Sandra (video y texto), jue 24 7:30 a. m., sin primer comentario.",
+  "video_aprobado_el": "2026-12-21"
 }
