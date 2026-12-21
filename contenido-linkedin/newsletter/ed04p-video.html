@@ -1,0 +1,33 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Del proceso al agente</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800;900&family=Outfit:wght@400;600;700&display=swap">
+<style>
+:root{--r:#d4141c;--d:#7a0a0f;--k:#141414;--h:"Playfair Display",Georgia,serif;--b:"Outfit",Arial,sans-serif}
+*{box-sizing:border-box;margin:0}html,body{width:1280px;height:720px;overflow:hidden;background:var(--k);color:#fff;font-family:var(--b)}
+body::before{content:"";position:fixed;left:0;top:0;bottom:0;width:10px;background:var(--r);z-index:5}
+.sc{position:absolute;inset:0;padding:60px 80px;display:flex;flex-direction:column;justify-content:center;gap:22px;opacity:0;transition:opacity .6s}.sc.on{opacity:1}
+.eb{font:700 18px var(--b);letter-spacing:3px;color:var(--r);text-transform:uppercase}
+h1{font:900 66px/1.05 var(--h)}h2{font:900 48px/1.08 var(--h)}.red{color:var(--r)}p{font-size:26px;color:#cfcfcf;line-height:1.4}
+.steps{display:flex;gap:14px;margin-top:8px}.st{flex:1;border:2px solid #444;border-radius:10px;padding:18px;font-size:22px;font-weight:700;min-height:120px;transition:all .4s;color:#888}
+.st small{display:block;font-size:15px;letter-spacing:2px;margin-bottom:8px}.st.on{border-color:var(--r);background:var(--r);color:#fff}
+.chip{display:inline-block;background:#fff;color:var(--r);padding:4px 16px;border-radius:8px;font-weight:700}
+.lv{display:flex;flex-direction:column;gap:14px}.lv div{font-size:30px;padding:16px 22px;border-left:8px solid var(--r);background:#1f1f1f;opacity:0;transform:translateX(-30px);transition:all .5s}.lv div.on{opacity:1;transform:none}
+.foot{position:fixed;bottom:22px;left:80px;font-size:15px;color:#888;z-index:6}
+</style></head><body>
+<div class="sc" id="s1"><div class="eb">Lo que nadie te dice de la IA</div><h1>Del proceso al agente,<br><span class="red">en 5 pasos.</span></h1><p>Esto no es un proyecto de tecnología.</p></div>
+<div class="sc" id="s2"><div class="eb">La pregunta equivocada</div><h2>"¿Qué herramienta compramos?"</h2><div class="eb" style="margin-top:30px">La pregunta correcta</div><h2 class="red">"¿Quién es el dueño de este proceso?"</h2></div>
+<div class="sc" id="s3"><div class="eb">El orden que funciona</div><h2>5 pasos. La tecnología va de última.</h2>
+<div class="steps" id="steps"><div class="st"><small>PASO 1</small>Escoger el proceso</div><div class="st"><small>PASO 2</small>Nombrar al dueño</div><div class="st"><small>PASO 3</small>Medir la línea base</div><div class="st"><small>PASO 4</small>Recuperar horas</div><div class="st"><small>PASO 5</small>Gobernar y dar accesos</div></div></div>
+<div class="sc" id="s4"><div class="eb">Paso 2 · Ejemplos en todas las áreas</div><h2>Finanzas, compras, inventario,<br>tesorería y ventas.</h2><p>No es un ERP. No es un CRM. <span class="chip">Es tu proceso, con dueño.</span></p></div>
+<div class="sc" id="s5"><div class="eb">Paso 5 · La gobernanza la define el dueño</div><h2>¿Gobernar qué, si no sabes qué estás midiendo?</h2>
+<div class="lv" id="lv"><div><b>Nivel 1</b> · La persona decide.</div><div><b>Nivel 2</b> · La IA prepara y la persona revisa.</div><div><b>Nivel 3</b> · Un agente ejecuta con reglas claras.</div></div></div>
+<div class="sc" id="s6"><div class="eb">La regla 10-20-70 de BCG</div><div style="font:900 170px/1 var(--h)" class="red">70 %</div><h2>del esfuerzo está en las personas<br>y los procesos.</h2></div>
+<div class="sc" id="s7"><h1>Primero el proceso.<br><span class="red">La tecnología, al final.</span></h1><p>Sandra Curvelo · Founder &amp; CSO IAM™</p></div>
+<div class="foot">Lo que nadie te dice de la IA · Sandra Curvelo · IAM™</div>
+<script>
+function show(id){document.querySelectorAll('.sc').forEach(s=>s.classList.remove('on'));document.getElementById(id).classList.add('on')}
+window.run=function(){const T=[['s1',0],['s2',4000],['s3',9500],['s4',17500],['s5',22500],['s6',29500],['s7',34500]];
+T.forEach(([id,t])=>setTimeout(()=>show(id),t));
+setTimeout(()=>{[...document.getElementById('steps').children].forEach((d,i)=>setTimeout(()=>d.classList.add('on'),i*1300))},10300);
+setTimeout(()=>{[...document.getElementById('lv').children].forEach((d,i)=>setTimeout(()=>d.classList.add('on'),i*1400))},23500);
+setTimeout(()=>window.done=true,39500);}
+</script></body></html>
