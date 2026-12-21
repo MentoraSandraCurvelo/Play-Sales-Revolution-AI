@@ -1,0 +1,47 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>IAE tablero</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800;900&family=Outfit:wght@400;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1600px;height:900px;overflow:hidden;background:#fff;color:#141414;font-family:"Outfit",Arial,sans-serif}
+.wrap{padding:56px 72px;display:grid;grid-template-columns:430px 1fr;gap:48px;height:100%}
+.eb{font:700 17px "Outfit";letter-spacing:3px;color:#d4141c;text-transform:uppercase}
+h1{font:900 52px/1.05 "Playfair Display",Georgia,serif;margin-top:14px}
+.big{margin-top:34px;background:#141414;color:#fff;border-radius:14px;padding:30px 32px}
+.big .n{font:900 140px/1 "Playfair Display",serif}.big .n span{font-size:46px;color:#bbb}
+.big .l{font-size:20px;color:#ddd;margin-top:6px}
+.big .d{display:inline-block;margin-top:16px;background:#d4141c;color:#fff;font-weight:700;font-size:18px;padding:5px 14px;border-radius:6px}
+.note{margin-top:22px;font-size:15px;color:#777}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.k{border:2px solid #141414;border-radius:12px;padding:16px 18px}.k .n{font:900 54px/1 "Playfair Display",serif}.k .l{font-size:16px;margin-top:6px;color:#444}
+.k.r{background:#d4141c;border-color:#d4141c;color:#fff}.k.r .l{color:#fff}
+table{width:100%;border-collapse:collapse;margin-top:26px;font-size:19px}
+th{font-size:14px;letter-spacing:2px;text-transform:uppercase;color:#777;text-align:left;padding:8px 10px;border-bottom:2px solid #141414}
+td{padding:13px 10px;border-bottom:1px solid #e3e3e3}td b{font-weight:700}
+.lv{display:inline-block;width:30px;height:30px;line-height:30px;text-align:center;border-radius:6px;font-weight:700;font-size:16px;margin-right:4px;background:#eee;color:#999}
+.lv.on1{background:#141414;color:#fff}.lv.on2{background:#7a0a0f;color:#fff}.lv.on3{background:#d4141c;color:#fff}
+.foot{position:absolute;bottom:26px;right:72px;font-size:15px;color:#777}
+</style></head><body><div class="wrap">
+<div>
+<div class="eb">IAE™ · Índice de Inteligencia Artificial Empresarial</div>
+<h1>No mide licencias. Mide lo que la IA te devuelve.</h1>
+<div class="big"><div class="n">67<span> / 100</span></div><div class="l">IAE™ general de la empresa</div><div class="d">▲ +26 puntos desde la línea base</div></div>
+<div class="note">Datos de ejemplo · áreas y cifras ficticias, solo para mostrar cómo se lee el tablero.</div>
+</div>
+<div>
+<div class="kpis">
+<div class="k"><div class="n">12</div><div class="l">procesos mapeados</div></div>
+<div class="k"><div class="n">9</div><div class="l">con dueño</div></div>
+<div class="k"><div class="n">7</div><div class="l">con línea base y en IA</div></div>
+<div class="k r"><div class="n">186</div><div class="l">horas recuperadas al mes</div></div>
+</div>
+<table>
+<tr><th>Área</th><th>Procesos</th><th>Con dueño</th><th>Nivel de IA</th><th>Horas / mes</th></tr>
+<tr><td><b>Finanzas</b></td><td>3</td><td>3</td><td><span class="lv on1">1</span><span class="lv on2">2</span><span class="lv">3</span></td><td><b>52</b></td></tr>
+<tr><td><b>Compras</b></td><td>2</td><td>2</td><td><span class="lv on1">1</span><span class="lv">2</span><span class="lv">3</span></td><td><b>24</b></td></tr>
+<tr><td><b>Inventario</b></td><td>2</td><td>1</td><td><span class="lv on1">1</span><span class="lv">2</span><span class="lv">3</span></td><td><b>18</b></td></tr>
+<tr><td><b>Tesorería</b></td><td>2</td><td>1</td><td><span class="lv on1">1</span><span class="lv on2">2</span><span class="lv on3">3</span></td><td><b>38</b></td></tr>
+<tr><td><b>Ventas</b></td><td>3</td><td>2</td><td><span class="lv on1">1</span><span class="lv">2</span><span class="lv">3</span></td><td><b>54</b></td></tr>
+</table>
+</div></div>
+<div class="foot">Lo que nadie te dice de la IA · Sandra Curvelo · IAM™</div>
+</body></html>

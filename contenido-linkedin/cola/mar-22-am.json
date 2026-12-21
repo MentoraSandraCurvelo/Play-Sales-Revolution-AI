@@ -1,13 +1,13 @@
 {
   "id": "mar-22-am",
-  "estado": "borrador",
-  "aprobado_por": null,
-  "aprobado_el": null,
+  "estado": "aprobado",
+  "aprobado_por": "Sandra",
+  "aprobado_el": "2026-12-21",
   "programado_bogota": "2026-12-22 07:30",
   "imagen": "contenido-linkedin/imagenes/era-ejecucion/era-ejecucion.jpg",
   "alt": "Pancarta negra y roja de Sandra Curvelo. Título: Se acabó la era de hablar de IA. Empieza la era de la ejecución. Dos columnas: IA personal, es generativa, te ayuda a ti; IA empresarial, es agéntica, trabaja dentro de un proceso, horas recuperadas por área, tiene un dueño que responde. Abajo: la regla 10-20-70 de BCG, el 70 % del esfuerzo está en las personas y los procesos.",
   "primer_comentario": "La fuente de la regla 10-20-70 es Boston Consulting Group, que la plantea en sus publicaciones sobre IA: https://www.bcg.com/publications/2026/scaling-ai-requires-new-processes-not-just-new-tools",
-  "primer_comentario_estado": "borrador",
+  "primer_comentario_estado": "aprobado",
   "urn": null,
   "payload": {
     "author": "urn:li:person:tsJbwdb3B2",
