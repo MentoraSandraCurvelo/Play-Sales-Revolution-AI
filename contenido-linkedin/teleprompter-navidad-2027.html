@@ -1,0 +1,97 @@
+<title>Teleprompter Navidad IAM™</title>
+<meta name="claude:search" content="Teleprompter de pantalla completa con el guion de un video de Navidad y año nuevo de 40 segundos. Texto grande en blanco sobre negro que sube solo, con botones para iniciar, pausar, cambiar velocidad y tamaño, reiniciar y voltear en espejo. Parecido a una app de teleprompter.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--rojo:#C00000;--h:Arial,'Arimo',Helvetica,sans-serif;--b:Calibri,'Carlito',Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:#0A0A0A;color:#fff;font-family:var(--b);overflow:hidden;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));padding-top:calc(10px + env(safe-area-inset-top,0px));background:#151517;border-bottom:1px solid #27272a}
+header b{font-family:var(--h);font-size:17px;margin-right:auto}
+header b span{color:var(--rojo)}
+button{font:700 16px var(--h);min-height:44px;padding:0 16px;border-radius:10px;border:1px solid #3f3f46;background:#232326;color:#fff;cursor:pointer}
+button:focus-visible{outline:3px solid var(--rojo);outline-offset:2px}
+#play{background:var(--rojo);border-color:var(--rojo);min-width:120px}
+label{font-size:14px;color:#a1a1aa;display:flex;align-items:center;gap:6px}
+input[type=range]{width:110px;accent-color:var(--rojo)}
+#time{font:700 16px var(--h);color:#d4d4d8;min-width:52px;text-align:right}
+#wrap{position:relative;flex:1;overflow:hidden}
+#view{height:100%;overflow-y:auto;scrollbar-width:none;padding:0 max(6vw,16px)}
+#view::-webkit-scrollbar{display:none}
+#txt{max-width:1000px;margin:0 auto;padding:42vh 0 70vh;font-family:var(--h);font-weight:700;line-height:1.35;font-size:var(--fs,54px);text-align:center}
+#txt p{margin:0 0 .9em}
+#txt .p{display:block;color:var(--rojo);font-size:.38em;letter-spacing:.08em;margin:-.5em 0 1.2em}
+#txt em{font-style:normal;color:#ff6b6b}
+.mirror #txt{transform:scaleX(-1)}
+#line{position:absolute;left:0;right:0;top:40vh;height:0;border-top:2px solid rgba(192,0,0,.75);pointer-events:none}
+#line::before,#line::after{content:"";position:absolute;top:-9px;border:8px solid transparent}
+#line::before{left:6px;border-left-color:var(--rojo)}
+#line::after{right:6px;border-right-color:var(--rojo)}
+#count{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:700 160px var(--h);color:var(--rojo);background:rgba(10,10,10,.6)}
+@media (max-width:600px){#txt{font-size:var(--fs,34px)}header b{width:100%}input[type=range]{width:80px}}
+@media (prefers-reduced-motion:reduce){#view{scroll-behavior:auto}}
+</style>
+
+<header>
+  <b>IAM<span>™</span> · Navidad 2027 · 40 s</b>
+  <button id="play">Iniciar</button>
+  <button id="reset">Reiniciar</button>
+  <label>Velocidad <input id="spd" type="range" min="0.6" max="1.6" step="0.05" value="1"></label>
+  <label>Letra <input id="size" type="range" min="28" max="90" step="2" value="54"></label>
+  <button id="mir">Espejo</button>
+  <span id="time">0:00</span>
+</header>
+<div id="wrap">
+  <div id="view"><div id="txt">
+    <p>Hola, soy Sandra Curvelo, de IAM™.</p>
+    <span class="p">pausa, sonrisa</span>
+    <p>Hoy no vengo a hablarte de ventas.<br>Hoy vengo a darte <em>las gracias</em>.</p>
+    <p>A ti, que este año nos abriste las puertas de tu empresa, de tu equipo y de tu confianza.</p>
+    <p>Desde Colombia hasta cada rincón de Latinoamérica: <em>gracias</em>.</p>
+    <span class="p">pausa</span>
+    <p>Este año aprendimos que la tecnología avanza rápido, pero lo que de verdad transforma… son las personas.</p>
+    <p>Por eso, en esta Navidad, desconéctate un momento. Abraza a los tuyos. Celebra lo que lograste.</p>
+    <p>Y que el 2027 nos encuentre más unidos, más humanos y con más ganas de crecer juntos.</p>
+    <span class="p">pausa, mirada a cámara</span>
+    <p><em>¡Feliz Navidad y próspero año nuevo!</em></p>
+    <p>Con todo el cariño, de parte del equipo IAM™.</p>
+  </div></div>
+  <div id="line"></div>
+  <div id="count" hidden>3</div>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const view=$('view'),txt=$('txt'),play=$('play');
+let run=false,last=0,pos=0,t0=0,elapsed=0;
+const TARGET=40;
+const dist=()=>Math.max(1,txt.offsetHeight-txt.offsetHeight*0+0)-(view.clientHeight*1.1);
+const rate=()=>Math.max(20,(txt.scrollHeight-view.clientHeight*1.12)/TARGET)*+$('spd').value;
+const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+function tick(t){
+  if(!run)return;
+  const dt=last?(t-last)/1000:0;last=t;
+  pos+=rate()*dt;elapsed+=dt;view.scrollTop=pos;
+  $('time').textContent=fmt(elapsed);
+  if(view.scrollTop+view.clientHeight>=view.scrollHeight-2){stop();return}
+  requestAnimationFrame(tick);
+}
+function start(){run=true;last=0;pos=view.scrollTop;play.textContent='Pausar';requestAnimationFrame(tick)}
+function stop(){run=false;play.textContent='Seguir'}
+function countdown(){
+  const c=$('count');let n=3;c.hidden=false;c.textContent=n;
+  const iv=setInterval(()=>{n--;if(n>0){c.textContent=n}else{clearInterval(iv);c.hidden=true;start()}},800);
+}
+play.onclick=()=>{if(run)stop();else if(view.scrollTop<5&&elapsed===0)countdown();else start()};
+$('reset').onclick=()=>{run=false;view.scrollTop=0;pos=0;elapsed=0;$('time').textContent='0:00';play.textContent='Iniciar'};
+$('mir').onclick=()=>document.body.classList.toggle('mirror');
+$('size').oninput=e=>txt.style.setProperty('--fs',e.target.value+'px');
+view.addEventListener('wheel',()=>{pos=view.scrollTop},{passive:true});
+view.addEventListener('touchmove',()=>{pos=view.scrollTop},{passive:true});
+document.addEventListener('keydown',e=>{if(e.code==='Space'){e.preventDefault();play.click()}if(e.key==='ArrowUp')$('spd').value=+$('spd').value+.05;if(e.key==='ArrowDown')$('spd').value=+$('spd').value-.05});
+if(innerWidth<600)$('size').value=34;
+}
+</script>
