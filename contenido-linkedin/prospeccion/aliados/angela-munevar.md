@@ -16,3 +16,5 @@ Borrador:
 - Su comentario en ERROR #03: NO visible (no está en el post ni en su actividad).
 - 22 dic 7:18 a. m.: salió desde la cuenta de Sandra un mensaje genérico (estoy suponiendo que de Sibruno) que no responde lo que ella dijo.
 - Borrador nuevo, enfoque alianza, pendiente del sí de Sandra (ver chat del 22 dic).
+- 22 dic: Sandra ENVIÓ ella misma el mensaje corregido ("Angela, te escribo ahora con más calma después de mi mensaje anterior…", cierre: "Me interesa mucho saber cómo ves tú el tema del dueño del proceso desde Salesforce."). Si responde, se le muestra a Sandra; nadie más le escribe.
+- 22 dic: Sandra le escribió a Bruno y paró los mensajes automáticos de Bruno/Sibruno. Desde ahora los mensajes los preparan Claude y Sandra.
