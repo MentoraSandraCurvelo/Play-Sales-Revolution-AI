@@ -1,8 +1,8 @@
 {
   "id": "error-cierre",
-  "estado": "pendiente",
-  "aprobado_por": null,
-  "aprobado_el": null,
+  "estado": "aprobado",
+  "aprobado_por": "Sandra",
+  "aprobado_el": "2026-12-22",
   "programado_bogota": "2026-12-27 17:00",
   "imagen": "contenido-linkedin/imagenes/serie-error/error-cierre.jpg",
   "alt": "Pieza negra y roja de cierre de la serie ERROR de Sandra Curvelo. Título: 8 errores, 1 solo origen. Ocho tarjetas tachadas con los errores de la serie: comprar licencias para todos, sumar IA sin inventario, que lo lidere tecnología, usar IA sin medir horas, cada quien con su IA, gobernar antes de medir, creer que un curso basta y no tener tiempo para medir. Todas convergen en el origen: empezar por la herramienta y no por el proceso con dueño. IAM Inteligencia Artificial Empresarial.",
@@ -21,5 +21,5 @@
     "lifecycleState": "PUBLISHED",
     "isReshareDisabledByAuthor": false
   },
-  "nota": "21 dic: cierre de la serie ERROR, tema aprobado en plan semana 9. Texto y pieza en BORRADOR, pendientes del sí de Sandra."
+  "nota": "21 dic: cierre de la serie ERROR, tema aprobado en plan semana 9. Texto y pieza en BORRADOR, pendientes del sí de Sandra. | 22 dic: APROBADO por Sandra (texto y pieza), dom 27 5:00 p. m., sin primer comentario."
 }

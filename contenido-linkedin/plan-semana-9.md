@@ -34,3 +34,4 @@ Etiquetas (regla 32): solo el post de sector público podría llevar 3 a 5 organ
 - 21 dic: newsletter ed. 4 APROBADA (jue 7 ene). Nuevo: post del tablero IAE animado (cola/jue-24-tablero-iae.json), propuesto jue 24 7:30 a. m., borrador.
 
 - 21 dic: post del tablero IAE (video) APROBADO por Sandra. Sale jue 24 dic, 7:30 a. m., sin primer comentario. Video ya subido a LinkedIn (urn listo en la cola).
+- 22 dic: cierre ERROR APROBADO por Sandra (texto y pieza). Sale dom 27, 5:00 p. m., sin primer comentario.
