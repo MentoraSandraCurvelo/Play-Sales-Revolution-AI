@@ -1,6 +1,6 @@
 {
   "id": "jue-24-navidad",
-  "estado": "aprobado",
+  "estado": "publicado",
   "aprobado_por": "Sandra",
   "aprobado_el": "2026-12-21",
   "programado_bogota": "2026-12-23 07:30",
@@ -8,7 +8,7 @@
   "alt": "Tarjeta navideña negra. En el centro de arriba cuelga, como una bola de Navidad, el logo rojo de burbuja con comillas de Sandra Curvelo con un gorro de Papá Noel. A los lados, adornos en forma de círculo rojo, blanco y vinotinto colgando, copos de nieve y un gorro rojo de Papá Noel sobre la letra F del título Feliz Navidad. Frase: Que las horas que nos devuelve la IA sean para quienes más queremos. Gracias por un año de procesos, de personas y de conversaciones que valieron la pena. Abajo, un arbolito hecho de círculos rojos y blancos con una estrella roja, y 2 regalos rojo y blanco. Sandra Curvelo, IAM Inteligencia Artificial Empresarial.",
   "primer_comentario": null,
   "primer_comentario_estado": null,
-  "urn": null,
+  "urn": "urn:li:share:7541480595546202112",
   "payload": {
     "author": "urn:li:person:tsJbwdb3B2",
     "commentary": "Este año aprendí algo que no está en ningún informe de inteligencia artificial:\n\nLa IA no cambia una empresa. La cambian las personas que deciden hacer las cosas distinto.\n\nPor eso hoy no te voy a hablar de agentes ni de procesos. Hoy te quiero dar las gracias.\n\n⭕ A los gerentes que se atrevieron a medir antes de comprar.\n⭕ A los líderes de área que dibujaron su proceso como es en la realidad, no como dice el manual.\n⭕ A los equipos que descubrieron que la IA no les quitaba el trabajo, les devolvía tiempo.\n⭕ A ti, que me lees, comentas y compartes cada semana aquí en LinkedIn.\n\nTodo el año hablamos de recuperar horas. Esta Navidad te propongo la mejor inversión de esas horas: la mesa con tu familia, la conversación sin afán, el abrazo sin mirar el celular.\n\nEs el único negocio donde el retorno no lo mide ni el IAE™. Y aun así, es el que más rinde.\n\nFeliz Navidad. Que 2027 sea el año de la ejecución, con salud, propósito y mucha gente buena alrededor.\n\n¿Qué vas a hacer con las horas que te regale esta Navidad?\n\n{hashtag|\\#|FelizNavidad} {hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Liderazgo} {hashtag|\\#|IAM}",
@@ -22,5 +22,6 @@
     "isReshareDisabledByAuthor": false
   },
   "nota": "21 dic: Sandra pidió un post de Navidad 'bien bonito'. Propuesto jue 24 dic (Nochebuena) 7:30 a. m.; ERROR #06 sale ese día a las 3:00 p. m. Borrador pendiente de su sí. | 21 dic: Sandra pidió colores de Navidad (verde, rojo, dorado, negro); pieza rehecha. Excepción de paleta pedida por ella. | 21 dic: Sandra no quiso la versión verde y dorada (la vio infantil). Volvemos a la paleta corporativa con arbolito, gorro de Papá Noel, regalos y copos. | 21 dic: Sandra aprobó el diseño (\"me encanta\") y pidió el logo colgando como bolita con gorrito: hecho. Falta que confirme el texto. | 21 dic: PIEZA GRÁFICA APROBADA por Sandra (logo a la derecha, Navidad 2026 más arriba). Texto pendiente de su sí. | 21 dic: TEXTO APROBADO por Sandra (intro actual). Listo para jue 24 7:30 a. m. Sin primer comentario. | 21 dic: Sandra dejó la fecha a criterio de Claude; se adelanta al mié 23 dic 7:30 a. m. para que se lea antes de Nochebuena.",
-  "imagen_aprobada": true
+  "imagen_aprobada": true,
+  "publicado_utc": "2026-12-23T12:31:28+00:00"
 }
