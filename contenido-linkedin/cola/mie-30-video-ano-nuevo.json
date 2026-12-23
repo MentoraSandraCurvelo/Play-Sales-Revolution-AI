@@ -1,13 +1,13 @@
 {
   "id": "mie-30-video-ano-nuevo",
-  "estado": "borrador",
-  "aprobado_por": null,
-  "aprobado_el": null,
+  "estado": "aprobado",
+  "aprobado_por": "Sandra",
+  "aprobado_el": "2026-12-23",
   "programado_bogota": "2026-12-30 09:45",
   "imagen": null,
   "alt": "Video de Sandra Curvelo de rojo, con una copa en la mano frente al árbol de Navidad, invitando a mirar atrás antes de empezar 2027, con un libro en blanco, fotos del año, el mapa de Latinoamérica y fuegos artificiales. Cierra con Feliz 2027 y los logos de IAM™ y Sandra Curvelo.",
   "primer_comentario": "Mi palabra para 2027 es ejecución. En 2026 aprendimos a medir; en 2027 toca ejecutar con lo que medimos. ¿Cuál es la tuya?",
-  "primer_comentario_estado": "borrador",
+  "primer_comentario_estado": "aprobado",
   "urn": null,
   "payload": {
     "author": "urn:li:person:tsJbwdb3B2",
@@ -21,11 +21,11 @@
     "lifecycleState": "PUBLISHED",
     "isReshareDisabledByAuthor": false
   },
-  "nota": "23 dic: video de Sandra desde Dropbox Downloads, convertido a mp4 H.264. Borrador pendiente del sí de Sandra. | 23 dic: Sandra pidió que no repita el video; versión 2 corta. | 23 dic: Sandra escogió la opción B con la frase de más propósito, más humanidad y más gente creciendo junta (versión 3).",
+  "nota": "23 dic: video de Sandra desde Dropbox Downloads, convertido a mp4 H.264. Borrador pendiente del sí de Sandra. | 23 dic: Sandra pidió que no repita el video; versión 2 corta. | 23 dic: Sandra escogió la opción B con la frase de más propósito, más humanidad y más gente creciendo junta (versión 3). | 23 dic: APROBADO por Sandra (video, texto y primer comentario).",
   "imagen_aprobada": true,
   "publicado_utc": "2026-12-23T12:31:28+00:00",
   "archivo_video": "contenido-linkedin/videos/fin-de-ano/ano-nuevo-2027.mp4",
   "portada": "contenido-linkedin/videos/fin-de-ano/ano-nuevo-2027-portada.jpg",
   "titulo_video": "Feliz 2027: 365 páginas en blanco",
-  "video": null
+  "video": "urn:li:video:D4E10AQFnMYzWwBiw4w"
 }

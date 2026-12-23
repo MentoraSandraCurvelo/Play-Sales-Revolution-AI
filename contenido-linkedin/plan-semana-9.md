@@ -35,3 +35,4 @@ Etiquetas (regla 32): solo el post de sector público podría llevar 3 a 5 organ
 
 - 21 dic: post del tablero IAE (video) APROBADO por Sandra. Sale jue 24 dic, 7:30 a. m., sin primer comentario. Video ya subido a LinkedIn (urn listo en la cola).
 - 22 dic: cierre ERROR APROBADO por Sandra (texto y pieza). Sale dom 27, 5:00 p. m., sin primer comentario.
+- 23 dic: videos Navidad (23 dic 9:45 a. m.) y Año Nuevo (30 dic 9:45 a. m.) APROBADOS por Sandra, ya subidos a LinkedIn.

@@ -1,13 +1,13 @@
 {
   "id": "mie-23-video-navidad",
-  "estado": "borrador",
-  "aprobado_por": null,
-  "aprobado_el": null,
+  "estado": "aprobado",
+  "aprobado_por": "Sandra",
+  "aprobado_el": "2026-12-23",
   "programado_bogota": "2026-12-23 09:45",
   "imagen": null,
   "alt": "Video de Sandra Curvelo frente a un árbol de Navidad, vestida de blanco, dando las gracias a quienes abrieron las puertas de su empresa este año, con mapa de Colombia y Latinoamérica y el mensaje de desconectarse y abrazar a los suyos. Cierra con el logo de IAM™.",
   "primer_comentario": "Si este video te sacó una sonrisa, compártelo con alguien de tu equipo que este año hizo la diferencia. A veces un gracias a tiempo vale más que cualquier bono.",
-  "primer_comentario_estado": "borrador",
+  "primer_comentario_estado": "aprobado",
   "urn": null,
   "payload": {
     "author": "urn:li:person:tsJbwdb3B2",
@@ -21,11 +21,11 @@
     "lifecycleState": "PUBLISHED",
     "isReshareDisabledByAuthor": false
   },
-  "nota": "23 dic: video de Sandra desde Dropbox Downloads, convertido a mp4 H.264. Borrador pendiente del sí de Sandra. | 23 dic: Sandra pidió texto más corto y otra entrada; versión 2.",
+  "nota": "23 dic: video de Sandra desde Dropbox Downloads, convertido a mp4 H.264. Borrador pendiente del sí de Sandra. | 23 dic: Sandra pidió texto más corto y otra entrada; versión 2. | 23 dic: APROBADO por Sandra (video, texto y primer comentario).",
   "imagen_aprobada": true,
   "publicado_utc": "2026-12-23T12:31:28+00:00",
   "archivo_video": "contenido-linkedin/videos/fin-de-ano/navidad-gracias.mp4",
   "portada": "contenido-linkedin/videos/fin-de-ano/navidad-gracias-portada.jpg",
   "titulo_video": "Gracias. Feliz Navidad de parte del equipo IAM™",
-  "video": null
+  "video": "urn:li:video:D4E10AQFqKTLNfkL24A"
 }
