@@ -1,0 +1,31 @@
+{
+  "id": "video-iae-humo",
+  "estado": "borrador",
+  "aprobado_por": null,
+  "aprobado_el": null,
+  "programado_bogota": null,
+  "imagen": null,
+  "alt": "Video de Sandra Curvelo con gorra roja de IAM™ explicando por qué usar IA para subir documentos o pedir presentaciones es un atajo, que la IA amplifica un proceso roto, cómo el IAE™ mide lo que la IA devuelve en productividad, cómo dar destino a las horas recuperadas y un tablero ciudadano para una alcaldía. Cierra con el adelanto del próximo episodio, Hiperconectividad, y la invitación a comentar IAE.",
+  "primer_comentario": null,
+  "primer_comentario_estado": null,
+  "urn": null,
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "⭕ Si no se mide, no es un sistema. Es un juguete.\n\nTu equipo ya usa IA. La pregunta es si la está usando o solo está tomando atajos.\n\nEn menos de 2 minutos te cuento cómo saber si estás vendiendo humo con IA, o si alguien te lo está vendiendo a ti.\n\nMíralo antes de comprar tu próxima licencia. Al final te dejo el adelanto del próximo episodio.\n\nComenta IAE y te cuento cuánto te devuelve la IA.\n\n{hashtag|\\#|GobernanzaDeIA} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|Productividad} {hashtag|\\#|Gerencia} {hashtag|\\#|IAM}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
+  },
+  "nota": "23 dic: video nuevo de Sandra desde Dropbox Downloads, 720x1280, 93 s. Intro combinada de las 2 opciones. Falta fecha, entregable de IAE y su sí.",
+  "imagen_aprobada": true,
+  "publicado_utc": "2026-12-23T12:31:28+00:00",
+  "archivo_video": "contenido-linkedin/videos/iae-humo/iae-humo.mp4",
+  "portada": "contenido-linkedin/videos/iae-humo/iae-humo-portada.jpg",
+  "titulo_video": "¿Usas IA o solo tomas atajos? IAE™",
+  "video": null
+}
