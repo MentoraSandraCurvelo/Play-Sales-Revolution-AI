@@ -3,7 +3,7 @@
   "estado": "aprobado",
   "aprobado_por": "Sandra",
   "aprobado_el": "2026-12-17",
-  "programado_bogota": "2026-12-24 15:00",
+  "programado_bogota": "2026-12-26 09:00",
   "imagen": "contenido-linkedin/imagenes/serie-error/error-06.jpg",
   "alt": "Pancarta roja y negra de la serie ERROR número 6 de Sandra Curvelo. Arriba la palabra ERROR en grande. Frase equivocada tachada: \"Primero hay que tener la gobernanza lista. Después implementamos la IA.\" Corrección en un recuadro blanco: ¿Gobernar qué, si todavía no sabes qué estás midiendo? IAM Inteligencia Artificial Empresarial.",
   "primer_comentario": null,
@@ -21,5 +21,5 @@
     "lifecycleState": "PUBLISHED",
     "isReshareDisabledByAuthor": false
   },
-  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí. | Texto aprobado por Sandra 2026-12-17 07:53. | 17 dic: Sandra pidió que no todo sea ventas; se agregaron ejemplos de finanzas, compras, inventario y tesorería. | 17 dic: Sandra pidió el error de 'gobernanza antes de implementar'; reemplaza al #06 anterior (primero la herramienta). Texto nuevo en borrador, pendiente de su sí. | Texto nuevo aprobado por Sandra 2026-12-17 08:01."
+  "nota": "16 dic: serie ERROR aprobada por Sandra (banners y calendario). Texto en borrador, pendiente de su sí. | Texto aprobado por Sandra 2026-12-17 07:53. | 17 dic: Sandra pidió que no todo sea ventas; se agregaron ejemplos de finanzas, compras, inventario y tesorería. | 17 dic: Sandra pidió el error de 'gobernanza antes de implementar'; reemplaza al #06 anterior (primero la herramienta). Texto nuevo en borrador, pendiente de su sí. | Texto nuevo aprobado por Sandra 2026-12-17 08:01. | 22 dic: corrido de 2026-12-24 15:00 a 2026-12-26 09:00 tras el aviso de seguridad de LinkedIn (ritmo humano, 1 post el mié 23)."
 }

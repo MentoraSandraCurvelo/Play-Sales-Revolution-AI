@@ -399,3 +399,11 @@ Todo post de Sandra que hable de IA lleva el hashtag #GobernanzaDeIA, además de
 - (16 dic 2026, Sandra) NO se editan posts viejos para agregar el hashtag (riesgo de que LinkedIn lo lea como actividad rara). Solo aplica de aquí en adelante. El prompt de Chrome de editar 10 posts queda CANCELADO.
 
 - (16 dic 2026) Chrome alcanzó a correr el prompt antes de la cancelación: agregó #GobernanzaDeIA a 6 posts viejos (7536046056682192896, 7536408446787665922, 7530610278892437504, 7538219172447846401, 7538002004770705408, 7537517891684962304); 7525899303865892864 y 7528073720507236352 ya lo tenían. Los posts 7535796733512134656 y ugcPost 7533260178981441536 NO se editan. Los posts 1, 2 y 5 quedan con #GobernanzaIA y #GobernanzaDeIA; no se tocan más.
+
+## Regla 74 (22 dic 2026, Sandra): ritmo humano, la cuenta no se arriesga
+El 22 dic LinkedIn mostró un aviso de seguridad por acceso alto a datos de perfiles (Sibruno y lecturas de Chrome). Sandra: "tenemos que comportarnos como un humano... mi empresa vive de todo lo que hagamos en LinkedIn".
+- Cuando Sandra pida algo masivo (leer muchos perfiles o conversaciones, muchas invitaciones, mensajes o comentarios), Claude la DETIENE y le dice: "esto lo tenemos que hacer con calma", y lo parte en tandas pequeñas por día.
+- Límites diarios para Chrome: 10 perfiles, 10 conversaciones, 3 comentarios de visibilidad (reemplaza los 5 por corrida y 10 por día de la regla 71), 5 invitaciones, 5 mensajes aprobados. Estos topes son una estimación prudente, LinkedIn no publica los suyos.
+- Publicaciones: máximo 2 por día por la API oficial, nunca seguidas.
+- Bruno y Sibruno: mensajes automáticos apagados. Los mensajes los prepara Claude y los aprueba Sandra.
+- Ante cualquier aviso de LinkedIn: parar todo y avisar.
