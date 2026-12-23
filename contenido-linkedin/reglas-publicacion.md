@@ -407,3 +407,6 @@ El 22 dic LinkedIn mostró un aviso de seguridad por acceso alto a datos de perf
 - Publicaciones: máximo 2 por día por la API oficial, nunca seguidas.
 - Bruno y Sibruno: mensajes automáticos apagados. Los mensajes los prepara Claude y los aprueba Sandra.
 - Ante cualquier aviso de LinkedIn: parar todo y avisar.
+
+## Nota 23 dic 2026 (Sandra): las "7.000 horas" son una extrapolación
+Sandra aclaró que "más de 7.000 horas recuperadas en 2026" es un cálculo aproximado: unas 1.000 y pico horas medidas en un proyecto (caja de compensación), multiplicadas como si hubiera 6 proyectos iguales. NO usar "7.000 horas" en publicaciones como dato. Lo publicable es el dato medido de un solo proyecto, anonimizado por sector (regla 47 y regla de POC), y solo con la cifra exacta confirmada por Sandra.
