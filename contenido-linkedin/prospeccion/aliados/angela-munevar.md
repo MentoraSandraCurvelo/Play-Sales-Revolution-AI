@@ -18,3 +18,8 @@ Borrador:
 - Borrador nuevo, enfoque alianza, pendiente del sí de Sandra (ver chat del 22 dic).
 - 22 dic: Sandra ENVIÓ ella misma el mensaje corregido ("Angela, te escribo ahora con más calma después de mi mensaje anterior…", cierre: "Me interesa mucho saber cómo ves tú el tema del dueño del proceso desde Salesforce."). Si responde, se le muestra a Sandra; nadie más le escribe.
 - 22 dic: Sandra le escribió a Bruno y paró los mensajes automáticos de Bruno/Sibruno. Desde ahora los mensajes los preparan Claude y Sandra.
+
+## 22 dic, conversación (pantallazo de Sandra)
+- Angela, 9:59 a. m.: en Salesforce el proceso tiene administrador técnico pero no dueño en el negocio; cuando algo falla, TI corrige la herramienta y nadie revisa la regla. Para ella el dueño es quien responde por el resultado, con TI como apoyo. Ve reportes a mano en clientes. Pregunta: en las empresas que mides, ¿quién asume ese rol?
+- Sandra, 10:38 a. m.: fase 1 de 2 meses solo con dueños de proceso (mapear, medir, definir dónde entra la IA y dónde el criterio humano); pensamiento crítico, estratégico y creativo; gobernanza con 3 niveles agénticos; fase 2 hiperconectividad, donde entra tecnología. Mencionó el índice, sub indicador por procesos macro y micro, y "más de 7.000 horas recuperadas en 2026". Cerró: ¿cómo lo van a hacer desde Salesforce?
+- Estado: la pelota está en Angela. No escribir más hasta que responda.
