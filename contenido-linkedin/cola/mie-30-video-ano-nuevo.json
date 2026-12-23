@@ -1,0 +1,31 @@
+{
+  "id": "mie-30-video-ano-nuevo",
+  "estado": "borrador",
+  "aprobado_por": null,
+  "aprobado_el": null,
+  "programado_bogota": "2026-12-30 09:45",
+  "imagen": null,
+  "alt": "Video de Sandra Curvelo de rojo, con una copa en la mano frente al árbol de Navidad, invitando a mirar atrás antes de empezar 2027, con un libro en blanco, fotos del año, el mapa de Latinoamérica y fuegos artificiales. Cierra con Feliz 2027 y los logos de IAM™ y Sandra Curvelo.",
+  "primer_comentario": "Mi palabra para 2027 es ejecución. En 2026 aprendimos a medir; en 2027 toca ejecutar con lo que medimos. ¿Cuál es la tuya?",
+  "primer_comentario_estado": "borrador",
+  "urn": null,
+  "payload": {
+    "author": "urn:li:person:tsJbwdb3B2",
+    "commentary": "⭕ 2027 llega con 365 páginas en blanco.\n\nAntes de escribirlas, te invito a mirar atrás un momento.\n\nReconoce lo que lograste.\nLo que salió bien.\nY también lo que te hizo más fuerte.\n\nPara este 2027 te deseo salud, tiempo para lo que amas y personas que crezcan contigo.\n\nDesde Colombia hasta cada rincón de Latinoamérica, sigamos construyendo juntos, con más propósito y más humanidad.\n\nFeliz año nuevo. Que 2027 sea tu mejor año.\n\nCon todo el cariño del equipo IAM™.\n\nSi tuvieras que escribir una sola palabra en la primera página de tu 2027, ¿cuál sería?\n\n{hashtag|\\#|FelizAñoNuevo} {hashtag|\\#|Liderazgo} {hashtag|\\#|IAEmpresarial} {hashtag|\\#|IAM}",
+    "visibility": "PUBLIC",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "targetEntities": [],
+      "thirdPartyDistributionChannels": []
+    },
+    "lifecycleState": "PUBLISHED",
+    "isReshareDisabledByAuthor": false
+  },
+  "nota": "23 dic: video de Sandra desde Dropbox Downloads, convertido a mp4 H.264. Borrador pendiente del sí de Sandra.",
+  "imagen_aprobada": true,
+  "publicado_utc": "2026-12-23T12:31:28+00:00",
+  "archivo_video": "contenido-linkedin/videos/fin-de-ano/ano-nuevo-2027.mp4",
+  "portada": "contenido-linkedin/videos/fin-de-ano/ano-nuevo-2027-portada.jpg",
+  "titulo_video": "Feliz 2027: 365 páginas en blanco",
+  "video": null
+}
